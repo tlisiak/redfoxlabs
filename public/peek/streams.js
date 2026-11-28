@@ -790,8 +790,9 @@ window.PEEK_STREAMS = [
     lat: -24.73,
     lng: 31.55,
     tz: "Africa/Johannesburg",
-    // Added Oct 6 2026; confirmed live and HD by the Data API that day.
-    source: { videoIds: ["iUdDKf9aDUU"] },
+    // Added Oct 6 2026; confirmed live and HD by the Data API that day. iUdDKf9aDUU dropped to
+    // standard definition by Nov 28 2026; the stream check auto-found 4xaPISwTpJ8 on the same channel.
+    source: { videoIds: ["4xaPISwTpJ8", "iUdDKf9aDUU"] },
     scout: ["@djumacam"],
     night: true,
     expect: { title: ["Djuma"] },
