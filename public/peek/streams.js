@@ -595,6 +595,7 @@ window.PEEK_STREAMS = [
     scout: ["@Seejh"],
     // Not bare "Teton": SeeJH also streams cabins and RV parks in "Teton Valley", Idaho.
     expect: { title: ["Grand Teton", "Teton View"] },
+    paused: "SeeJH turned embedding off on all three Teton streams (stream check, Nov 28 2026). Needs another source.",
     credit: { name: "SeeJH", url: "https://www.youtube.com/@Seejh" },
     headline: "The youngest mountains in the Rockies, rising straight out of the valley.",
     looking:
