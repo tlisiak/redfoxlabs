@@ -231,3 +231,23 @@ test("admin overrides switch a view off or swap its video IDs", async () => {
   assert.deepEqual(kept[1].source, { videoIds: ["Sv9hcJ3k5h4"] });
   assert.deepEqual(c.applyOverrides(views, null).length, 3);
 });
+
+// ---- quiet failures ----------------------------------------------------------------------------
+import { lastLive, needsAttention, mostlyDark } from "./validate-streams.mjs";
+
+test("a dead view needs attention only after two days down, and only a mostly dark catalog fails the run", () => {
+  const history = { sources: {
+    a: [["2026-12-01T00:00:00Z", 1], ["2026-12-05T00:00:00Z", 1], ["2026-12-06T00:00:00Z", 0]],
+    b: [["2026-12-06T12:00:00Z", 1], ["2026-12-07T00:00:00Z", 0]],
+    c: [["2026-12-06T00:00:00Z", 0]],
+  } };
+  assert.equal(lastLive(history, ["a", "b"]), "2026-12-06T12:00:00Z");
+  assert.equal(lastLive(history, ["c"]), null);
+  const now = "2026-12-08T00:00:00Z";
+  assert.equal(needsAttention(lastLive(history, ["a", "b"]), now), false);   // down 1.5 days: a blip
+  assert.equal(needsAttention(lastLive(history, ["a"]), now), true);         // down 3 days
+  assert.equal(needsAttention(null, now), true);                             // never live in the window
+  assert.equal(mostlyDark(20, 30), false);
+  assert.equal(mostlyDark(14, 30), true);
+  assert.equal(mostlyDark(0, 0), false);
+});
