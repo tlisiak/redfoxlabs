@@ -661,6 +661,7 @@ window.PEEK_STREAMS = [
     source: { videoIds: ["J7ZrIDvqlic"] },
     scout: ["UC-2KSeUU5SMCX6XLRD-AEvw"],
     expect: { title: ["Brooks Falls"] },
+    paused: "Off-season: explore.org's Brooks Falls streams dropped to standard definition in early December (stream check, Dec 8 2026). Should return with the bears in summer.",
     credit: { name: "explore.org", url: "https://explore.org/livecams/brown-bears/brown-bear-salmon-cam-brooks-falls" },
     headline: "Brown bears fishing for salmon at the most famous little waterfall in Alaska.",
     looking:
