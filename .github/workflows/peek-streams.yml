@@ -17,6 +17,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 
 concurrency:
   group: peek-streams-${{ github.ref }}
@@ -68,6 +69,7 @@ jobs:
             public/peek/status.json
             data/peek/history.json
             data/peek/queue.json
+            data/peek/attention.json
 
       - name: Commit status and redeploy
         if: always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -85,4 +87,27 @@ jobs:
             gh workflow run deploy.yml --ref main
           else
             echo "No source changed status."
+          fi
+
+      # One issue lists the views that have been down for days, edited in place each run (edits
+      # don't notify anyone), opened when the first one appears and closed when none are left.
+      # A single dead stream never fails the run; only "most of Peek is dark" does.
+      - name: Update the needs-a-new-source issue
+        if: always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f data/peek/attention.json || exit 0
+          TITLE="Peek: views that need a new source"
+          COUNT=$(jq '.views | length' data/peek/attention.json)
+          NUM=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" --jq ".[] | select(.title == \"$TITLE\" and .pull_request == null) | .number" | head -n1)
+          node scripts/peek/attention-issue.mjs > attention.md
+          if [ "$COUNT" -gt 0 ]; then
+            if [ -n "$NUM" ]; then
+              gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$NUM" -F body=@attention.md --silent
+            else
+              gh api -X POST "repos/$GITHUB_REPOSITORY/issues" -f title="$TITLE" -F body=@attention.md --silent
+            fi
+          elif [ -n "$NUM" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$NUM" -f state=closed -f state_reason=completed -f body="Every view has a working source again (checked $(jq -r .checkedAt data/peek/attention.json))." --silent
           fi

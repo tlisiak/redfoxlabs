@@ -385,6 +385,28 @@ export function uptime(history, id) {
   return { samples: samples.length, days: Math.round(days * 10) / 10, uptime: up / samples.length };
 }
 const pct = (u) => (u.uptime == null ? "no history" : `${Math.round(u.uptime * 100)}% up over ${u.days}d (${u.samples} checks)`);
+// When a view last had a live source: the newest live sample across its source IDs, or null
+// when none was live anywhere in the history window.
+export function lastLive(history, ids) {
+  let best = null;
+  for (const id of ids) {
+    for (const [t, v] of history?.sources?.[id] || []) if (v && (!best || Date.parse(t) > Date.parse(best))) best = t;
+  }
+  return best;
+}
+
+// A dead view never fails the run on its own: the page already skips views with nothing
+// playable. It goes on the "needs a new source" list once it has been down this long (a blip
+// isn't worth anyone's attention), and the run fails only when most of Peek has gone dark.
+export const ATTENTION_AFTER_DAYS = 2;
+export const MIN_LIVE_SHARE = 0.5;
+export function needsAttention(lastLiveAt, now) {
+  return !lastLiveAt || (Date.parse(now) - Date.parse(lastLiveAt)) / 86400e3 >= ATTENTION_AFTER_DAYS;
+}
+export function mostlyDark(okCount, activeCount) {
+  return activeCount > 0 && okCount / activeCount < MIN_LIVE_SHARE;
+}
+
 export const readyToPromote = (u) => u.uptime != null && u.days >= PROMOTE.minDays && u.uptime >= PROMOTE.minUptime;
 export const isFlaky = (u) => u.samples >= FLAKY.minSamples && u.uptime < FLAKY.maxUptime;
 
@@ -447,7 +469,7 @@ async function main() {
       sources,
       scouted,
     };
-    if (confirmedDead) broken.push(s.name);
+    if (confirmedDead) broken.push(s);
 
     lines.push(`**${live.length || found.length ? "✅" : s.paused ? "⏸" : confirmedDead ? "❌" : "❔"} ${s.name}**${s.paused ? ` (paused: ${md(s.paused)})` : ""}`);
     for (const x of sources) {
@@ -532,7 +554,16 @@ async function main() {
 
   const okCount = Object.values(status.streams).filter((x) => x.ok).length;
   lines.splice(3, 0, `**${okCount} of ${streams.length} views have a live, embeddable, on-target source.**`, "");
-  if (broken.length) lines.push(`Needs a replacement source: ${broken.join(", ")}`);
+  // Views down long enough to need a person: written for the workflow, which keeps one GitHub
+  // issue up to date with them instead of failing every run.
+  const attention = broken.map((s) => {
+    const ids = status.streams[s.id].sources.map((x) => x.resolvedVideoId || x.videoId).filter(Boolean);
+    const since = lastLive(history, ids);
+    return { id: s.id, name: s.name, lastLive: since, statuses: status.streams[s.id].sources.map((x) => `${x.videoId || x.channelId}: ${x.status}`), due: needsAttention(since, status.checkedAt) };
+  });
+  const due = attention.filter((a) => a.due);
+  if (broken.length) lines.push(`No working source right now (Peek skips these): ${broken.map((s) => s.name).join(", ")}`);
+  if (due.length) lines.push(`Down for ${ATTENTION_AFTER_DAYS}+ days, needs a new source: ${due.map((a) => a.name).join(", ")}`);
   if (paused.length) lines.push(`Paused: ${paused.join(", ")}`);
   if (quotaOut) lines.push("", "> The YouTube Data API's daily quota ran out during this run, so later sources read as unverified (they still play). It resets at midnight Pacific.");
   if (API_KEY && !SEARCHES) lines.push("", "> PR run: channel searches are skipped to save API quota, so channel-only sources and auto-find read as unverified here.");
@@ -543,9 +574,13 @@ async function main() {
   await writeFile(OUT, JSON.stringify(status, null, 2) + "\n");
   await mkdir(path.dirname(HISTORY), { recursive: true });
   await writeFile(HISTORY, JSON.stringify(history) + "\n");
+  await writeFile(path.join(path.dirname(HISTORY), "attention.json"), JSON.stringify({ checkedAt: status.checkedAt, views: due }, null, 2) + "\n");
+  const active = streams.filter((s) => !s.paused).length;
+  const dark = mostlyDark(streams.filter((s) => !s.paused && status.streams[s.id].ok).length, active);
+  if (dark) lines.push("", `> Fewer than ${MIN_LIVE_SHARE * 100}% of the views in rotation have a working source. Failing the run so someone looks.`);
   if (REPORT) await writeFile(REPORT, lines.join("\n") + "\n", { flag: "a" });
   console.log("\n" + lines.join("\n"));
-  if (broken.length) process.exitCode = 1;
+  if (dark) process.exitCode = 1;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) main();
