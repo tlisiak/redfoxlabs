@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T21:39:08.007Z",
+  "checkedAt": "2026-12-14T14:07:59.855Z",
   "mode": "api",
   "streams": {
     "namib": {
@@ -14,34 +14,34 @@
           "title": "Namibia: Live stream in the Namib Desert",
           "author": "NamibiaCam",
           "status": "live",
-          "detail": "live now, 393 watching",
+          "detail": "live now, 549 watching",
           "videoId": "ydYDqZQpim8"
         }
       ],
       "scouted": {
         "UC9X6gGKDv2yhMoofoeS7-Gg": [
           {
-            "videoId": "ME0dPuBtzug",
-            "title": "Namibia: Live stream in the Kalahari Desert"
+            "videoId": "AeMUdOPFcXI",
+            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
           },
           {
-            "videoId": "QL0FuXqD1Fk",
-            "title": "Namibia: Kwando river live stream"
+            "videoId": "ME0dPuBtzug",
+            "title": "Namibia: Live stream in the Kalahari Desert"
           },
           {
             "videoId": "ydYDqZQpim8",
             "title": "Namibia: Live stream in the Namib Desert"
           },
           {
-            "videoId": "AeMUdOPFcXI",
-            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
+            "videoId": "QL0FuXqD1Fk",
+            "title": "Namibia: Kwando river live stream"
           }
         ]
       },
       "uptime": {
         "ydYDqZQpim8": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -59,14 +59,14 @@
           "title": "【4K】富士山ライブカメラ / 4K Live Camera Mt.FUJI　～河口湖～富士山パノラマロープウェイ",
           "author": "フジヤマNAVI",
           "status": "live",
-          "detail": "live now, 8 watching",
+          "detail": "live now, 3 watching",
           "videoId": "Sv9hcJ3k5h4"
         },
         {
           "title": "【LIVE】河口湖大石公園からの「富士山ライブカメラ」 \"mount fuji live camera\" from Lake Kawaguchiko Oishi Park  (Japan)",
           "author": "【KTV】ケーブルテレビ河口湖",
           "status": "live",
-          "detail": "live now, 23 watching",
+          "detail": "live now, 10 watching",
           "videoId": "bdUbACCWmoY"
         }
       ],
@@ -74,12 +74,12 @@
       "uptime": {
         "Sv9hcJ3k5h4": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "bdUbACCWmoY": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -96,7 +96,7 @@
           "title": "🔴 4k Venice Italy Live Cam - Rialto Bridge Live Streaming from Palazzo Bembo - Live Webcam - ライブカメラ",
           "author": "I Love You Venice",
           "status": "live",
-          "detail": "live now, 8 watching",
+          "detail": "live now, 14 watching",
           "videoId": "nviU2HYj-Jc"
         },
         {
@@ -127,20 +127,16 @@
             "title": "🔴 4K Live Cam - Chioggia Sottomarina - Live Streaming from Hotel Park Chioggia (Venice) - 4K"
           },
           {
-            "videoId": "C9EKnYzYt9o",
-            "title": "Venice Italy Live - Live Streaming of Teatro La Fenice area"
-          },
-          {
-            "videoId": "9r4CJfpflmA",
-            "title": "🔴 4K Live Webcam on Scalzi bridge, Venice - Live Stream from the new 4**** Hotel U-Visionary Venice"
-          },
-          {
             "videoId": "JFpV_LBgK3M",
             "title": "🔴 Termini Beach Hotel &amp; Suites **** - Jesolo Lido (VE) - Live Cam Jesolo - 4k Live Cam"
           },
           {
             "videoId": "V7YQ_vYyz38",
             "title": "🔴 Bacino di San Marco from Via Garibaldi - Live View from Hotel Ca&#39; Formenta Venezia"
+          },
+          {
+            "videoId": "9r4CJfpflmA",
+            "title": "🔴 4K Live Webcam on Scalzi bridge, Venice - Live Stream from the new 4**** Hotel U-Visionary Venice"
           },
           {
             "videoId": "GQbUdGhHw_o",
@@ -153,6 +149,10 @@
           {
             "videoId": "zKGzYuT5tg0",
             "title": "🔴 4K Venice Italy Live - Live Streaming of Grand Canal from Ca&#39; Angeli"
+          },
+          {
+            "videoId": "C9EKnYzYt9o",
+            "title": "Venice Italy Live - Live Streaming of Teatro La Fenice area"
           },
           {
             "videoId": "Ts4cAVmJrWE",
@@ -187,10 +187,6 @@
             "title": "🔴 4K Live Webcam on Grand Canal, Venice - Live Stream from Ristorante Trattoria Povoledo"
           },
           {
-            "videoId": "I6o7UWEaSbw",
-            "title": "🔴 ♫ Live Piano Music - Live 24/7: focus music, study music, relaxing music ♫"
-          },
-          {
             "videoId": "-wMWwWQiFgI",
             "title": "🔴 Venice Italy Live Cam - Laguna Nord Venice - Stream from Cantieri Biasin - Instant Weather"
           },
@@ -211,12 +207,12 @@
       "uptime": {
         "nviU2HYj-Jc": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "ofyDg3_72-s": {
-          "samples": 6,
-          "days": 4.4,
+          "samples": 7,
+          "days": 5.1,
           "uptime": 0
         }
       }
@@ -258,7 +254,7 @@
           "title": "Live Kelp Forest Cam | Monterey Bay Aquarium",
           "author": "Monterey Bay Aquarium",
           "status": "live",
-          "detail": "live now, 232 watching",
+          "detail": "live now, 93 watching",
           "videoId": "w3LjpFhySTg"
         }
       ],
@@ -313,7 +309,7 @@
       "uptime": {
         "w3LjpFhySTg": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -360,8 +356,8 @@
       "uptime": {
         "Lk0Z5ExUWL0": {
           "samples": 53,
-          "days": 29.6,
-          "uptime": 0.8867924528301887
+          "days": 29.8,
+          "uptime": 0.8679245283018868
         }
       }
     },
@@ -377,7 +373,7 @@
           "title": "🔴 Mersea Restaurant LIVE Bay View · San Francisco Skyline, Golden Gate & Luxury Waterfront 🌉",
           "author": "Teleport.camera",
           "status": "live",
-          "detail": "live now, 79 watching",
+          "detail": "live now, 60 watching",
           "videoId": "BSWhGNXxT9A"
         }
       ],
@@ -385,7 +381,7 @@
       "uptime": {
         "BSWhGNXxT9A": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -411,7 +407,7 @@
           "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org",
           "author": "Explore Live Nature Cams",
           "status": "live",
-          "detail": "live now, 27 watching",
+          "detail": "live now, 52 watching",
           "videoId": "0P_LBKqVbfs"
         }
       ],
@@ -450,7 +446,7 @@
       "uptime": {
         "0P_LBKqVbfs": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -469,7 +465,7 @@
           "title": "LIVE Table Mountain & Bloubergstrand Beach Camera | 24/7 Cape Town South Africa Live Stream",
           "author": "Table Mountain Live Stream",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 2 watching",
           "videoId": "vOLCjL4kv-w"
         },
         {
@@ -495,13 +491,13 @@
       "uptime": {
         "vOLCjL4kv-w": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "jOqASqt3vVI": {
           "samples": 53,
-          "days": 29.6,
-          "uptime": 0.9433962264150944
+          "days": 29.8,
+          "uptime": 0.9245283018867925
         }
       }
     },
@@ -517,7 +513,7 @@
           "title": "WebcamSydney 1 Live Stream of Harbour 24/7 (~4K)",
           "author": "WebcamSydney",
           "status": "live",
-          "detail": "live now, 200 watching",
+          "detail": "live now, 159 watching",
           "videoId": "5uZa3-RMFos"
         }
       ],
@@ -537,7 +533,7 @@
       "uptime": {
         "5uZa3-RMFos": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -551,104 +547,104 @@
       "scouted": {
         "UC6qrG3W8SMK0jior2olka3g": [
           {
-            "videoId": "5C9oM7C2Q9k",
-            "title": "EarthCam Live:  World Trade Center - New York City, NY"
-          },
-          {
-            "videoId": "ieIn2xxR6Ho",
-            "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)"
-          },
-          {
-            "videoId": "qsrevo5Vdkw",
-            "title": "EarthCam Live:  Council Bluffs, Iowa"
-          },
-          {
-            "videoId": "ZxCeWQ3Lcig",
-            "title": "EarthCam Live:  Times Square North 4K"
-          },
-          {
-            "videoId": "LAo1ww3zkkQ",
-            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
-          },
-          {
-            "videoId": "wiVzU1mcCTA",
-            "title": "EarthCam Live:  Tamariu, Spain"
+            "videoId": "OSI8qWMoK5E",
+            "title": "EarthCam Live:  Flight 93 Memorial - Tower of Voices (Shanksville, PA)"
           },
           {
             "videoId": "F1EQEDL4ddU",
             "title": "EarthCam Live:  Liberty Bell - Independence Hall (Philadelphia, PA)"
           },
           {
-            "videoId": "YeEMPcYCbgQ",
-            "title": "EarthCam Live:  Cayman Islands"
+            "videoId": "3P3238M9rtA",
+            "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC"
           },
           {
-            "videoId": "EiUyBIcG4fQ",
-            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
-          },
-          {
-            "videoId": "oDHhffUOgWM",
-            "title": "EarthCam Live:  Fort Myers, FL"
-          },
-          {
-            "videoId": "sF5hFDGN20Y",
-            "title": "EarthCam Live:  Sitka, Alaska"
-          },
-          {
-            "videoId": "hWcg3CuCEYA",
-            "title": "EarthCam Live:  Herald Square (New York City)"
-          },
-          {
-            "videoId": "ZYQlLQHz2Mg",
-            "title": "9/11 Memorial &amp; Museum"
-          },
-          {
-            "videoId": "-Y7U1t8iTgk",
-            "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)"
-          },
-          {
-            "videoId": "kLoFxVhRWtQ",
-            "title": "EarthCam Live:  Roswell, New Mexico"
-          },
-          {
-            "videoId": "o5Ie_LpZ9uk",
-            "title": "EarthCam Live:  Statue of Liberty"
+            "videoId": "JOMP7iuVvRk",
+            "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC"
           },
           {
             "videoId": "2_PDaUJbfuI",
             "title": "EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)"
           },
           {
-            "videoId": "3nyPER2kzqk",
-            "title": "EarthCam Live: Dublin, Ireland"
-          },
-          {
-            "videoId": "4LTSTw4jnZc",
-            "title": "EarthCam Live:  Sanibel Island"
-          },
-          {
-            "videoId": "EE0L-iPdoeU",
-            "title": "EarthCam Live: Philadelphia, PA"
+            "videoId": "o5Ie_LpZ9uk",
+            "title": "EarthCam Live:  Statue of Liberty"
           },
           {
             "videoId": "KHy_n-EMWY8",
             "title": "EarthCam Live:  Times Square Crossroads (New York City, NY)"
           },
           {
+            "videoId": "mG2gAWY_Guw",
+            "title": "EarthCam Live:  Washington Monument (Washington, D.C.)"
+          },
+          {
+            "videoId": "QxFFjXu_zqs",
+            "title": "EarthCam Live: New Orleans Balcony View"
+          },
+          {
             "videoId": "TPGY7UYzbKw",
             "title": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)"
+          },
+          {
+            "videoId": "qx7gry390YA",
+            "title": "EarthCam Live:  Niagara Falls"
+          },
+          {
+            "videoId": "ZxCeWQ3Lcig",
+            "title": "EarthCam Live:  Times Square North 4K"
+          },
+          {
+            "videoId": "zMCea32gpmg",
+            "title": "EarthCam Live:  Abbey Road Crossing (London, England)"
+          },
+          {
+            "videoId": "sF5hFDGN20Y",
+            "title": "EarthCam Live:  Sitka, Alaska"
+          },
+          {
+            "videoId": "4LTSTw4jnZc",
+            "title": "EarthCam Live:  Sanibel Island"
+          },
+          {
+            "videoId": "ZYQlLQHz2Mg",
+            "title": "9/11 Memorial &amp; Museum"
+          },
+          {
+            "videoId": "ieIn2xxR6Ho",
+            "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)"
           },
           {
             "videoId": "XoANQufSSXY",
             "title": "EarthCam Live:  Ruidoso, New Mexico"
           },
           {
+            "videoId": "YeEMPcYCbgQ",
+            "title": "EarthCam Live:  Cayman Islands"
+          },
+          {
             "videoId": "H67j7H-7QD0",
             "title": "EarthCam Live:  Coney Island (New York City)"
           },
           {
-            "videoId": "6tq8S2pp8PQ",
-            "title": "EarthCam Live: Pigeon River Cam (Hartford, TN)"
+            "videoId": "LAo1ww3zkkQ",
+            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
+          },
+          {
+            "videoId": "EE0L-iPdoeU",
+            "title": "EarthCam Live: Philadelphia, PA"
+          },
+          {
+            "videoId": "qsrevo5Vdkw",
+            "title": "EarthCam Live:  Council Bluffs, Iowa"
+          },
+          {
+            "videoId": "jtdyLykT_XY",
+            "title": "EarthCam Live:  Mallorca, Spain"
+          },
+          {
+            "videoId": "EiUyBIcG4fQ",
+            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
           }
         ]
       },
@@ -706,7 +702,7 @@
           "title": "Tropical Reef Camera powered by EXPLORE.org",
           "author": "Explore Live Nature Cams",
           "status": "live",
-          "detail": "live now, 128 watching",
+          "detail": "live now, 145 watching",
           "videoId": "DHUnz4dyb54"
         }
       ],
@@ -745,7 +741,7 @@
       "uptime": {
         "DHUnz4dyb54": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -780,7 +776,7 @@
           "title": "[V1cam] Kīlauea volcano, Hawaii (west Halemaʻumaʻu crater)",
           "author": "USGS",
           "status": "live",
-          "detail": "live now, 1209 watching",
+          "detail": "live now, 2249 watching",
           "videoId": "HggWKlZv9yk"
         },
         {
@@ -794,7 +790,7 @@
           "title": "[V3cam] Kīlauea volcano, Hawaii (south Halemaʻumaʻu crater)",
           "author": "USGS",
           "status": "live",
-          "detail": "live now, 281 watching",
+          "detail": "live now, 565 watching",
           "videoId": "gXKuUyKt8mc"
         }
       ],
@@ -817,17 +813,17 @@
       "uptime": {
         "HggWKlZv9yk": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "f9-oSpYpubg": {
           "samples": 53,
-          "days": 29.6,
-          "uptime": 0.6226415094339622
+          "days": 29.8,
+          "uptime": 0.6037735849056604
         },
         "gXKuUyKt8mc": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -881,14 +877,6 @@
       "scouted": {
         "@Seejh": [
           {
-            "videoId": "qi6QKB-sJRI",
-            "title": "Grand Targhee Driggs Habitat - SeeJH.com"
-          },
-          {
-            "videoId": "j-0fhrHzEiM",
-            "title": "EGVB - Grand Teton Webcam"
-          },
-          {
             "videoId": "_2rvoH5oDcg",
             "title": "National Museum of Wildlife Art - Live Elk Refuge"
           },
@@ -897,106 +885,114 @@
             "title": "Gather | Jackson Hole Restaurant + Bar Near Town Square - SeeJH.com"
           },
           {
-            "videoId": "B_waF26In9o",
-            "title": "Jackson Town Square Live PTZ webcam - SeeJH.ai"
-          },
-          {
-            "videoId": "DyvzXyJ_fVg",
-            "title": "Togwotee Mountain Lodge - SeeJH.ai"
-          },
-          {
-            "videoId": "Zj0pXlq2-jI",
-            "title": "Town Square Webcam - Northeast - SeeJH.ai"
-          },
-          {
-            "videoId": "QWBFEZkHtH4",
-            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
-          },
-          {
-            "videoId": "WeeDyqRKqVI",
-            "title": "Turpin Meadow Ranch - Near Grand Teton Park"
-          },
-          {
-            "videoId": "p2JxnMjLe78",
-            "title": "Snake River Brewing - SeeJH.ai"
+            "videoId": "j-0fhrHzEiM",
+            "title": "EGVB - Grand Teton Webcam"
           },
           {
             "videoId": "ykBTJHb8NM8",
             "title": "Live from Jackson’s Famous Town Square – Don’t Miss This View - SeeJH.ai"
           },
           {
-            "videoId": "U2Zgr0nJxxg",
-            "title": "Flat Creek Inn Office - SeeJH.ai"
+            "videoId": "qi6QKB-sJRI",
+            "title": "Grand Targhee Driggs Habitat - SeeJH.com"
           },
           {
-            "videoId": "559auZoPvyI",
-            "title": "Snow King Mountain Base Chairs - SeeJH.ai"
-          },
-          {
-            "videoId": "VrV76oqxvS8",
-            "title": "Spring Creek Ranch - SeeJH.ai"
-          },
-          {
-            "videoId": "0lPQ2vjNN7E",
-            "title": "Snake River Cabins - SeeJH.ai"
-          },
-          {
-            "videoId": "QDyspy8DUpU",
-            "title": "Alpine Valley RV Park - Alpine, WY - SeeJH.ai"
-          },
-          {
-            "videoId": "L6vwrxDc3TA",
-            "title": "Rustic Inn @ Jackson Hole - SeeJH.ai"
-          },
-          {
-            "videoId": "Jqo7Z9QiOEQ",
-            "title": "Teton View - Buffalo Valley in Moran Wyoming - SeeJH.com"
-          },
-          {
-            "videoId": "r-7zA9fAg1c",
-            "title": "Thistle Dew Cabin Teton Valley, Idaho - SeeJH.ai"
+            "videoId": "DyvzXyJ_fVg",
+            "title": "Togwotee Mountain Lodge - SeeJH.ai"
           },
           {
             "videoId": "3mE_mpsx_nU",
             "title": "Jackson Hole Golf &amp; Tennis Live Cam -  SeeJH.com"
           },
           {
-            "videoId": "IlFpEw6xwag",
-            "title": "Alpine, Wyoming Live Webcam - SeeJH.ai"
+            "videoId": "VrV76oqxvS8",
+            "title": "Spring Creek Ranch - SeeJH.ai"
           },
           {
-            "videoId": "Sxw4iwqEWeE",
-            "title": "Grand Targhee Resort Summit - SeeJH.ai"
+            "videoId": "p2JxnMjLe78",
+            "title": "Snake River Brewing - SeeJH.ai"
+          },
+          {
+            "videoId": "QWBFEZkHtH4",
+            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
           },
           {
             "videoId": "-sm6Fs_WwAM",
             "title": "Grand Targhee Resort Stick of Truth"
           },
           {
+            "videoId": "WeeDyqRKqVI",
+            "title": "Turpin Meadow Ranch - Near Grand Teton Park"
+          },
+          {
             "videoId": "IvZ22jZgvOI",
             "title": "Montana Whitewater - Yellowstone River in Gardiner"
           },
           {
+            "videoId": "559auZoPvyI",
+            "title": "Snow King Mountain Base Chairs - SeeJH.ai"
+          },
+          {
+            "videoId": "Jqo7Z9QiOEQ",
+            "title": "Teton View - Buffalo Valley in Moran Wyoming - SeeJH.com"
+          },
+          {
+            "videoId": "L6vwrxDc3TA",
+            "title": "Rustic Inn @ Jackson Hole - SeeJH.ai"
+          },
+          {
+            "videoId": "Sxw4iwqEWeE",
+            "title": "Grand Targhee Resort Summit - SeeJH.ai"
+          },
+          {
+            "videoId": "U2Zgr0nJxxg",
+            "title": "Flat Creek Inn Office - SeeJH.ai"
+          },
+          {
+            "videoId": "3UzgSRYzDEQ",
+            "title": "Hoback River @ Spotted Horse Ranch - SeeJH.com"
+          },
+          {
+            "videoId": "0lPQ2vjNN7E",
+            "title": "Snake River Cabins - SeeJH.ai"
+          },
+          {
+            "videoId": "vj9YZyLRzZU",
+            "title": "South Fork River - The Lodge at Palisades Creek - SeeJH.com"
+          },
+          {
+            "videoId": "r-7zA9fAg1c",
+            "title": "Thistle Dew Cabin Teton Valley, Idaho - SeeJH.ai"
+          },
+          {
+            "videoId": "QDyspy8DUpU",
+            "title": "Alpine Valley RV Park - Alpine, WY - SeeJH.ai"
+          },
+          {
             "videoId": "0oBe5v9g2ok",
             "title": "Dornan&#39;s in Grand Teton National Park - SeeJH.ai"
+          },
+          {
+            "videoId": "IfENy4khApE",
+            "title": "Jackson Hole Rodeo - SeeJH.ai"
           }
         ]
       },
       "uptime": {
         "j-0fhrHzEiM": {
           "samples": 53,
-          "days": 29.6,
-          "uptime": 0.4339622641509434
+          "days": 29.8,
+          "uptime": 0.41509433962264153
         },
         "Jqo7Z9QiOEQ": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 0
         },
         "o4fKtgPVpoU": {
           "samples": 53,
-          "days": 29.6,
-          "uptime": 0.4339622641509434
+          "days": 29.8,
+          "uptime": 0.41509433962264153
         }
       }
     },
@@ -1012,118 +1008,118 @@
           "title": "EarthCam Live:  Niagara Falls",
           "author": "EarthCam",
           "status": "live",
-          "detail": "live now, 14 watching",
+          "detail": "live now, 9 watching",
           "videoId": "qx7gry390YA"
         }
       ],
       "scouted": {
         "UC6qrG3W8SMK0jior2olka3g": [
           {
-            "videoId": "5C9oM7C2Q9k",
-            "title": "EarthCam Live:  World Trade Center - New York City, NY"
-          },
-          {
-            "videoId": "ieIn2xxR6Ho",
-            "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)"
-          },
-          {
-            "videoId": "qsrevo5Vdkw",
-            "title": "EarthCam Live:  Council Bluffs, Iowa"
-          },
-          {
-            "videoId": "ZxCeWQ3Lcig",
-            "title": "EarthCam Live:  Times Square North 4K"
-          },
-          {
-            "videoId": "LAo1ww3zkkQ",
-            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
-          },
-          {
-            "videoId": "wiVzU1mcCTA",
-            "title": "EarthCam Live:  Tamariu, Spain"
+            "videoId": "OSI8qWMoK5E",
+            "title": "EarthCam Live:  Flight 93 Memorial - Tower of Voices (Shanksville, PA)"
           },
           {
             "videoId": "F1EQEDL4ddU",
             "title": "EarthCam Live:  Liberty Bell - Independence Hall (Philadelphia, PA)"
           },
           {
-            "videoId": "YeEMPcYCbgQ",
-            "title": "EarthCam Live:  Cayman Islands"
+            "videoId": "3P3238M9rtA",
+            "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC"
           },
           {
-            "videoId": "EiUyBIcG4fQ",
-            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
-          },
-          {
-            "videoId": "oDHhffUOgWM",
-            "title": "EarthCam Live:  Fort Myers, FL"
-          },
-          {
-            "videoId": "sF5hFDGN20Y",
-            "title": "EarthCam Live:  Sitka, Alaska"
-          },
-          {
-            "videoId": "hWcg3CuCEYA",
-            "title": "EarthCam Live:  Herald Square (New York City)"
-          },
-          {
-            "videoId": "ZYQlLQHz2Mg",
-            "title": "9/11 Memorial &amp; Museum"
-          },
-          {
-            "videoId": "-Y7U1t8iTgk",
-            "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)"
-          },
-          {
-            "videoId": "kLoFxVhRWtQ",
-            "title": "EarthCam Live:  Roswell, New Mexico"
-          },
-          {
-            "videoId": "o5Ie_LpZ9uk",
-            "title": "EarthCam Live:  Statue of Liberty"
+            "videoId": "JOMP7iuVvRk",
+            "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC"
           },
           {
             "videoId": "2_PDaUJbfuI",
             "title": "EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)"
           },
           {
-            "videoId": "3nyPER2kzqk",
-            "title": "EarthCam Live: Dublin, Ireland"
-          },
-          {
-            "videoId": "4LTSTw4jnZc",
-            "title": "EarthCam Live:  Sanibel Island"
-          },
-          {
-            "videoId": "EE0L-iPdoeU",
-            "title": "EarthCam Live: Philadelphia, PA"
+            "videoId": "o5Ie_LpZ9uk",
+            "title": "EarthCam Live:  Statue of Liberty"
           },
           {
             "videoId": "KHy_n-EMWY8",
             "title": "EarthCam Live:  Times Square Crossroads (New York City, NY)"
           },
           {
+            "videoId": "mG2gAWY_Guw",
+            "title": "EarthCam Live:  Washington Monument (Washington, D.C.)"
+          },
+          {
+            "videoId": "QxFFjXu_zqs",
+            "title": "EarthCam Live: New Orleans Balcony View"
+          },
+          {
             "videoId": "TPGY7UYzbKw",
             "title": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)"
+          },
+          {
+            "videoId": "qx7gry390YA",
+            "title": "EarthCam Live:  Niagara Falls"
+          },
+          {
+            "videoId": "ZxCeWQ3Lcig",
+            "title": "EarthCam Live:  Times Square North 4K"
+          },
+          {
+            "videoId": "zMCea32gpmg",
+            "title": "EarthCam Live:  Abbey Road Crossing (London, England)"
+          },
+          {
+            "videoId": "sF5hFDGN20Y",
+            "title": "EarthCam Live:  Sitka, Alaska"
+          },
+          {
+            "videoId": "4LTSTw4jnZc",
+            "title": "EarthCam Live:  Sanibel Island"
+          },
+          {
+            "videoId": "ZYQlLQHz2Mg",
+            "title": "9/11 Memorial &amp; Museum"
+          },
+          {
+            "videoId": "ieIn2xxR6Ho",
+            "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)"
           },
           {
             "videoId": "XoANQufSSXY",
             "title": "EarthCam Live:  Ruidoso, New Mexico"
           },
           {
+            "videoId": "YeEMPcYCbgQ",
+            "title": "EarthCam Live:  Cayman Islands"
+          },
+          {
             "videoId": "H67j7H-7QD0",
             "title": "EarthCam Live:  Coney Island (New York City)"
           },
           {
-            "videoId": "6tq8S2pp8PQ",
-            "title": "EarthCam Live: Pigeon River Cam (Hartford, TN)"
+            "videoId": "LAo1ww3zkkQ",
+            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
+          },
+          {
+            "videoId": "EE0L-iPdoeU",
+            "title": "EarthCam Live: Philadelphia, PA"
+          },
+          {
+            "videoId": "qsrevo5Vdkw",
+            "title": "EarthCam Live:  Council Bluffs, Iowa"
+          },
+          {
+            "videoId": "jtdyLykT_XY",
+            "title": "EarthCam Live:  Mallorca, Spain"
+          },
+          {
+            "videoId": "EiUyBIcG4fQ",
+            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
           }
         ]
       },
       "uptime": {
         "qx7gry390YA": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1179,8 +1175,8 @@
       "uptime": {
         "J7ZrIDvqlic": {
           "samples": 52,
-          "days": 29.6,
-          "uptime": 0.6923076923076923
+          "days": 29.8,
+          "uptime": 0.6730769230769231
         }
       }
     },
@@ -1197,34 +1193,34 @@
           "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia",
           "author": "NamibiaCam",
           "status": "live",
-          "detail": "live now, 80 watching",
+          "detail": "live now, 92 watching",
           "videoId": "AeMUdOPFcXI"
         },
         {
           "title": "Okaukuejo Resort, Wildlife Waterhole: Live camera stream in the Etosha National Park in Namibia",
           "author": "Namibia Wildlife Resorts",
           "status": "live",
-          "detail": "live now, 72 watching",
+          "detail": "live now, 64 watching",
           "videoId": "JMMoRwYo5kE"
         }
       ],
       "scouted": {
         "UC9X6gGKDv2yhMoofoeS7-Gg": [
           {
-            "videoId": "ME0dPuBtzug",
-            "title": "Namibia: Live stream in the Kalahari Desert"
+            "videoId": "AeMUdOPFcXI",
+            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
           },
           {
-            "videoId": "QL0FuXqD1Fk",
-            "title": "Namibia: Kwando river live stream"
+            "videoId": "ME0dPuBtzug",
+            "title": "Namibia: Live stream in the Kalahari Desert"
           },
           {
             "videoId": "ydYDqZQpim8",
             "title": "Namibia: Live stream in the Namib Desert"
           },
           {
-            "videoId": "AeMUdOPFcXI",
-            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
+            "videoId": "QL0FuXqD1Fk",
+            "title": "Namibia: Kwando river live stream"
           }
         ],
         "UCfn4vrrgKXCCg3rxxLRGOvg": [
@@ -1237,12 +1233,12 @@
       "uptime": {
         "AeMUdOPFcXI": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "JMMoRwYo5kE": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1261,21 +1257,21 @@
           "title": "LIVE Main Crossing: Masai Mara Great Migration River Crossing - Africam | explore.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 2 watching",
+          "detail": "live now, 12 watching",
           "videoId": "-7GOA9KIWcs"
         },
         {
           "title": "LIVE: Mara River Main Crossing | Masai Mara Wildlife Cam 24/7",
           "author": "Africam",
           "status": "live",
-          "detail": "live now, 6 watching",
+          "detail": "live now, 17 watching",
           "videoId": "BaEFc79IMCA"
         },
         {
           "title": "LIVE Fig Tree Crossing: Masai Mara Great Migration River Crossing - Africam | explore.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 4 watching",
+          "detail": "live now, 14 watching",
           "videoId": "Io1Kle7QR-E"
         }
       ],
@@ -1314,17 +1310,17 @@
       "uptime": {
         "-7GOA9KIWcs": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "BaEFc79IMCA": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "Io1Kle7QR-E": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1342,14 +1338,14 @@
           "title": "LIVE Watering Hole in Kenya - MPALA | explore.org",
           "author": "Explore African Wildlife",
           "status": "live",
-          "detail": "live now, 1 watching",
+          "detail": "live now, 5 watching",
           "videoId": "oORXfTviuCs"
         },
         {
           "title": "LIVE African River Wildlife - Kenya Hippo & Crocodile Cam - MPALA | explore.org",
           "author": "Explore African Wildlife",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 4 watching",
           "videoId": "7x5kRo1B84Y"
         }
       ],
@@ -1388,12 +1384,12 @@
       "uptime": {
         "oORXfTviuCs": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "7x5kRo1B84Y": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1412,7 +1408,7 @@
           "title": "Djuma Cam Live Stream",
           "author": "Djuma Cam",
           "status": "live",
-          "detail": "live now, 112 watching",
+          "detail": "live now, 131 watching",
           "videoId": "4xaPISwTpJ8"
         },
         {
@@ -1433,14 +1429,14 @@
       },
       "uptime": {
         "4xaPISwTpJ8": {
-          "samples": 49,
-          "days": 28.1,
+          "samples": 50,
+          "days": 28.8,
           "uptime": 1
         },
         "iUdDKf9aDUU": {
           "samples": 53,
-          "days": 29.6,
-          "uptime": 0.03773584905660377
+          "days": 29.8,
+          "uptime": 0.018867924528301886
         }
       }
     },
@@ -1456,7 +1452,7 @@
           "title": "LIVE Langebaan Lagoon Camera | Pearly’s Restaurant | 24/7 South Africa Live Stream",
           "author": "Table Mountain Live Stream",
           "status": "live",
-          "detail": "live now, 1 watching",
+          "detail": "live now, 4 watching",
           "videoId": "mxEholKv57A"
         }
       ],
@@ -1475,7 +1471,7 @@
       "uptime": {
         "mxEholKv57A": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1492,7 +1488,7 @@
           "title": "Northern Royal Albatross Cam - NZ Dept. of Conservation #RoyalCam | Cornell Lab",
           "author": "Cornell Lab Bird Cams",
           "status": "live",
-          "detail": "live now, 96 watching",
+          "detail": "live now, 42 watching",
           "videoId": "Mm_zVDDUeNA"
         }
       ],
@@ -1500,7 +1496,7 @@
       "uptime": {
         "Mm_zVDDUeNA": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1518,7 +1514,7 @@
           "title": "National Museum of Wildlife Art - Live Elk Refuge",
           "author": "See Jackson Hole",
           "status": "live",
-          "detail": "live now, 3 watching",
+          "detail": "live now",
           "videoId": "_2rvoH5oDcg"
         },
         {
@@ -1532,14 +1528,6 @@
       "scouted": {
         "@Seejh": [
           {
-            "videoId": "qi6QKB-sJRI",
-            "title": "Grand Targhee Driggs Habitat - SeeJH.com"
-          },
-          {
-            "videoId": "j-0fhrHzEiM",
-            "title": "EGVB - Grand Teton Webcam"
-          },
-          {
             "videoId": "_2rvoH5oDcg",
             "title": "National Museum of Wildlife Art - Live Elk Refuge"
           },
@@ -1548,100 +1536,108 @@
             "title": "Gather | Jackson Hole Restaurant + Bar Near Town Square - SeeJH.com"
           },
           {
-            "videoId": "B_waF26In9o",
-            "title": "Jackson Town Square Live PTZ webcam - SeeJH.ai"
-          },
-          {
-            "videoId": "DyvzXyJ_fVg",
-            "title": "Togwotee Mountain Lodge - SeeJH.ai"
-          },
-          {
-            "videoId": "Zj0pXlq2-jI",
-            "title": "Town Square Webcam - Northeast - SeeJH.ai"
-          },
-          {
-            "videoId": "QWBFEZkHtH4",
-            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
-          },
-          {
-            "videoId": "WeeDyqRKqVI",
-            "title": "Turpin Meadow Ranch - Near Grand Teton Park"
-          },
-          {
-            "videoId": "p2JxnMjLe78",
-            "title": "Snake River Brewing - SeeJH.ai"
+            "videoId": "j-0fhrHzEiM",
+            "title": "EGVB - Grand Teton Webcam"
           },
           {
             "videoId": "ykBTJHb8NM8",
             "title": "Live from Jackson’s Famous Town Square – Don’t Miss This View - SeeJH.ai"
           },
           {
-            "videoId": "U2Zgr0nJxxg",
-            "title": "Flat Creek Inn Office - SeeJH.ai"
+            "videoId": "qi6QKB-sJRI",
+            "title": "Grand Targhee Driggs Habitat - SeeJH.com"
           },
           {
-            "videoId": "559auZoPvyI",
-            "title": "Snow King Mountain Base Chairs - SeeJH.ai"
-          },
-          {
-            "videoId": "VrV76oqxvS8",
-            "title": "Spring Creek Ranch - SeeJH.ai"
-          },
-          {
-            "videoId": "0lPQ2vjNN7E",
-            "title": "Snake River Cabins - SeeJH.ai"
-          },
-          {
-            "videoId": "QDyspy8DUpU",
-            "title": "Alpine Valley RV Park - Alpine, WY - SeeJH.ai"
-          },
-          {
-            "videoId": "L6vwrxDc3TA",
-            "title": "Rustic Inn @ Jackson Hole - SeeJH.ai"
-          },
-          {
-            "videoId": "Jqo7Z9QiOEQ",
-            "title": "Teton View - Buffalo Valley in Moran Wyoming - SeeJH.com"
-          },
-          {
-            "videoId": "r-7zA9fAg1c",
-            "title": "Thistle Dew Cabin Teton Valley, Idaho - SeeJH.ai"
+            "videoId": "DyvzXyJ_fVg",
+            "title": "Togwotee Mountain Lodge - SeeJH.ai"
           },
           {
             "videoId": "3mE_mpsx_nU",
             "title": "Jackson Hole Golf &amp; Tennis Live Cam -  SeeJH.com"
           },
           {
-            "videoId": "IlFpEw6xwag",
-            "title": "Alpine, Wyoming Live Webcam - SeeJH.ai"
+            "videoId": "VrV76oqxvS8",
+            "title": "Spring Creek Ranch - SeeJH.ai"
           },
           {
-            "videoId": "Sxw4iwqEWeE",
-            "title": "Grand Targhee Resort Summit - SeeJH.ai"
+            "videoId": "p2JxnMjLe78",
+            "title": "Snake River Brewing - SeeJH.ai"
+          },
+          {
+            "videoId": "QWBFEZkHtH4",
+            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
           },
           {
             "videoId": "-sm6Fs_WwAM",
             "title": "Grand Targhee Resort Stick of Truth"
           },
           {
+            "videoId": "WeeDyqRKqVI",
+            "title": "Turpin Meadow Ranch - Near Grand Teton Park"
+          },
+          {
             "videoId": "IvZ22jZgvOI",
             "title": "Montana Whitewater - Yellowstone River in Gardiner"
           },
           {
+            "videoId": "559auZoPvyI",
+            "title": "Snow King Mountain Base Chairs - SeeJH.ai"
+          },
+          {
+            "videoId": "Jqo7Z9QiOEQ",
+            "title": "Teton View - Buffalo Valley in Moran Wyoming - SeeJH.com"
+          },
+          {
+            "videoId": "L6vwrxDc3TA",
+            "title": "Rustic Inn @ Jackson Hole - SeeJH.ai"
+          },
+          {
+            "videoId": "Sxw4iwqEWeE",
+            "title": "Grand Targhee Resort Summit - SeeJH.ai"
+          },
+          {
+            "videoId": "U2Zgr0nJxxg",
+            "title": "Flat Creek Inn Office - SeeJH.ai"
+          },
+          {
+            "videoId": "3UzgSRYzDEQ",
+            "title": "Hoback River @ Spotted Horse Ranch - SeeJH.com"
+          },
+          {
+            "videoId": "0lPQ2vjNN7E",
+            "title": "Snake River Cabins - SeeJH.ai"
+          },
+          {
+            "videoId": "vj9YZyLRzZU",
+            "title": "South Fork River - The Lodge at Palisades Creek - SeeJH.com"
+          },
+          {
+            "videoId": "r-7zA9fAg1c",
+            "title": "Thistle Dew Cabin Teton Valley, Idaho - SeeJH.ai"
+          },
+          {
+            "videoId": "QDyspy8DUpU",
+            "title": "Alpine Valley RV Park - Alpine, WY - SeeJH.ai"
+          },
+          {
             "videoId": "0oBe5v9g2ok",
             "title": "Dornan&#39;s in Grand Teton National Park - SeeJH.ai"
+          },
+          {
+            "videoId": "IfENy4khApE",
+            "title": "Jackson Hole Rodeo - SeeJH.ai"
           }
         ]
       },
       "uptime": {
         "_2rvoH5oDcg": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         },
         "kIZp6fUSpS0": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1658,7 +1654,7 @@
           "title": "Live Monterey Bay Cam | Monterey Bay Aquarium",
           "author": "Monterey Bay Aquarium",
           "status": "live",
-          "detail": "live now, 79 watching",
+          "detail": "live now, 40 watching",
           "videoId": "fVa6-zCBR7A"
         }
       ],
@@ -1713,7 +1709,7 @@
       "uptime": {
         "fVa6-zCBR7A": {
           "samples": 53,
-          "days": 29.6,
+          "days": 29.8,
           "uptime": 1
         }
       }
@@ -1746,16 +1742,6 @@
       "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
     },
     {
-      "videoId": "C9EKnYzYt9o",
-      "title": "Venice Italy Live - Live Streaming of Teatro La Fenice area",
-      "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
-    },
-    {
-      "videoId": "9r4CJfpflmA",
-      "title": "🔴 4K Live Webcam on Scalzi bridge, Venice - Live Stream from the new 4**** Hotel U-Visionary Venice",
-      "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
-    },
-    {
       "videoId": "JFpV_LBgK3M",
       "title": "🔴 Termini Beach Hotel &amp; Suites **** - Jesolo Lido (VE) - Live Cam Jesolo - 4k Live Cam",
       "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
@@ -1763,6 +1749,11 @@
     {
       "videoId": "V7YQ_vYyz38",
       "title": "🔴 Bacino di San Marco from Via Garibaldi - Live View from Hotel Ca&#39; Formenta Venezia",
+      "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
+    },
+    {
+      "videoId": "9r4CJfpflmA",
+      "title": "🔴 4K Live Webcam on Scalzi bridge, Venice - Live Stream from the new 4**** Hotel U-Visionary Venice",
       "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
     },
     {
@@ -1778,6 +1769,11 @@
     {
       "videoId": "zKGzYuT5tg0",
       "title": "🔴 4K Venice Italy Live - Live Streaming of Grand Canal from Ca&#39; Angeli",
+      "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
+    },
+    {
+      "videoId": "C9EKnYzYt9o",
+      "title": "Venice Italy Live - Live Streaming of Teatro La Fenice area",
       "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
     },
     {
@@ -1818,11 +1814,6 @@
     {
       "videoId": "r8N6IsoIkTk",
       "title": "🔴 4K Live Webcam on Grand Canal, Venice - Live Stream from Ristorante Trattoria Povoledo",
-      "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
-    },
-    {
-      "videoId": "I6o7UWEaSbw",
-      "title": "🔴 ♫ Live Piano Music - Live 24/7: focus music, study music, relaxing music ♫",
       "channel": "UCMpn1qLudF-zb4M4bqxLIbw"
     },
     {
@@ -1921,33 +1912,8 @@
       "channel": "@webcamsydney"
     },
     {
-      "videoId": "5C9oM7C2Q9k",
-      "title": "EarthCam Live:  World Trade Center - New York City, NY",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "ieIn2xxR6Ho",
-      "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "qsrevo5Vdkw",
-      "title": "EarthCam Live:  Council Bluffs, Iowa",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "ZxCeWQ3Lcig",
-      "title": "EarthCam Live:  Times Square North 4K",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "LAo1ww3zkkQ",
-      "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "wiVzU1mcCTA",
-      "title": "EarthCam Live:  Tamariu, Spain",
+      "videoId": "OSI8qWMoK5E",
+      "title": "EarthCam Live:  Flight 93 Memorial - Tower of Voices (Shanksville, PA)",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
@@ -1956,48 +1922,13 @@
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
-      "videoId": "YeEMPcYCbgQ",
-      "title": "EarthCam Live:  Cayman Islands",
+      "videoId": "3P3238M9rtA",
+      "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
-      "videoId": "EiUyBIcG4fQ",
-      "title": "EarthCam Live:  Midway Airport (Chicago, IL)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "oDHhffUOgWM",
-      "title": "EarthCam Live:  Fort Myers, FL",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "sF5hFDGN20Y",
-      "title": "EarthCam Live:  Sitka, Alaska",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "hWcg3CuCEYA",
-      "title": "EarthCam Live:  Herald Square (New York City)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "ZYQlLQHz2Mg",
-      "title": "9/11 Memorial &amp; Museum",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "-Y7U1t8iTgk",
-      "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "kLoFxVhRWtQ",
-      "title": "EarthCam Live:  Roswell, New Mexico",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "o5Ie_LpZ9uk",
-      "title": "EarthCam Live:  Statue of Liberty",
+      "videoId": "JOMP7iuVvRk",
+      "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
@@ -2006,18 +1937,8 @@
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
-      "videoId": "3nyPER2kzqk",
-      "title": "EarthCam Live: Dublin, Ireland",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "4LTSTw4jnZc",
-      "title": "EarthCam Live:  Sanibel Island",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "EE0L-iPdoeU",
-      "title": "EarthCam Live: Philadelphia, PA",
+      "videoId": "o5Ie_LpZ9uk",
+      "title": "EarthCam Live:  Statue of Liberty",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
@@ -2026,8 +1947,48 @@
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
+      "videoId": "mG2gAWY_Guw",
+      "title": "EarthCam Live:  Washington Monument (Washington, D.C.)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "QxFFjXu_zqs",
+      "title": "EarthCam Live: New Orleans Balcony View",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
       "videoId": "TPGY7UYzbKw",
       "title": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "ZxCeWQ3Lcig",
+      "title": "EarthCam Live:  Times Square North 4K",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "zMCea32gpmg",
+      "title": "EarthCam Live:  Abbey Road Crossing (London, England)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "sF5hFDGN20Y",
+      "title": "EarthCam Live:  Sitka, Alaska",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "4LTSTw4jnZc",
+      "title": "EarthCam Live:  Sanibel Island",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "ZYQlLQHz2Mg",
+      "title": "9/11 Memorial &amp; Museum",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "ieIn2xxR6Ho",
+      "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
@@ -2036,48 +1997,43 @@
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
+      "videoId": "YeEMPcYCbgQ",
+      "title": "EarthCam Live:  Cayman Islands",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
       "videoId": "H67j7H-7QD0",
       "title": "EarthCam Live:  Coney Island (New York City)",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
-      "videoId": "6tq8S2pp8PQ",
-      "title": "EarthCam Live: Pigeon River Cam (Hartford, TN)",
+      "videoId": "LAo1ww3zkkQ",
+      "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
-      "videoId": "qi6QKB-sJRI",
-      "title": "Grand Targhee Driggs Habitat - SeeJH.com",
-      "channel": "@Seejh"
+      "videoId": "EE0L-iPdoeU",
+      "title": "EarthCam Live: Philadelphia, PA",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "qsrevo5Vdkw",
+      "title": "EarthCam Live:  Council Bluffs, Iowa",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "jtdyLykT_XY",
+      "title": "EarthCam Live:  Mallorca, Spain",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "EiUyBIcG4fQ",
+      "title": "EarthCam Live:  Midway Airport (Chicago, IL)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
       "videoId": "JVknJ-Ui8xQ",
       "title": "Gather | Jackson Hole Restaurant + Bar Near Town Square - SeeJH.com",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "B_waF26In9o",
-      "title": "Jackson Town Square Live PTZ webcam - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "DyvzXyJ_fVg",
-      "title": "Togwotee Mountain Lodge - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "Zj0pXlq2-jI",
-      "title": "Town Square Webcam - Northeast - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "QWBFEZkHtH4",
-      "title": "SeeJH.ai HQ - Jackson Hole, Wyoming",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "p2JxnMjLe78",
-      "title": "Snake River Brewing - SeeJH.ai",
       "channel": "@Seejh"
     },
     {
@@ -2086,38 +2042,13 @@
       "channel": "@Seejh"
     },
     {
-      "videoId": "U2Zgr0nJxxg",
-      "title": "Flat Creek Inn Office - SeeJH.ai",
+      "videoId": "qi6QKB-sJRI",
+      "title": "Grand Targhee Driggs Habitat - SeeJH.com",
       "channel": "@Seejh"
     },
     {
-      "videoId": "559auZoPvyI",
-      "title": "Snow King Mountain Base Chairs - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "VrV76oqxvS8",
-      "title": "Spring Creek Ranch - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "0lPQ2vjNN7E",
-      "title": "Snake River Cabins - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "QDyspy8DUpU",
-      "title": "Alpine Valley RV Park - Alpine, WY - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "L6vwrxDc3TA",
-      "title": "Rustic Inn @ Jackson Hole - SeeJH.ai",
-      "channel": "@Seejh"
-    },
-    {
-      "videoId": "r-7zA9fAg1c",
-      "title": "Thistle Dew Cabin Teton Valley, Idaho - SeeJH.ai",
+      "videoId": "DyvzXyJ_fVg",
+      "title": "Togwotee Mountain Lodge - SeeJH.ai",
       "channel": "@Seejh"
     },
     {
@@ -2126,13 +2057,18 @@
       "channel": "@Seejh"
     },
     {
-      "videoId": "IlFpEw6xwag",
-      "title": "Alpine, Wyoming Live Webcam - SeeJH.ai",
+      "videoId": "VrV76oqxvS8",
+      "title": "Spring Creek Ranch - SeeJH.ai",
       "channel": "@Seejh"
     },
     {
-      "videoId": "Sxw4iwqEWeE",
-      "title": "Grand Targhee Resort Summit - SeeJH.ai",
+      "videoId": "p2JxnMjLe78",
+      "title": "Snake River Brewing - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "QWBFEZkHtH4",
+      "title": "SeeJH.ai HQ - Jackson Hole, Wyoming",
       "channel": "@Seejh"
     },
     {
@@ -2143,6 +2079,56 @@
     {
       "videoId": "IvZ22jZgvOI",
       "title": "Montana Whitewater - Yellowstone River in Gardiner",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "559auZoPvyI",
+      "title": "Snow King Mountain Base Chairs - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "L6vwrxDc3TA",
+      "title": "Rustic Inn @ Jackson Hole - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "Sxw4iwqEWeE",
+      "title": "Grand Targhee Resort Summit - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "U2Zgr0nJxxg",
+      "title": "Flat Creek Inn Office - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "3UzgSRYzDEQ",
+      "title": "Hoback River @ Spotted Horse Ranch - SeeJH.com",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "0lPQ2vjNN7E",
+      "title": "Snake River Cabins - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "vj9YZyLRzZU",
+      "title": "South Fork River - The Lodge at Palisades Creek - SeeJH.com",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "r-7zA9fAg1c",
+      "title": "Thistle Dew Cabin Teton Valley, Idaho - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "QDyspy8DUpU",
+      "title": "Alpine Valley RV Park - Alpine, WY - SeeJH.ai",
+      "channel": "@Seejh"
+    },
+    {
+      "videoId": "IfENy4khApE",
+      "title": "Jackson Hole Rodeo - SeeJH.ai",
       "channel": "@Seejh"
     }
   ]
