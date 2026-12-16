@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T08:34:55.837Z",
+  "checkedAt": "2026-12-16T21:04:50.575Z",
   "mode": "api",
   "streams": {
     "namib": {
@@ -14,7 +14,7 @@
           "title": "Namibia: Live stream in the Namib Desert",
           "author": "NamibiaCam",
           "status": "live",
-          "detail": "live now, 627 watching",
+          "detail": "live now, 487 watching",
           "videoId": "ydYDqZQpim8"
         }
       ],
@@ -25,23 +25,23 @@
             "title": "Namibia: Live stream in the Kalahari Desert"
           },
           {
-            "videoId": "AeMUdOPFcXI",
-            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
+            "videoId": "QL0FuXqD1Fk",
+            "title": "Namibia: Kwando river live stream"
           },
           {
             "videoId": "ydYDqZQpim8",
             "title": "Namibia: Live stream in the Namib Desert"
           },
           {
-            "videoId": "QL0FuXqD1Fk",
-            "title": "Namibia: Kwando river live stream"
+            "videoId": "AeMUdOPFcXI",
+            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
           }
         ]
       },
       "uptime": {
         "ydYDqZQpim8": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -59,27 +59,27 @@
           "title": "【4K】富士山ライブカメラ / 4K Live Camera Mt.FUJI　～河口湖～富士山パノラマロープウェイ",
           "author": "フジヤマNAVI",
           "status": "live",
-          "detail": "live now, 6 watching",
+          "detail": "live now, 3 watching",
           "videoId": "Sv9hcJ3k5h4"
         },
         {
           "title": "【LIVE】河口湖大石公園からの「富士山ライブカメラ」 \"mount fuji live camera\" from Lake Kawaguchiko Oishi Park  (Japan)",
           "author": "【KTV】ケーブルテレビ河口湖",
           "status": "live",
-          "detail": "live now, 33 watching",
+          "detail": "live now, 22 watching",
           "videoId": "bdUbACCWmoY"
         }
       ],
       "scouted": {},
       "uptime": {
         "Sv9hcJ3k5h4": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "bdUbACCWmoY": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -96,7 +96,7 @@
           "title": "🔴 4k Venice Italy Live Cam - Rialto Bridge Live Streaming from Palazzo Bembo - Live Webcam - ライブカメラ",
           "author": "I Love You Venice",
           "status": "live",
-          "detail": "live now, 10 watching",
+          "detail": "live now, 13 watching",
           "videoId": "nviU2HYj-Jc"
         },
         {
@@ -210,13 +210,13 @@
       },
       "uptime": {
         "nviU2HYj-Jc": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "ofyDg3_72-s": {
-          "samples": 9,
-          "days": 6.9,
+          "samples": 10,
+          "days": 7.4,
           "uptime": 0
         }
       }
@@ -258,7 +258,7 @@
           "title": "Live Kelp Forest Cam | Monterey Bay Aquarium",
           "author": "Monterey Bay Aquarium",
           "status": "live",
-          "detail": "live now, 71 watching",
+          "detail": "live now, 315 watching",
           "videoId": "w3LjpFhySTg"
         }
       ],
@@ -312,8 +312,8 @@
       },
       "uptime": {
         "w3LjpFhySTg": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -359,9 +359,9 @@
       "scouted": {},
       "uptime": {
         "Lk0Z5ExUWL0": {
-          "samples": 50,
-          "days": 29.4,
-          "uptime": 0.82
+          "samples": 51,
+          "days": 30,
+          "uptime": 0.803921568627451
         }
       }
     },
@@ -377,15 +377,15 @@
           "title": "🔴 Mersea Restaurant LIVE Bay View · San Francisco Skyline, Golden Gate & Luxury Waterfront 🌉",
           "author": "Teleport.camera",
           "status": "live",
-          "detail": "live now, 43 watching",
+          "detail": "live now, 97 watching",
           "videoId": "BSWhGNXxT9A"
         }
       ],
       "scouted": {},
       "uptime": {
         "BSWhGNXxT9A": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -411,7 +411,7 @@
           "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org",
           "author": "Explore Live Nature Cams",
           "status": "live",
-          "detail": "live now, 49 watching",
+          "detail": "live now, 28 watching",
           "videoId": "0P_LBKqVbfs"
         }
       ],
@@ -426,31 +426,31 @@
             "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org"
           },
           {
-            "videoId": "DHUnz4dyb54",
-            "title": "Tropical Reef Camera powered by EXPLORE.org"
+            "videoId": "Fz6sl9YJZE0",
+            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
           },
           {
             "videoId": "5e4lsEe4Vew",
             "title": "International Wolf Center North Camera powered by EXPLORE.org"
           },
           {
-            "videoId": "OOT6YlOYgaU",
-            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
-          },
-          {
-            "videoId": "Fz6sl9YJZE0",
-            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
+            "videoId": "DHUnz4dyb54",
+            "title": "Tropical Reef Camera powered by EXPLORE.org"
           },
           {
             "videoId": "0P_LBKqVbfs",
             "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org"
+          },
+          {
+            "videoId": "OOT6YlOYgaU",
+            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
           }
         ]
       },
       "uptime": {
         "0P_LBKqVbfs": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -469,7 +469,7 @@
           "title": "LIVE Table Mountain & Bloubergstrand Beach Camera | 24/7 Cape Town South Africa Live Stream",
           "author": "Table Mountain Live Stream",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 1 watching",
           "videoId": "vOLCjL4kv-w"
         },
         {
@@ -494,14 +494,14 @@
       },
       "uptime": {
         "vOLCjL4kv-w": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "jOqASqt3vVI": {
-          "samples": 50,
-          "days": 29.4,
-          "uptime": 0.88
+          "samples": 51,
+          "days": 30,
+          "uptime": 0.8627450980392157
         }
       }
     },
@@ -517,7 +517,7 @@
           "title": "WebcamSydney 1 Live Stream of Harbour 24/7 (~4K)",
           "author": "WebcamSydney",
           "status": "live",
-          "detail": "live now, 227 watching",
+          "detail": "live now, 184 watching",
           "videoId": "5uZa3-RMFos"
         }
       ],
@@ -536,8 +536,8 @@
       },
       "uptime": {
         "5uZa3-RMFos": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -671,24 +671,24 @@
             "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org"
           },
           {
-            "videoId": "DHUnz4dyb54",
-            "title": "Tropical Reef Camera powered by EXPLORE.org"
+            "videoId": "Fz6sl9YJZE0",
+            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
           },
           {
             "videoId": "5e4lsEe4Vew",
             "title": "International Wolf Center North Camera powered by EXPLORE.org"
           },
           {
-            "videoId": "OOT6YlOYgaU",
-            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
-          },
-          {
-            "videoId": "Fz6sl9YJZE0",
-            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
+            "videoId": "DHUnz4dyb54",
+            "title": "Tropical Reef Camera powered by EXPLORE.org"
           },
           {
             "videoId": "0P_LBKqVbfs",
             "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org"
+          },
+          {
+            "videoId": "OOT6YlOYgaU",
+            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
           }
         ]
       },
@@ -706,7 +706,7 @@
           "title": "Tropical Reef Camera powered by EXPLORE.org",
           "author": "Explore Live Nature Cams",
           "status": "live",
-          "detail": "live now, 128 watching",
+          "detail": "live now, 206 watching",
           "videoId": "DHUnz4dyb54"
         }
       ],
@@ -721,31 +721,31 @@
             "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org"
           },
           {
-            "videoId": "DHUnz4dyb54",
-            "title": "Tropical Reef Camera powered by EXPLORE.org"
+            "videoId": "Fz6sl9YJZE0",
+            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
           },
           {
             "videoId": "5e4lsEe4Vew",
             "title": "International Wolf Center North Camera powered by EXPLORE.org"
           },
           {
-            "videoId": "OOT6YlOYgaU",
-            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
-          },
-          {
-            "videoId": "Fz6sl9YJZE0",
-            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
+            "videoId": "DHUnz4dyb54",
+            "title": "Tropical Reef Camera powered by EXPLORE.org"
           },
           {
             "videoId": "0P_LBKqVbfs",
             "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org"
+          },
+          {
+            "videoId": "OOT6YlOYgaU",
+            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
           }
         ]
       },
       "uptime": {
         "DHUnz4dyb54": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -780,7 +780,7 @@
           "title": "[V1cam] Kīlauea volcano, Hawaii (west Halemaʻumaʻu crater)",
           "author": "USGS",
           "status": "live",
-          "detail": "live now, 444 watching",
+          "detail": "live now, 614 watching",
           "videoId": "HggWKlZv9yk"
         },
         {
@@ -794,7 +794,7 @@
           "title": "[V3cam] Kīlauea volcano, Hawaii (south Halemaʻumaʻu crater)",
           "author": "USGS",
           "status": "live",
-          "detail": "live now, 203 watching",
+          "detail": "live now, 280 watching",
           "videoId": "gXKuUyKt8mc"
         }
       ],
@@ -816,18 +816,18 @@
       },
       "uptime": {
         "HggWKlZv9yk": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "f9-oSpYpubg": {
-          "samples": 50,
-          "days": 29.4,
-          "uptime": 0.54
+          "samples": 51,
+          "days": 30,
+          "uptime": 0.5294117647058824
         },
         "gXKuUyKt8mc": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -835,8 +835,8 @@
     "tetons": {
       "ok": true,
       "playable": [
-        "WeeDyqRKqVI",
-        "0oBe5v9g2ok"
+        "0oBe5v9g2ok",
+        "MOldFKZlU0M"
       ],
       "dead": [
         "j-0fhrHzEiM",
@@ -845,13 +845,13 @@
       ],
       "autoFound": [
         {
-          "videoId": "WeeDyqRKqVI",
-          "title": "Turpin Meadow Ranch - Near Grand Teton Park",
+          "videoId": "0oBe5v9g2ok",
+          "title": "Dornan&#39;s in Grand Teton National Park - SeeJH.ai",
           "status": "live"
         },
         {
-          "videoId": "0oBe5v9g2ok",
-          "title": "Dornan&#39;s in Grand Teton National Park - SeeJH.ai",
+          "videoId": "MOldFKZlU0M",
+          "title": "EGVB - Grand Teton Webcam",
           "status": "live"
         }
       ],
@@ -905,20 +905,16 @@
             "title": "Jackson Hole Golf &amp; Tennis Live Cam -  SeeJH.com"
           },
           {
-            "videoId": "p2JxnMjLe78",
-            "title": "Snake River Brewing - SeeJH.ai"
-          },
-          {
             "videoId": "VrV76oqxvS8",
             "title": "Spring Creek Ranch - SeeJH.ai"
           },
           {
-            "videoId": "QWBFEZkHtH4",
-            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
-          },
-          {
             "videoId": "-sm6Fs_WwAM",
             "title": "Grand Targhee Resort Stick of Truth"
+          },
+          {
+            "videoId": "QWBFEZkHtH4",
+            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
           },
           {
             "videoId": "WeeDyqRKqVI",
@@ -977,26 +973,30 @@
             "title": "Swan Valley Idaho @ River Retreat Lodge - SeeJH.ai"
           },
           {
-            "videoId": "8nyl-cf5ww8",
-            "title": "South Fork River - The Lodge at Palisades Creek - SeeJH.com"
+            "videoId": "MOldFKZlU0M",
+            "title": "EGVB - Grand Teton Webcam"
+          },
+          {
+            "videoId": "J05gAbj2eBQ",
+            "title": "Jackson Hole Town Square Live Webcam | Jackson, Wyoming | SeeJH.ai"
           }
         ]
       },
       "uptime": {
         "j-0fhrHzEiM": {
-          "samples": 50,
-          "days": 29.4,
-          "uptime": 0.34
+          "samples": 51,
+          "days": 30,
+          "uptime": 0.3333333333333333
         },
         "Jqo7Z9QiOEQ": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 0
         },
         "o4fKtgPVpoU": {
-          "samples": 50,
-          "days": 29.4,
-          "uptime": 0.34
+          "samples": 51,
+          "days": 30,
+          "uptime": 0.3333333333333333
         }
       }
     },
@@ -1012,7 +1012,7 @@
           "title": "EarthCam Live:  Niagara Falls",
           "author": "EarthCam",
           "status": "live",
-          "detail": "live now, 8 watching",
+          "detail": "live now, 14 watching",
           "videoId": "qx7gry390YA"
         }
       ],
@@ -1122,8 +1122,8 @@
       },
       "uptime": {
         "qx7gry390YA": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -1155,32 +1155,32 @@
             "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org"
           },
           {
-            "videoId": "DHUnz4dyb54",
-            "title": "Tropical Reef Camera powered by EXPLORE.org"
+            "videoId": "Fz6sl9YJZE0",
+            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
           },
           {
             "videoId": "5e4lsEe4Vew",
             "title": "International Wolf Center North Camera powered by EXPLORE.org"
           },
           {
-            "videoId": "OOT6YlOYgaU",
-            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
-          },
-          {
-            "videoId": "Fz6sl9YJZE0",
-            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
+            "videoId": "DHUnz4dyb54",
+            "title": "Tropical Reef Camera powered by EXPLORE.org"
           },
           {
             "videoId": "0P_LBKqVbfs",
             "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org"
+          },
+          {
+            "videoId": "OOT6YlOYgaU",
+            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
           }
         ]
       },
       "uptime": {
         "J7ZrIDvqlic": {
-          "samples": 49,
-          "days": 29.4,
-          "uptime": 0.6122448979591837
+          "samples": 50,
+          "days": 30,
+          "uptime": 0.6
         }
       }
     },
@@ -1197,14 +1197,14 @@
           "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia",
           "author": "NamibiaCam",
           "status": "live",
-          "detail": "live now, 79 watching",
+          "detail": "live now, 98 watching",
           "videoId": "AeMUdOPFcXI"
         },
         {
           "title": "Okaukuejo Resort, Wildlife Waterhole: Live camera stream in the Etosha National Park in Namibia",
           "author": "Namibia Wildlife Resorts",
           "status": "live",
-          "detail": "live now, 60 watching",
+          "detail": "live now, 78 watching",
           "videoId": "JMMoRwYo5kE"
         }
       ],
@@ -1215,16 +1215,16 @@
             "title": "Namibia: Live stream in the Kalahari Desert"
           },
           {
-            "videoId": "AeMUdOPFcXI",
-            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
+            "videoId": "QL0FuXqD1Fk",
+            "title": "Namibia: Kwando river live stream"
           },
           {
             "videoId": "ydYDqZQpim8",
             "title": "Namibia: Live stream in the Namib Desert"
           },
           {
-            "videoId": "QL0FuXqD1Fk",
-            "title": "Namibia: Kwando river live stream"
+            "videoId": "AeMUdOPFcXI",
+            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
           }
         ],
         "UCfn4vrrgKXCCg3rxxLRGOvg": [
@@ -1236,13 +1236,13 @@
       },
       "uptime": {
         "AeMUdOPFcXI": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "JMMoRwYo5kE": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -1261,21 +1261,21 @@
           "title": "LIVE Main Crossing: Masai Mara Great Migration River Crossing - Africam | explore.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 7 watching",
+          "detail": "live now, 3 watching",
           "videoId": "-7GOA9KIWcs"
         },
         {
           "title": "LIVE: Mara River Main Crossing | Masai Mara Wildlife Cam 24/7",
           "author": "Africam",
           "status": "live",
-          "detail": "live now, 7 watching",
+          "detail": "live now, 5 watching",
           "videoId": "BaEFc79IMCA"
         },
         {
           "title": "LIVE Fig Tree Crossing: Masai Mara Great Migration River Crossing - Africam | explore.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 7 watching",
+          "detail": "live now, 5 watching",
           "videoId": "Io1Kle7QR-E"
         }
       ],
@@ -1290,41 +1290,41 @@
             "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org"
           },
           {
-            "videoId": "DHUnz4dyb54",
-            "title": "Tropical Reef Camera powered by EXPLORE.org"
+            "videoId": "Fz6sl9YJZE0",
+            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
           },
           {
             "videoId": "5e4lsEe4Vew",
             "title": "International Wolf Center North Camera powered by EXPLORE.org"
           },
           {
-            "videoId": "OOT6YlOYgaU",
-            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
-          },
-          {
-            "videoId": "Fz6sl9YJZE0",
-            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
+            "videoId": "DHUnz4dyb54",
+            "title": "Tropical Reef Camera powered by EXPLORE.org"
           },
           {
             "videoId": "0P_LBKqVbfs",
             "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org"
+          },
+          {
+            "videoId": "OOT6YlOYgaU",
+            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
           }
         ]
       },
       "uptime": {
         "-7GOA9KIWcs": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "BaEFc79IMCA": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "Io1Kle7QR-E": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -1342,14 +1342,14 @@
           "title": "LIVE Watering Hole in Kenya - MPALA | explore.org",
           "author": "Explore African Wildlife",
           "status": "live",
-          "detail": "live now, 5 watching",
+          "detail": "live now, 1 watching",
           "videoId": "oORXfTviuCs"
         },
         {
           "title": "LIVE African River Wildlife - Kenya Hippo & Crocodile Cam - MPALA | explore.org",
           "author": "Explore African Wildlife",
           "status": "live",
-          "detail": "live now, 2 watching",
+          "detail": "live now, 1 watching",
           "videoId": "7x5kRo1B84Y"
         }
       ],
@@ -1364,36 +1364,36 @@
             "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org"
           },
           {
-            "videoId": "DHUnz4dyb54",
-            "title": "Tropical Reef Camera powered by EXPLORE.org"
+            "videoId": "Fz6sl9YJZE0",
+            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
           },
           {
             "videoId": "5e4lsEe4Vew",
             "title": "International Wolf Center North Camera powered by EXPLORE.org"
           },
           {
-            "videoId": "OOT6YlOYgaU",
-            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
-          },
-          {
-            "videoId": "Fz6sl9YJZE0",
-            "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
+            "videoId": "DHUnz4dyb54",
+            "title": "Tropical Reef Camera powered by EXPLORE.org"
           },
           {
             "videoId": "0P_LBKqVbfs",
             "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org"
+          },
+          {
+            "videoId": "OOT6YlOYgaU",
+            "title": "Kitten Rescue Cat Cam powered by EXPLORE.org"
           }
         ]
       },
       "uptime": {
         "oORXfTviuCs": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "7x5kRo1B84Y": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -1412,7 +1412,7 @@
           "title": "Djuma Cam Live Stream",
           "author": "Djuma Cam",
           "status": "live",
-          "detail": "live now, 158 watching",
+          "detail": "live now, 129 watching",
           "videoId": "4xaPISwTpJ8"
         },
         {
@@ -1433,13 +1433,13 @@
       },
       "uptime": {
         "4xaPISwTpJ8": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "iUdDKf9aDUU": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 0
         }
       }
@@ -1456,7 +1456,7 @@
           "title": "LIVE Langebaan Lagoon Camera | Pearly’s Restaurant | 24/7 South Africa Live Stream",
           "author": "Table Mountain Live Stream",
           "status": "live",
-          "detail": "live now, 7 watching",
+          "detail": "live now",
           "videoId": "mxEholKv57A"
         }
       ],
@@ -1474,8 +1474,8 @@
       },
       "uptime": {
         "mxEholKv57A": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -1492,15 +1492,15 @@
           "title": "Northern Royal Albatross Cam - NZ Dept. of Conservation #RoyalCam | Cornell Lab",
           "author": "Cornell Lab Bird Cams",
           "status": "live",
-          "detail": "live now, 50 watching",
+          "detail": "live now, 105 watching",
           "videoId": "Mm_zVDDUeNA"
         }
       ],
       "scouted": {},
       "uptime": {
         "Mm_zVDDUeNA": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -1519,7 +1519,7 @@
           "title": "National Museum of Wildlife Art - Live Elk Refuge",
           "author": "See Jackson Hole",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 4 watching",
           "videoId": "_2rvoH5oDcg"
         },
         {
@@ -1557,20 +1557,16 @@
             "title": "Jackson Hole Golf &amp; Tennis Live Cam -  SeeJH.com"
           },
           {
-            "videoId": "p2JxnMjLe78",
-            "title": "Snake River Brewing - SeeJH.ai"
-          },
-          {
             "videoId": "VrV76oqxvS8",
             "title": "Spring Creek Ranch - SeeJH.ai"
           },
           {
-            "videoId": "QWBFEZkHtH4",
-            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
-          },
-          {
             "videoId": "-sm6Fs_WwAM",
             "title": "Grand Targhee Resort Stick of Truth"
+          },
+          {
+            "videoId": "QWBFEZkHtH4",
+            "title": "SeeJH.ai HQ - Jackson Hole, Wyoming"
           },
           {
             "videoId": "WeeDyqRKqVI",
@@ -1629,21 +1625,25 @@
             "title": "Swan Valley Idaho @ River Retreat Lodge - SeeJH.ai"
           },
           {
-            "videoId": "8nyl-cf5ww8",
-            "title": "South Fork River - The Lodge at Palisades Creek - SeeJH.com"
+            "videoId": "MOldFKZlU0M",
+            "title": "EGVB - Grand Teton Webcam"
+          },
+          {
+            "videoId": "J05gAbj2eBQ",
+            "title": "Jackson Hole Town Square Live Webcam | Jackson, Wyoming | SeeJH.ai"
           }
         ]
       },
       "uptime": {
         "_2rvoH5oDcg": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         },
         "kIZp6fUSpS0": {
-          "samples": 50,
-          "days": 29.4,
-          "uptime": 0.96
+          "samples": 51,
+          "days": 30,
+          "uptime": 0.9411764705882353
         }
       }
     },
@@ -1659,7 +1659,7 @@
           "title": "Live Monterey Bay Cam | Monterey Bay Aquarium",
           "author": "Monterey Bay Aquarium",
           "status": "live",
-          "detail": "live now, 40 watching",
+          "detail": "live now, 137 watching",
           "videoId": "fVa6-zCBR7A"
         }
       ],
@@ -1713,8 +1713,8 @@
       },
       "uptime": {
         "fVa6-zCBR7A": {
-          "samples": 50,
-          "days": 29.4,
+          "samples": 51,
+          "days": 30,
           "uptime": 1
         }
       }
@@ -1902,6 +1902,11 @@
       "channel": "UC-2KSeUU5SMCX6XLRD-AEvw"
     },
     {
+      "videoId": "Fz6sl9YJZE0",
+      "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org",
+      "channel": "UC-2KSeUU5SMCX6XLRD-AEvw"
+    },
+    {
       "videoId": "5e4lsEe4Vew",
       "title": "International Wolf Center North Camera powered by EXPLORE.org",
       "channel": "UC-2KSeUU5SMCX6XLRD-AEvw"
@@ -1909,11 +1914,6 @@
     {
       "videoId": "OOT6YlOYgaU",
       "title": "Kitten Rescue Cat Cam powered by EXPLORE.org",
-      "channel": "UC-2KSeUU5SMCX6XLRD-AEvw"
-    },
-    {
-      "videoId": "Fz6sl9YJZE0",
-      "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org",
       "channel": "UC-2KSeUU5SMCX6XLRD-AEvw"
     },
     {
@@ -2067,13 +2067,13 @@
       "channel": "@Seejh"
     },
     {
-      "videoId": "p2JxnMjLe78",
-      "title": "Snake River Brewing - SeeJH.ai",
+      "videoId": "VrV76oqxvS8",
+      "title": "Spring Creek Ranch - SeeJH.ai",
       "channel": "@Seejh"
     },
     {
-      "videoId": "VrV76oqxvS8",
-      "title": "Spring Creek Ranch - SeeJH.ai",
+      "videoId": "-sm6Fs_WwAM",
+      "title": "Grand Targhee Resort Stick of Truth",
       "channel": "@Seejh"
     },
     {
@@ -2082,8 +2082,8 @@
       "channel": "@Seejh"
     },
     {
-      "videoId": "-sm6Fs_WwAM",
-      "title": "Grand Targhee Resort Stick of Truth",
+      "videoId": "WeeDyqRKqVI",
+      "title": "Turpin Meadow Ranch - Near Grand Teton Park",
       "channel": "@Seejh"
     },
     {
@@ -2142,8 +2142,8 @@
       "channel": "@Seejh"
     },
     {
-      "videoId": "8nyl-cf5ww8",
-      "title": "South Fork River - The Lodge at Palisades Creek - SeeJH.com",
+      "videoId": "J05gAbj2eBQ",
+      "title": "Jackson Hole Town Square Live Webcam | Jackson, Wyoming | SeeJH.ai",
       "channel": "@Seejh"
     }
   ]
