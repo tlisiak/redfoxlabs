@@ -953,4 +953,1615 @@ window.PEEK_STREAMS = [
       { label: "USFWS: The southern sea otter's return", url: "https://www.fws.gov/story/2022-07/second-chances-southern-sea-otters-return-ecological-relevance" },
     ],
   },
+  {
+    id: "aquinnah-cliffs",
+    name: "Aquinnah Cliffs and Gay Head Lighthouse",
+    place: "Aquinnah (Gay Head), Martha's Vineyard, Massachusetts",
+    country: "United States",
+    lat: 41.3489,
+    lng: -70.835,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["Vm3GvGSZJlg"] },
+    expect: { title: ["Aquinnah", "Gay Head"] },
+    credit: { name: "Go Martha's Vineyard (GOMV)", url: "https://gomarthasvineyard.com/webcams" },
+    headline: "Multicolored clay cliffs and a brick lighthouse at the far western tip of Martha's Vineyard.",
+    looking:
+      "A view of the Gay Head Light and the striped clay cliffs of Aquinnah, on the westernmost point of the island. The camera looks down from high above, with the lighthouse near the cliff edge.",
+    watchFor: [
+      "Warm cliff colors in the last hour before sunset",
+      "Fog rolling over the Vineyard Sound side in summer mornings",
+      "Lighthouse beam coming on at dusk",
+    ],
+    history:
+      "Congress authorized a lighthouse here in 1798 and the first light went into service in 1799, to warn ships off a dangerous ledge called Devil's Bridge. The current brick tower dates from the 1850s and was moved inland in 2015 because the cliffs were eroding beneath it. The cliffs are a National Natural Landmark and are held in trust for the Wampanoag Tribe of Aquinnah.",
+    facts: [
+      "Gay Head Light is the only lighthouse noted for a history of Native American keepers",
+      "The cliffs were named Dover Cliff by an explorer in 1602, and later Gay Head for their bright colors",
+      "The tower was moved back 135 feet in 2015 (sources differ slightly on details of the move)",
+    ],
+    sources: [
+      { label: "Gay Head Light (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gay_Head_Light" },
+      { label: "Gay Head Lighthouse (US Coast Guard history)", url: "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1927060/gay-head-lighthouse/" },
+      { label: "GOMV webcams", url: "https://gomarthasvineyard.com/webcams" },
+    ],
+  },
+  {
+    id: "edgartown-harbor",
+    name: "Edgartown Harbor and Lighthouse",
+    place: "Edgartown Harbor and Katama Bay, Martha's Vineyard, Massachusetts",
+    country: "United States",
+    lat: 41.3912,
+    lng: -70.5029,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["FoAvYeGRjU4"] },
+    expect: { title: ["Edgartown", "Harbor"] },
+    credit: { name: "Go Martha's Vineyard (GOMV)", url: "https://gomarthasvineyard.com/webcams" },
+    headline: "Sailboats and ferries crossing Edgartown Harbor, with the white lighthouse at the entrance.",
+    looking:
+      "A view over the busy inner harbor of Edgartown with moored boats and blue water, aimed toward the harbor entrance and lighthouse. GOMV's own pages say the Edgartown cams stream from the Old Sculpin Gallery, so the camera likely sits on the waterfront there.",
+    watchFor: [
+      "Chappaquiddick on-demand ferry crossing",
+      "Sailboat traffic on summer afternoons",
+      "Calm, glassy water at dawn",
+    ],
+    history:
+      "Congress funded a first light at the Point of Flats in 1828, a wooden house on pilings. The present cast-iron tower replaced it, reportedly moved from Ipswich in 1939 (sources differ on its origin and date). The light was slated for destruction in the early 1980s but was saved, and the town of Edgartown received ownership in 2014.",
+    facts: [
+      "Edgartown Harbor Light is one of five lighthouses on Martha's Vineyard",
+      "Sand has built up a beach around the causeway to the tower since 1939",
+      "It remains an active aid to navigation",
+    ],
+    sources: [
+      { label: "Edgartown Harbor Light (Wikipedia)", url: "https://en.wikipedia.org/wiki/Edgartown_Harbor_Light" },
+      { label: "Edgartown Harbor Lighthouse (US Coast Guard history)", url: "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1915891/edgartown-harbor-lighthouse/" },
+      { label: "GOMV Edgartown Harbor Katama Bay webcam", url: "https://gomarthasvineyard.com/webcams/edgartown-harbor-katama-bay-webcam" },
+    ],
+  },
+  {
+    id: "banzai-pipeline",
+    name: "Banzai Pipeline",
+    place: "Ehukai Beach Park, Pupukea, North Shore, Oahu, Hawaii",
+    country: "United States",
+    lat: 21.665,
+    lng: -158.0511,
+    tz: "Pacific/Honolulu",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["Fp7l8XASb9Y"] },
+    expect: { title: ["Pipeline", "Banzai"] },
+    credit: { name: "explore.org", url: "https://explore.org" },
+    headline: "One of the most famous waves on Earth, breaking over shallow reef off Oahu's North Shore.",
+    looking:
+      "A close view of the Pipeline lineup off Ehukai Beach Park, with surfers paddling for barrels. Listings say it covers Pipeline and Backdoor.",
+    watchFor: [
+      "Big winter swells, roughly November to February",
+      "Early morning, before onshore wind picks up",
+      "Surfers lining up on the three reefs as swell size grows",
+    ],
+    history:
+      "Pipeline is a reef break off Ehukai Beach Park in Pupukea on Oahu's North Shore. It has three reefs that activate as swells increase, and winter waves average around 10 feet and can top 25 feet. It is a long-standing center of competitive surfing.",
+    facts: [
+      "Pipeline has three reefs that switch on with swell size",
+      "Winter waves can exceed 25 feet",
+      "Ehukai Beach Park has lifeguards and free parking",
+    ],
+    sources: [
+      { label: "Banzai Pipeline (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banzai_Pipeline" },
+      { label: "Ehukai Beach Park (GoHawaii)", url: "https://www.gohawaii.com/es/islands/oahu/things-to-do/beaches/ehukai-beach-park-banzai-pipeline" },
+    ],
+  },
+  {
+    id: "santa-monica-pier",
+    name: "Santa Monica Beach and Pier",
+    place: "Santa Monica, California",
+    country: "United States",
+    lat: 34.0092,
+    lng: -118.4973,
+    tz: "America/Los_Angeles",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["v97JpT3ZA0w"] },
+    expect: { title: ["Santa Monica"] },
+    credit: { name: "explore.org", url: "https://explore.org" },
+    headline: "Sunset light over the Santa Monica Pier and its lit Ferris wheel.",
+    looking:
+      "A view west over the beach to the pier and the Pacific Park Ferris wheel. Explore's blog says the Santa Monica Beach Cam overlooks the pier and pans, and a Santa Monica Daily Press piece places the camera at the Hotel Shangri-La.",
+    watchFor: [
+      "Sunset, when the wheel lights come on",
+      "Early morning surf and low sun",
+      "Clear winter days with views toward Malibu",
+    ],
+    history:
+      "Pacific Park opened on the pier in 1996, the first amusement park there since the 1930s. Its Ferris wheel was replaced in 2008 and its lighting upgraded to LEDs, then upgraded again in 2016 to 174,000 LEDs.",
+    facts: [
+      "Pacific Park opened May 26, 1996",
+      "The original Pacific Wheel was billed as the first solar-powered Ferris wheel (1998)",
+      "The wheel now uses 174,000 LEDs",
+    ],
+    sources: [
+      { label: "History of the Santa Monica Pier (Pacific Park)", url: "https://pacpark.com/history-of-the-santa-monica-pier/" },
+      { label: "Explore.org live cams showcase Santa Monica (SMDP)", url: "https://smdp.com/explore-org-live-cams-showcase-santa-monicas-sunsets-other-wonders/" },
+    ],
+  },
+  {
+    id: "key-west-harbor",
+    name: "Key West Harbor",
+    place: "Key West, Florida Keys",
+    country: "United States",
+    lat: 24.56,
+    lng: -81.807,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["iHJbTrQSZys"] },
+    expect: { title: ["Key West"] },
+    credit: { name: "PTZtv", url: "https://ptztv.com" },
+    headline: "Sunset over the harbor at the end of the Florida Keys, with palms against a red sky.",
+    looking:
+      "A harbor-side view of Key West water with palms, framed for sunsets. The exact vantage point is not confirmed.",
+    watchFor: [
+      "Sunset, the town's daily ritual",
+      "Boat and cruise ship traffic in the harbor",
+      "Afterglow colors for 20 minutes after the sun drops",
+    ],
+    history:
+      "Key West is the southernmost city in the continental United States. A Roku listing describes PTZtv's Key West feed as a daily sunset show, but I found no sourced history of the camera itself.",
+    facts: [
+      "PTZtv streams webcams from beaches, seaports, airports and points of interest",
+      "Its Key West feed is described as a sunset show (Roku listing, January 2020)",
+    ],
+    sources: [
+      { label: "PTZtv Roku channel listing", url: "https://rokuguide.com/node/20580" },
+      { label: "Key West webcams (Windfinder)", url: "https://www.windfinder.com/webcams/key_west_naval_base" },
+    ],
+  },
+  {
+    id: "white-bay-soggy-dollar",
+    name: "White Bay Beach, Soggy Dollar Bar",
+    place: "White Bay, Jost Van Dyke, British Virgin Islands",
+    country: "British Virgin Islands",
+    lat: 18.443,
+    lng: -64.751,
+    tz: "America/Tortola",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["V_I168MM-ik"] },
+    expect: { title: ["White Bay", "Soggy Dollar"] },
+    credit: { name: "Soggy Dollar Bar", url: "https://www.soggydollar.com" },
+    headline: "Turquoise water, anchored yachts and palms at the beach bar that gave the world the Painkiller.",
+    looking:
+      "A view out over White Bay with yachts at anchor and palm trees framing the water. A 2020 listing describes the camera as set between two palms looking over the bay.",
+    watchFor: [
+      "Yachts arriving and anchoring through the afternoon",
+      "Swimmers wading ashore, the origin of the bar's name",
+      "Midday light for the brightest turquoise",
+    ],
+    history:
+      "The bar started around 1970 on a beach with no road or dock, so visitors anchored and swam in, and the wet dollar bills gave it its name. The Painkiller cocktail was created here in the 1970s, though who invented it is disputed. Hurricane Irma destroyed the bar and hotel in 2017. The bar reopened that New Year's Eve, and the Sandcastle Hotel reopened in 2023.",
+    facts: [
+      "The Painkiller was created here in the 1970s",
+      "Hurricane Irma damaged it in 2017",
+      "The bar has no dock; guests traditionally swim from anchored boats",
+    ],
+    sources: [
+      { label: "Soggy Dollar about page", url: "https://www.soggydollar.com/about" },
+      { label: "Painkiller (cocktail) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Painkiller_(cocktail)" },
+      { label: "Soggy Dollar Bar (Noonsite)", url: "https://www.noonsite.com/business/soggy-dollar-bar/" },
+    ],
+  },
+  {
+    id: "farallon-islands",
+    name: "Farallon Islands",
+    place: "Southeast Farallon Island, off San Francisco, California",
+    country: "United States",
+    lat: 37.6987,
+    lng: -123.001,
+    tz: "America/Los_Angeles",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["fHb0eB9RUgA"] },
+    expect: { title: ["Farallon"] },
+    credit: { name: "California Academy of Sciences", url: "https://www.calacademy.org/farallones" },
+    headline: "Seabirds, seals and surf on a protected island 30 miles off San Francisco.",
+    looking:
+      "A camera mounted on the lighthouse on Southeast Farallon Island, showing rocks, surf and wildlife. The Academy page says it is the only camera on the islands, with a choice of views.",
+    watchFor: [
+      "Seabird colonies in spring and summer",
+      "Elephant seals and sea lions on the rocks",
+      "Calm, clear mornings for the sharpest view",
+    ],
+    history:
+      "The lighthouse on Southeast Farallon was first lit in 1855 and was automated in 1972. The islands became a National Wildlife Refuge in 1909, after egg collecting for the San Francisco market had hit the seabird colonies hard. The camera was launched around 2009 and runs jointly with Point Blue Conservation Science and the US Fish and Wildlife Service.",
+    facts: [
+      "The islands are closed to the public",
+      "They hold the largest seabird nesting colony south of Alaska",
+      "Point Blue biologists live in the old keepers' duplexes",
+    ],
+    sources: [
+      { label: "Farallones webcam (California Academy of Sciences)", url: "https://www.calacademy.org/farallones" },
+      { label: "Farallon Island Light (Wikipedia)", url: "https://en.wikipedia.org/wiki/Farallon_Island_Light" },
+      { label: "Farallon webcam launch (US Fish and Wildlife Service)", url: "https://fws.gov/story/2009-07/web-cam-provides-real-time-access-national-wildlife-refuge-known-californias" },
+    ],
+  },
+  {
+    id: "sitka-harbor",
+    name: "Sitka Harbor",
+    place: "Sitka, Baranof Island, Alaska",
+    country: "United States",
+    lat: 57.05,
+    lng: -135.34,
+    tz: "America/Sitka",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["sF5hFDGN20Y"] },
+    expect: { title: ["Sitka"] },
+    credit: { name: "EarthCam", url: "https://www.earthcam.com/usa/alaska/sitka" },
+    headline: "Fishing boats and forested mountains on Sitka's harbor in Southeast Alaska.",
+    looking:
+      "A harbor view with mountains behind and soft light. A cached copy of EarthCam's Sitka page shows a camera over Crescent Bay, but I cannot confirm this stream uses that vantage.",
+    watchFor: [
+      "Fishing boats coming and going",
+      "Low cloud lifting off the mountains",
+      "Long summer evenings with soft light",
+    ],
+    history:
+      "Sitka is a fishing town on Baranof Island. EarthCam's page calls it famous for commercial and recreational fishing. Mount Edgecumbe, a young volcano on Kruzof Island about 24 miles west, lies across Sitka Sound.",
+    facts: [
+      "Mount Edgecumbe stands 3,201 feet on Kruzof Island",
+      "The volcano lies roughly 24 miles west of Sitka",
+    ],
+    sources: [
+      { label: "EarthCam Sitka", url: "https://earthcam.com/usa/alaska/sitka" },
+      { label: "Edgecumbe volcano (USGS)", url: "https://www.usgs.gov/media/images/edgecumbe-volcano-seen-sitka-alaska" },
+    ],
+  },
+  {
+    id: "mendenhall-glacier",
+    name: "Mendenhall Glacier and Mendenhall Lake",
+    place: "Mendenhall Glacier, Juneau, Alaska",
+    country: "United States",
+    lat: 58.43,
+    lng: -134.54,
+    tz: "America/Juneau",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["jJI5w_RVGtQ"] },
+    expect: { title: ["Mendenhall", "Glacier"] },
+    credit: { name: "explore.org with Tongass National Forest (stream re-posted by an Explore channel)", url: "https://explore.org/livecams/tongass-national-forest/tongass-mendenhall-glacier" },
+    headline: "A retreating Alaskan glacier and its lake, watched from the Tongass National Forest.",
+    looking:
+      "A view of Mendenhall Glacier across Mendenhall Lake, with mountains behind. The camera is part of explore.org's Tongass Mendenhall Glacier cam, in the national forest near Juneau. The exact position is not confirmed.",
+    watchFor: [
+      "Icebergs and ice floating on the lake",
+      "Clear, low light in the long summer evenings",
+      "Mountain goats on the cliffs near the glacier, if the title is right (not confirmed)",
+    ],
+    history:
+      "Mendenhall Lake formed as the glacier pulled back, and Wikipedia gives a retreat of about 1.75 miles since 1929. Retreat sped up in the 2000s, and a November 2025 KTOO report said the glacier has now left the lake. The Forest Service runs the nearby visitor center and other wildlife cams.",
+    facts: [
+      "The glacier has retreated about 1.75 miles (2.82 km) since 1929, per Wikipedia",
+      "Between 1998 and 2020, ice on the lake vanished at about 148 feet a year, against about 56 feet a year for ice on bedrock",
+      "A November 2025 report said the glacier had officially receded out of Mendenhall Lake",
+    ],
+    sources: [
+      { label: "explore.org, Tongass Mendenhall Glacier", url: "https://explore.org/livecams/tongass-national-forest/tongass-mendenhall-glacier" },
+      { label: "Mendenhall Glacier (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mendenhall_Glacier" },
+      { label: "KTOO, Mendenhall Glacier has receded from the lake", url: "https://www.ktoo.org/2025/11/25/mendenhall-glacier-has-officially-receded-from-mendenhall-lake/" },
+    ],
+  },
+  {
+    id: "brooklyn-bridge-earthcam",
+    name: "Brooklyn Bridge and Manhattan Bridge",
+    place: "East River, Brooklyn Bridge, New York City",
+    country: "United States",
+    lat: 40.7061,
+    lng: -73.9969,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["tErYxn2UM5Y"] },
+    expect: { title: ["Brooklyn Bridge"] },
+    credit: { name: "EarthCam", url: "https://www.earthcam.com/usa/newyork/brooklynbridge/" },
+    headline: "Two East River bridges and the Manhattan skyline from a high vantage point.",
+    looking:
+      "A high view taking in the Brooklyn Bridge and the Manhattan Bridge beyond, with the city around them. EarthCam runs more than one Brooklyn Bridge camera, so the exact position of this one is not confirmed.",
+    watchFor: [
+      "Evening light as the bridge lamps come on",
+      "Ferries and boats on the East River",
+      "Clear days after rain, when the skyline is sharpest",
+    ],
+    history:
+      "The Brooklyn Bridge opened on May 24, 1883, as the first fixed crossing of the East River, and was then the longest suspension bridge in the world with a main span of 1,595.5 feet. The Manhattan Bridge opened in 1909 just upriver. EarthCam, a webcam company, hosts the feed.",
+    facts: [
+      "Brooklyn Bridge main span is 1,595.5 feet (486.3 m), total length with approaches 6,016 feet",
+      "It was designated a National Historic Landmark in 1964",
+      "The Manhattan Bridge first opened to traffic in 1909",
+    ],
+    sources: [
+      { label: "EarthCam Brooklyn Bridge cam", url: "https://earthcam.com/usa/newyork/brooklynbridge" },
+      { label: "Brooklyn Bridge (Wikipedia)", url: "https://en.wikipedia.org/wiki/Brooklyn_Bridge" },
+      { label: "EarthCam (Wikipedia)", url: "https://en.wikipedia.org/wiki/EarthCam" },
+    ],
+  },
+  {
+    id: "statue-of-liberty-earthcam",
+    name: "Statue of Liberty at Sunset",
+    place: "Liberty Island, New York Harbor",
+    country: "United States",
+    lat: 40.6892,
+    lng: -74.0445,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["o5Ie_LpZ9uk"] },
+    expect: { title: ["Statue of Liberty"] },
+    credit: { name: "EarthCam", url: "https://www.earthcam.com/press/press-details.php?id=460" },
+    headline: "Lady Liberty on her island in New York Harbor, best at sunrise or sunset.",
+    looking:
+      "A view of the Statue of Liberty across the harbor, at its best as a silhouette against a sunset sky. EarthCam runs several Statue cams (torch, crown, harbor), and one source says the main Statue cam looks from Brooklyn, but the exact spot is not confirmed.",
+    watchFor: [
+      "Sunset silhouettes, usually the best light of the day",
+      "Ferries running to Liberty and Ellis Islands",
+      "Floodlights on the statue after dark",
+    ],
+    history:
+      "The statue was dedicated on October 28, 1886, and stands on Liberty Island. EarthCam donated camera equipment to the National Park Service, which includes torch and crown views. The torch has been closed to visitors since 1916. The cams later moved from HD to 4K.",
+    facts: [
+      "The copper statue is 151 feet 1 inch tall, and 305 feet 1 inch from ground to torch including the pedestal",
+      "It was dedicated on October 28, 1886",
+      "The torch has been closed to the public since 1916",
+    ],
+    sources: [
+      { label: "Statue of Liberty (Wikipedia)", url: "https://en.wikipedia.org/wiki/Statue_of_Liberty" },
+      { label: "EarthCam press release", url: "https://www.earthcam.com/press/press-details.php?id=460" },
+      { label: "DNAinfo, new Statue of Liberty torch cams", url: "https://www.dnainfo.com/new-york/20111024/downtown/new-statue-of-liberty-torch-cams-offer-stunning-city-views" },
+    ],
+  },
+  {
+    id: "siesta-key-beach",
+    name: "Siesta Key Beach",
+    place: "Siesta Beach, Siesta Key, Sarasota, Florida",
+    country: "United States",
+    lat: 27.2663,
+    lng: -82.546,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["NLhxcyzXQxM"] },
+    expect: { title: ["Siesta Key", "Siesta"] },
+    credit: { name: "Siesta Beach Live (channel; Sarasota County also lists a Siesta Key beach cam)", url: "https://www.visitsarasota.com/siesta-key-beach-cam" },
+    headline: "White quartz sand, Gulf surf and lifeguard towers on a famous Florida beach.",
+    looking:
+      "A beach-level view of the pale sand and blue Gulf water, with lifeguard stations visible. The Siesta Key Chamber notes four lifeguard stations and lifeguards on duty seven days a week.",
+    watchFor: [
+      "Sunset over the Gulf, the main event each evening",
+      "Bright white sand in midday sun",
+      "Busy weekends and spring break crowds",
+    ],
+    history:
+      "The island's name began to be used shortly after 1907, from a residential development on its north side, and was made official in 1952. Sarasota County bought the beach property in 1954 for a public beach, and began restoring dunes in 1983. The sand is about 99 percent quartz, carried by rivers from the southern Appalachians over millennia.",
+    facts: [
+      "Sand is about 99 percent quartz (Wikipedia), traced to the southern Appalachians by a county marker",
+      "The county bought the beach in 1954",
+      "Lifeguards are on duty seven days a week",
+    ],
+    sources: [
+      { label: "Siesta Beach (Wikipedia)", url: "https://en.wikipedia.org/wiki/Siesta_Beach" },
+      { label: "Visit Sarasota, Siesta Key Beach Cam", url: "https://www.visitsarasota.com/siesta-key-beach-cam" },
+      { label: "Historical Marker Database, Siesta Beach", url: "https://www.hmdb.org/m.asp?m=146239" },
+    ],
+  },
+  {
+    id: "bokeelia-pier-sunset",
+    name: "Bokeelia Pier Sunset",
+    place: "Bokeelia, northern tip of Pine Island, Florida",
+    country: "United States",
+    lat: 26.715,
+    lng: -82.15,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["1yGtTaJ33jY"] },
+    expect: { title: ["Bokeelia"] },
+    credit: { name: "Cape Weather", url: "https://www.youtube.com/watch?v=1yGtTaJ33jY" },
+    headline: "Sunsets over a Gulf-side fishing pier at the quiet north end of Pine Island.",
+    looking:
+      "A pan-tilt-zoom camera that swings toward the pier and palms at sunrise and sunset. At sunset the pier and a palm stand in silhouette against the sky. The exact camera spot is not confirmed.",
+    watchFor: [
+      "Sunset color, usually the best minutes of the day",
+      "Pelicans and fishing boats near the pier",
+      "Calm mornings for sunrise views",
+    ],
+    history:
+      "Bokeelia sits at the northern tip of Pine Island in Lee County, and the Calusa lived on the island for over 2,000 years. Settlers arrived from 1873, and Bokeelia's first post office opened in a store in 1904. The century-old pier has been damaged repeatedly, including by Hurricanes Helene and Milton.",
+    facts: [
+      "Bokeelia had a 2020 population of 1,855",
+      "In 1906 its tiny post office was known as the smallest in the nation",
+      "The Bokeelia fishing pier was damaged by Hurricanes Helene and Milton",
+    ],
+    sources: [
+      { label: "Bokeelia, Florida (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bokeelia,_Florida" },
+      { label: "Museum of the Islands, Bokeelia's first post office", url: "https://www.museumoftheislands.com/bokeelias-first-post-office/" },
+      { label: "Visit Fort Myers, Bokeelia Fishing Pier", url: "https://www.visitfortmyers.com/listing/bokeelia-fishing-pier/37760" },
+    ],
+  },
+  {
+    id: "wailea-beach-marriott",
+    name: "Wailea Beach and Shoreline",
+    place: "Wailea, Maui",
+    country: "United States (Hawaii)",
+    lat: 20.6879,
+    lng: -156.4417,
+    tz: "Pacific/Honolulu",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["GL_2CrLwSDA"] },
+    expect: { title: ["Wailea", "Maui"] },
+    credit: { name: "Ozolio Live (at Wailea Beach Resort Marriott)", url: "https://www.youtube.com/watch?v=GL_2CrLwSDA" },
+    headline: "Palms, blue sea and Maui sun from the Wailea shoreline.",
+    looking:
+      "A resort camera on the Wailea Beach Resort Marriott looks out over palms and the blue Pacific. The resort sits on a rocky stretch of shoreline next to Ulua Beach, so the view is of a tropical coast with sandy coves nearby.",
+    watchFor: [
+      "Morning light, when the sea is calmest",
+      "Humpback whale spouts offshore in winter (roughly December to April)",
+      "Late afternoon sun on the palms",
+    ],
+    history:
+      "The resort opened in the 1970s (one guide says 1976 as the Intercontinental) and later ran under Outrigger before becoming a Marriott in 2003, according to travel sources. A reported $100 million renovation reopened it in December 2016.",
+    facts: [
+      "Sources report a $100 million renovation that debuted December 24, 2016, with 547 redesigned rooms and suites.",
+      "The resort is next to Ulua Beach on a rocky shoreline.",
+    ],
+    sources: [
+      { label: "Wailea Beach Resort Marriott (Maui Hawaii guide)", url: "https://www.mauihawaii.org/hotels-condos/wailea-marriott/" },
+      { label: "TravelAge West, Marriott makeover in Maui", url: "https://www.travelagewest.com/Travel/Hotels/Marriott-Makeover-in-Maui" },
+    ],
+  },
+  {
+    id: "sheraton-kauai-poipu",
+    name: "Poipu Shore at the Sheraton Kauai",
+    place: "Poipu, south shore of Kauai",
+    country: "United States (Hawaii)",
+    lat: 21.8765,
+    lng: -159.458,
+    tz: "Pacific/Honolulu",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["tuj4OvU6UZI"] },
+    expect: { title: ["Kauai", "Sheraton"] },
+    credit: { name: "Ozolio Plus (at Sheraton Kauai Resort)", url: "https://www.youtube.com/watch?v=tuj4OvU6UZI" },
+    headline: "A palm-lined Kauai cove and blue water on the sunny south shore.",
+    looking:
+      "A camera at the Sheraton Kauai Resort looks over the resort's oceanfront on Poipu's shoreline, with palms framing blue water. The south shore is Kauai's driest and sunniest side.",
+    watchFor: [
+      "Surf breaking on the rocks after south swells in summer",
+      "Morning light on the water",
+      "Monk seals or turtles occasionally resting on nearby beaches (not guaranteed)",
+    ],
+    history:
+      "The Sheraton Kauai sits on about 18 to 20 acres at Poipu Beach. Starwood Hotels bought the property for about $40 million on March 3, 2004, having managed it for its previous owner, Obayashi Corporation.",
+    facts: [
+      "Starwood closed on the purchase of the resort on March 3, 2004 for about $40 million.",
+      "Sources give room counts between 391 and 413.",
+    ],
+    sources: [
+      { label: "Globest, Starwood buys island hotel for $40M", url: "https://www.globest.com/2004/03/08/starwood-buys-island-hotel-for-40m" },
+      { label: "Sheraton Kauai Resort (Travelocity)", url: "https://www.travelocity.com/Kauai-Island-Hotels-Sheraton-Kauai-Resort.h3693.Hotel-Information" },
+    ],
+  },
+  {
+    id: "scrub-island-bvi",
+    name: "Scrub Island Marina",
+    place: "Scrub Island, off Tortola, British Virgin Islands",
+    country: "British Virgin Islands",
+    lat: 18.4515,
+    lng: -64.428,
+    tz: "America/Tortola",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["t55kv94nEzc"] },
+    expect: { title: ["Scrub Island", "Virgin"] },
+    credit: { name: "EarthCam (with Scrub Island Resort, Spa & Marina)", url: "https://earthcam.com/world/britishvirginislands/tortola" },
+    headline: "Clear water, a busy marina and green BVI hills on a bright day.",
+    looking:
+      "An EarthCam camera at Scrub Island Resort, Spa & Marina looks over the 55-slip marina, with turquoise water and hills beyond. The island lies about 1.5 miles off Tortola.",
+    watchFor: [
+      "Yachts arriving and docking, especially in the winter charter season",
+      "Sailboats crossing the channel toward Tortola",
+      "Squalls passing in the afternoon",
+    ],
+    history:
+      "Local legend says the island was named for pirates who anchored to scrub barnacles off their hulls. Gene Tonkonogy bought it in 1956, and the current resort opened in July 2010. Hurricane Irma damaged it in 2017, and the resort reopened in October 2018.",
+    facts: [
+      "The marina has 55 slips, five able to take superyachts up to 48 metres.",
+      "The resort was the Caribbean's first Autograph Collection member before returning to independent status.",
+    ],
+    sources: [
+      { label: "EarthCam Tortola", url: "https://earthcam.com/world/britishvirginislands/tortola" },
+      { label: "Scrub Island Resort Facts", url: "https://www.scrubisland.com/resort-facts/" },
+      { label: "Superyachts.com, Scrub Island", url: "https://www.superyachts.com/lifestyle/story/walk-in-the-footsteps-of-columbus-at-scrub-island-resort,-spa-and-marina-4445/" },
+    ],
+  },
+  {
+    id: "ushuaia-beagle-channel",
+    name: "Ushuaia and the Martial Range",
+    place: "Ushuaia, Tierra del Fuego",
+    country: "Argentina",
+    lat: -54.8019,
+    lng: -68.303,
+    tz: "America/Argentina/Ushuaia",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["FKu3uOfk3qY"] },
+    expect: { title: ["Ushuaia"] },
+    credit: { name: "Tierra del Fuego Live", url: "https://www.youtube.com/watch?v=FKu3uOfk3qY" },
+    headline: "Alpenglow on the peaks above the southernmost city in the world.",
+    looking:
+      "A city camera looks across Ushuaia toward the Martial mountains, with the Beagle Channel on the other side of town. The title (Camaras Ushuaia) suggests a set of cameras, so the view may change.",
+    watchFor: [
+      "Alpenglow on the peaks at sunrise and sunset",
+      "Cruise and expedition ships at the pier, especially in the southern summer",
+      "Fast-moving weather: snow dusting the ridges even in summer",
+    ],
+    history:
+      "Ushuaia was founded on 12 October 1884 by Augusto Lasserre. It is the capital of Tierra del Fuego and a main gateway for Antarctic voyages. It is commonly called the southernmost city in the world, a title contested by Puerto Williams across the channel in Chile.",
+    facts: [
+      "Ushuaia sits between the Martial range to the north and the Beagle Channel to the south.",
+      "It is one of five internationally recognized Antarctic gateway cities.",
+    ],
+    sources: [
+      { label: "ESA, Ushuaia, Argentina", url: "https://earth.esa.int/web/earth-watching/image-of-the-week/content/-/article/ushuaia-argentina" },
+      { label: "Silversea, Ushuaia", url: "https://www.silversea.com/blog/destinations/south-america/cruise-to-the-end-of-the-world-exploring-ushuaias-remarkable-landscape" },
+    ],
+  },
+  {
+    id: "boteti-river-zebra",
+    name: "Boteti River Zebra Migration",
+    place: "Boteti River, Makgadikgadi region",
+    country: "Botswana",
+    lat: -20.4,
+    lng: 24.4,
+    tz: "Africa/Gaborone",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["7hKbyXxWT2k"] },
+    night: true,
+    expect: { title: ["Boteti", "Zebra"] },
+    credit: { name: "Africam, with explore.org and Meno a Kwena (Natural Selection)", url: "https://africam.com/new-camera-alert-meno-a-kwena/" },
+    headline: "Zebra, elephants and wildebeest come to drink at the Boteti River.",
+    looking:
+      "A camera on the banks of the Boteti River in the Makgadikgadi region watches animals coming to the water, with zebra herds and elephants in frame. Explorersweb notes its soundscape is a highlight.",
+    watchFor: [
+      "Zebra herds arriving to drink, strongest when the river holds water",
+      "Elephants at the water in the dry season",
+      "Dawn and dusk, when activity peaks",
+    ],
+    history:
+      "Zebras move between the Makgadikgadi Pans and the Boteti River in search of water and grazing, a round trip of about 580 km in the Okavango-linked population. Fences from the 1950s disrupted the route. Africam announced this camera on July 18, 2025, in partnership with Meno a Kwena.",
+    facts: [
+      "Africam says up to 30,000 zebra and wildebeest cross the plains in search of water.",
+      "The Boteti sometimes stops flowing and holds only pools, depending on water leaving the Okavango Delta.",
+    ],
+    sources: [
+      { label: "Africam, New Camera Alert: Meno a Kwena", url: "https://africam.com/new-camera-alert-meno-a-kwena/" },
+      { label: "Explorersweb, best wildlife cams", url: "https://explorersweb.com/best-wildlife-cams-october/" },
+      { label: "Audley Travel, zebra migration", url: "https://www.audleytravel.com/us/botswana/country-guides/zebra-migration" },
+    ],
+  },
+  {
+    id: "rosies-pan-kruger",
+    name: "Rosie's Pan Waterhole",
+    place: "Balule Nature Reserve, Greater Kruger, Limpopo",
+    country: "South Africa",
+    lat: -24.17,
+    lng: 31.05,
+    tz: "Africa/Johannesburg",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["Cq2qCph6Lx8"] },
+    night: true,
+    expect: { title: ["Rosie"] },
+    credit: { name: "Africam", url: "https://africam.com/wildlife/stream/rosies-pan" },
+    headline: "Elephants drink and mirror themselves in a quiet bush waterhole.",
+    looking:
+      "A camera in a hide at a secluded waterhole near Naledi Game Lodge in Balule Nature Reserve, part of the Greater Kruger. Because it is remote, the camera is fully solar powered.",
+    watchFor: [
+      "Elephant herds drinking, often in the heat of the day",
+      "Dusk and night visits by lion, hyena and other animals under infrared",
+      "Dry season (roughly May to October), when the pan draws the most animals",
+    ],
+    history:
+      "Balule is one of the private reserves that share unfenced borders with Kruger National Park. Africam runs several live cameras in the area, and Rosie's Pan is hosted by Naledi Game Lodge. The camera runs on solar power because of its remote location.",
+    facts: [
+      "The camera is completely solar powered.",
+      "Naledi Game Lodge is in a private reserve within the Greater Kruger National Park.",
+    ],
+    sources: [
+      { label: "Africam, Rosie's Pan", url: "https://africam.com/wildlife/stream/rosies-pan" },
+      { label: "Africam, Naledi Bush Lodge", url: "https://africam.com/lodge/naledi-bush-lodge" },
+      { label: "Africa Freak, Naledi Rosie's Pan", url: "https://africafreak.com/naledi-rosies-pan" },
+    ],
+  },
+  {
+    id: "mara-bushtops-salt-lick",
+    name: "Mara Bushtops Salt Lick",
+    place: "Mara Bushtops camp, eastern edge of the Maasai Mara ecosystem",
+    country: "Kenya",
+    lat: -1.45,
+    lng: 35.35,
+    tz: "Africa/Nairobi",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["xXZqU5vnEug"] },
+    night: true,
+    expect: { title: ["Mara Bushtops", "Maasai Mara"] },
+    credit: { name: "Bushtops Safaris (Mara Bushtops camp)", url: "https://www.youtube.com/watch?v=xXZqU5vnEug" },
+    headline: "A natural salt lick in front of a safari camp, visited by giraffe, zebra and elephant.",
+    looking:
+      "The camera looks out over the natural salt lick in front of Mara Bushtops camp, where animals come to take minerals. Infrared lets it keep showing visitors after dark.",
+    watchFor: [
+      "Giraffes and zebra drifting in during daylight, busiest roughly 10am to 4pm Kenya time",
+      "Elephants and buffalo at the lick, sometimes after dark under infrared",
+      "Predators such as lions or leopards showing up at dusk or night",
+    ],
+    history:
+      "Mara Bushtops is a 12-tent camp that sits in front of what press coverage calls the largest natural salt lick in the Masai Mara. The camp launched this webcam in late 2023 so people could watch the lick from anywhere. It is described as hosted on the Bushtops YouTube channel and archives the previous 12 hours of footage.",
+    facts: [
+      "The camp has 12 tents and sits on the eastern edge of the Masai Mara ecosystem.",
+      "Guests reach it by light aircraft to Siana Springs airstrip or by road via Narok and Sekenani.",
+    ],
+    sources: [
+      { label: "Mara Bushtops launches new webcam (ATTA)", url: "https://atta.travel/resource/mara-bushtops-launches-new-webcam-to-the-wild.html" },
+      { label: "View Kenya's wildlife 24/7 (Tourism Update)", url: "https://www.tourismupdate.com/article/view-kenyas-wildlife-247" },
+      { label: "Mara Bushtops Camp (safari.com)", url: "https://www.safari.com/mara-bushtops" },
+    ],
+  },
+  {
+    id: "nkorho-waterhole",
+    name: "Nkorho Bush Lodge Waterhole",
+    place: "Nkorho Bush Lodge, northern Sabi Sand Private Game Reserve",
+    country: "South Africa",
+    lat: -24.72,
+    lng: 31.45,
+    tz: "Africa/Johannesburg",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["dIChLG4_WNs"] },
+    night: true,
+    expect: { title: ["Nkorho"] },
+    credit: { name: "Africam (with Nkorho Bush Lodge)", url: "https://africam.com/lodge/nkorho-bush-lodge" },
+    headline: "A bushveld waterhole where buffalo herds and lion prides turn up.",
+    looking:
+      "The camera is positioned at a waterhole not far from Nkorho Bush Lodge in the northern Sabi Sand. It often catches large buffalo herds and lion prides, plus elephants, hyenas and the odd leopard.",
+    watchFor: [
+      "Lions at the water, often around dawn and dusk",
+      "Buffalo herds arriving in the heat of the day",
+      "Hyenas and leopards after dark",
+    ],
+    history:
+      "Nkorho Bush Lodge sits in the Sabi Sand Private Game Reserve, which shares an unfenced border with Kruger National Park. Africam has streamed from the lodge's waterhole for years and it has become a community favourite. Recent Africam posts show hyenas, a leopard visit and elephants at the water.",
+    facts: [
+      "Sabi Sand shares an unfenced boundary with Kruger National Park.",
+      "The lodge is a small thatched camp, with sources giving six to eight units.",
+    ],
+    sources: [
+      { label: "Nkorho Bush Lodge, Africam", url: "https://africam.com/lodge/nkorho-bush-lodge" },
+      { label: "Nkorho stream, Africam", url: "https://www.africam.com/wildlife/stream/nkorho" },
+    ],
+  },
+  {
+    id: "stony-point-penguins",
+    name: "Stony Point Penguin Colony",
+    place: "Stony Point Nature Reserve, Betty's Bay, Western Cape",
+    country: "South Africa",
+    lat: -34.3722,
+    lng: 18.8967,
+    tz: "Africa/Johannesburg",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["l8eYe_CP1F4"] },
+    expect: { title: ["Stony Point", "Penguin"] },
+    credit: { name: "explore.org with CapeNature", url: "https://www.capenature.co.za/reserves/stony-point-nature-reserve" },
+    headline: "African penguins nesting among the rocks and surf of a mainland colony.",
+    looking:
+      "The camera watches penguins on the rocks near the water at Stony Point, among the nests. Cormorants and gulls share the shoreline.",
+    watchFor: [
+      "Penguins porpoising in and out through the surf",
+      "Nesting and chick feeding",
+      "Cormorants and rock hyraxes on nearby rocks",
+    ],
+    history:
+      "Stony Point is a CapeNature reserve at Betty's Bay, on the site of the old Waaygat whaling station. It is described as the third largest breeding colony of African penguins in the world, and one of the few easy to reach on the mainland. Visitors walk a boardwalk above the birds.",
+    facts: [
+      "Four cormorant species nest on the nearby rocks.",
+      "The reserve opens 08:00 to 16:30.",
+    ],
+    sources: [
+      { label: "Stony Point Nature Reserve (CapeNature)", url: "https://www.capenature.co.za/reserves/stony-point-nature-reserve" },
+      { label: "Stony Point penguin colony (Birdingplaces)", url: "https://www.birdingplaces.eu/birdingplaces/south-africa/stony-point-penguin-colony" },
+    ],
+  },
+  {
+    id: "isla-tova-penguins",
+    name: "Isla Tova Magellanic Penguin Colony",
+    place: "Isla Tova, Patagonia Azul Provincial Park, Chubut",
+    country: "Argentina",
+    lat: -44.3,
+    lng: -65.4,
+    tz: "America/Argentina/Buenos_Aires",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["mrJ4JF2MovU"] },
+    expect: { title: ["Isla Tova", "Magellanic"] },
+    credit: { name: "CONICET (Flavio Quintana's lab) with Rewilding Argentina and explore.org", url: "https://www.youtube.com/watch?v=mrJ4JF2MovU" },
+    headline: "A dense Magellanic penguin colony on a remote Patagonian island.",
+    looking:
+      "The camera looks across nests and burrows of Magellanic penguins on Isla Tova. The system runs on solar panels, batteries and antennas.",
+    watchFor: [
+      "Pairs arriving to nest from October",
+      "Chicks in the burrows later in the season",
+      "Imperial cormorants and southern giant petrels nearby",
+    ],
+    history:
+      "Cameras were installed by CONICET researcher Flavio Quintana on three uninhabited islands, Tova, Tovita and Gran Robredo. They let researchers study breeding without disturbing the birds. Rewilding Argentina collaborated and the Chubut government supported it.",
+    facts: [
+      "The colony shares the park with cormorants and giant petrels.",
+      "Streams run 24 hours during the breeding season.",
+    ],
+    sources: [
+      { label: "CONICET streams return (Noticias Ambientales)", url: "https://noticiasambientales.com/environment-en/conicet-streams-return-now-featuring-the-intimate-life-of-magellanic-penguins-on-chubut-islands/" },
+      { label: "Streaming cameras to study marine fauna (Noticias Ambientales)", url: "https://noticiasambientales.com/science/research-in-chubut-streaming-cameras-to-study-marine-fauna-in-remote-areas/" },
+    ],
+  },
+  {
+    id: "isla-tovita-whales",
+    name: "Isla Tovita Whales and Seascape",
+    place: "Isla Tovita, Patagonia Azul Provincial Park, Chubut",
+    country: "Argentina",
+    lat: -44.3,
+    lng: -65.4,
+    tz: "America/Argentina/Buenos_Aires",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["BlpneEUfK-0"] },
+    expect: { title: ["Tovita", "Whales"] },
+    credit: { name: "CONICET with Rewilding Argentina and explore.org", url: "https://www.youtube.com/watch?v=BlpneEUfK-0" },
+    headline: "Open Patagonian sea where humpbacks and other whales pass.",
+    looking:
+      "A seascape camera on Isla Tovita looking out over open water, where whales are sometimes seen. It is one of the cameras on the park's islands.",
+    watchFor: [
+      "Blows and breaches on calm days",
+      "Seabirds crossing the frame",
+      "Morning light on flat water",
+    ],
+    history:
+      "Tovita is one of three islands, with Tova and Gran Robredo, fitted with CONICET cameras in Patagonia Azul Provincial Park. The park's whale research has photo-identified humpback and sei whales, and recorded a blue whale. Southern right whales breed in nearby Golfo Nuevo from May to December.",
+    facts: [
+      "Researchers recorded a blue whale in the park, a first there.",
+      "Whales have come within five meters of shore at Bahia Camarones.",
+    ],
+    sources: [
+      { label: "Streaming cameras to study marine fauna (Noticias Ambientales)", url: "https://noticiasambientales.com/science/research-in-chubut-streaming-cameras-to-study-marine-fauna-in-remote-areas/" },
+      { label: "Secret corner of Blue Patagonia (Noticias Ambientales)", url: "https://noticiasambientales.com/tourism/the-secret-corner-of-blue-patagonia-to-watch-whales-a-silent-refuge-on-the-chubut-coast/" },
+    ],
+  },
+  {
+    id: "big-sur-condor-sanctuary",
+    name: "Big Sur Condor Sanctuary",
+    place: "Ventana Wildlife Society Condor Sanctuary, Big Sur, California",
+    country: "United States",
+    lat: 36.24,
+    lng: -121.69,
+    tz: "America/Los_Angeles",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["2sFs4U7F2-E"] },
+    expect: { title: ["Condor", "Big Sur"] },
+    credit: { name: "Ventana Wildlife Society with explore.org", url: "https://www.ventanaws.org/condor_cam.html" },
+    headline: "Wild California condors landing at a release pen above the Big Sur coast.",
+    looking:
+      "The camera watches the release pen and surrounding perches at the sanctuary. Wild condors that visit regularly can be seen feeding and resting.",
+    watchFor: [
+      "Condors soaring in on afternoon thermals",
+      "Birds gathering at the pen and perches",
+      "Quiet mornings with birds sunning",
+    ],
+    history:
+      "Ventana Wildlife Society has released condors at Big Sur since 1997. Its webcam, from 2013 with the Oakland Zoo, was billed as the first to stream wild condors live. A 2020 wildfire destroyed the research building, pens and other facilities.",
+    facts: [
+      "The central California population is over 100 condors, and about half visit Big Sur.",
+      "The sanctuary covers about 80 acres.",
+    ],
+    sources: [
+      { label: "Condor Webcam (Ventana Wildlife Society)", url: "https://www.ventanaws.org/condor_cam.html" },
+      { label: "Ventana Wildlife Society (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ventana_Wildlife_Society" },
+      { label: "Wildfire strikes condor sanctuary (The Wildlife Society)", url: "https://wildlife.org/watch-wildfire-strikes-california-condor-sanctuary/" },
+    ],
+  },
+  {
+    id: "scarlet-macaw-high-feeder",
+    name: "Scarlet Macaw High Canopy Feeder",
+    place: "Punta Islita, Nicoya Peninsula, Guanacaste",
+    country: "Costa Rica",
+    lat: 9.857,
+    lng: -85.38,
+    tz: "America/Costa_Rica",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["8DRsVKLC2co"] },
+    expect: { title: ["Scarlet Macaws", "Canopy Feeder"] },
+    credit: { name: "Macaw Recovery Network with explore.org", url: "https://macawrecoverynetwork.org/" },
+    headline: "Wild scarlet macaws drop in at a feeder high in the canopy of a Costa Rican forest.",
+    looking:
+      "A raised feeder platform among the tree branches where released and wild-born scarlet macaws come to eat. The camera is set close, so the birds fill the frame and you can see their feather detail.",
+    watchFor: [
+      "Pairs of macaws squabbling over the best perch",
+      "Early morning and late afternoon, when the birds are most active",
+      "Dry season (roughly December to April) for the clearest light",
+    ],
+    history:
+      "The Macaw Recovery Network has reintroduced scarlet macaws around Punta Islita on the Nicoya Peninsula since 2011, and the released population is now breeding in the wild. Supplemental feeding is a soft-release method that helps newly released birds find food while they learn the forest. The feeder is permitted for this purpose, as feeding wild macaws is otherwise illegal in Costa Rica.",
+    facts: [
+      "Scarlet macaws have been reintroduced at Punta Islita since 2011 and now breed in the wild.",
+      "The Macaw Recovery Network also runs a breeding center holding over 100 macaws, many destined for release.",
+    ],
+    sources: [
+      { label: "Macaw Recovery Network and Punta Islita (search result)", url: "https://wildnet.org/?p=3565" },
+      { label: "Macaw Recovery Network", url: "https://macawrecoverynetwork.org/?p=7470" },
+      { label: "explore.org macaw cams announcement", url: "https://explore.org/events/watch/ytb_utvrdZ6BlM" },
+    ],
+  },
+  {
+    id: "utopia-village-reef-wall",
+    name: "Utopia Village Reef Wall",
+    place: "Utopia Village, Utila, Bay Islands",
+    country: "Honduras",
+    lat: 16.09,
+    lng: -86.95,
+    tz: "America/Tegucigalpa",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["Sq-X4Ga1oyc"] },
+    expect: { title: ["Utopia Village", "Reef Cam"] },
+    credit: { name: "explore.org with Utopia Village Dive Resort", url: "https://www.youtube.com/watch?v=Sq-X4Ga1oyc" },
+    headline: "An underwater camera on a Caribbean reef wall off Utila, with rays and fish passing through.",
+    looking:
+      "A fixed camera at the edge of the reef wall off Utopia Village, a dive resort on Utila's southwest side. It looks out over open blue water where fish, turtles and the occasional ray cruise past.",
+    watchFor: [
+      "Spotted eagle rays gliding along the wall",
+      "Schools of fish in midday light",
+      "Whale sharks are seen around Utila roughly January to May, though not reliably on camera",
+    ],
+    history:
+      "Utila is the smallest of Honduras's three main Bay Islands, about 30 miles off the northern coast. It is well known for diving, and Utopia Village is a beach resort built beside an abundant reef. The explore.org camera is part of a set of year-round cameras on the island, hosted with the resort and explore.org's resident naturalist Mike Fitz.",
+    facts: [
+      "Utila lies roughly 30 miles (48 km) north of the Honduran mainland.",
+      "Dive operators list eagle rays and whale sharks among Utila's regular sightings.",
+    ],
+    sources: [
+      { label: "Utopia Village Underwater Play by Play (explore.org)", url: "https://explore.org/events/watch/ytb_cJo6VnjdoJ" },
+      { label: "Utopia Village Live Chat (explore.org)", url: "https://explore.org/events/watch/ytb_K6SPHJUQXM" },
+      { label: "Utopia Village on PADI", url: "https://padi.com/dive-center/honduras/utopia-village-u-dive" },
+    ],
+  },
+  {
+    id: "coral-city-camera",
+    name: "Coral City Camera, PortMiami",
+    place: "East end of PortMiami, Biscayne Bay, Miami",
+    country: "United States",
+    lat: 25.774,
+    lng: -80.133,
+    tz: "America/New_York",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["7i8ARjIeM2k"] },
+    expect: { title: ["Coral City"] },
+    credit: { name: "Coral Morphologic", url: "https://www.youtube.com/watch?v=7i8ARjIeM2k" },
+    headline: "A 360-degree camera on a wild urban reef beside Miami's cruise port.",
+    looking:
+      "An underwater camera about ten feet down on a reef at the easternmost point of PortMiami. It watches corals, sponges and a steady parade of local fish in the shipping channel's shadow.",
+    watchFor: [
+      "Sharks and large fish passing through, often at dusk",
+      "Clearer water on incoming tides",
+      "The coral colonies themselves, which change slowly over weeks",
+    ],
+    history:
+      "Coral City Camera was deployed in 2019 by Coral Morphologic, a duo of marine biologist Colin Foord and musician Jared McKay, as an art and science project. It was supported by grants including Knight Foundation and National Endowment for the Arts funding, and recordings have been offered to researchers. Foord has reported more than 185 fish species seen on it.",
+    facts: [
+      "The camera sits roughly ten feet deep at PortMiami's east end.",
+      "Foord reported 157 fish species in 2021 and over 185 by 2022.",
+    ],
+    sources: [
+      { label: "Coral's City (Burnaway)", url: "https://burnaway.org/magazine/corals-city" },
+      { label: "Local10 on the Coral City webcam", url: "https://local10.com/news/local/2022/08/24/popular-coral-city-webcam-exciting-scientists-over-health-of-reefs-that-are-dying-globally" },
+      { label: "Reef Builders", url: "https://reefbuilders.com/2023/10/09/coral-city-camera-is-an-underwater-live-stream-you-can-watch-all-day" },
+    ],
+  },
+  {
+    id: "monterey-jelly-cam",
+    name: "Monterey Bay Aquarium Jelly Cam",
+    place: "Monterey Bay Aquarium, Monterey, California",
+    country: "United States",
+    lat: 36.6183,
+    lng: -121.9018,
+    tz: "America/Los_Angeles",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["eQ_foBERmzA"] },
+    hours: [7, 19],
+    expect: { title: ["Jelly Cam"] },
+    credit: { name: "Monterey Bay Aquarium", url: "https://www.youtube.com/watch?v=eQ_foBERmzA" },
+    headline: "Pacific sea nettles pulse through blue water in a tall tank at Monterey Bay Aquarium.",
+    looking:
+      "A view of the Pacific sea nettle tank, with orange and gold bells drifting against deep blue. A camera hidden in the roof points down toward the front of the tall tank.",
+    watchFor: [
+      "Long frilled tentacles trailing behind each bell",
+      "Feeding time, when the jellies gather and move their mouth-arms",
+      "Quiet daytime hours with fewer visitors affecting the water",
+    ],
+    history:
+      "Monterey Bay Aquarium first displayed moon jellies in 1985 and opened a permanent jellies gallery in 1996 as part of the Open Sea wing. The sea nettle webcam launched around the aquarium's 30th anniversary and became its seventh webcam. The animals are bred in the aquarium since warm water has at times kept wild sea nettles away.",
+    facts: [
+      "The sea nettle is Chrysaora fuscescens, found along the eastern Pacific.",
+      "The stream includes ambient audio made for the exhibit.",
+    ],
+    sources: [
+      { label: "Live Science on the Jelly Cam", url: "https://livescience.com/48753-jellyfish-cam-monterey-bay.html" },
+      { label: "Monterey County Now on the launch", url: "https://www.montereycountynow.com/blogs/animal_blog/monterey-bay-aquarium-launches-jellyfish-webcam-or-as-one-local-calls-it-the-best-thing/article_74766000-69d8-11e4-be4c-03b681d44b44.html" },
+    ],
+  },
+  {
+    id: "monterey-open-sea-cam",
+    name: "Monterey Bay Aquarium Open Sea Cam",
+    place: "Monterey Bay Aquarium, Monterey, California",
+    country: "United States",
+    lat: 36.6183,
+    lng: -121.9018,
+    tz: "America/Los_Angeles",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["n_GpVsz4nHU"] },
+    hours: [7, 19],
+    expect: { title: ["Open Sea"] },
+    credit: { name: "Monterey Bay Aquarium", url: "https://www.youtube.com/watch?v=n_GpVsz4nHU" },
+    headline: "Tuna, sardines and turtles circle the aquarium's million-gallon open ocean tank.",
+    looking:
+      "A view into the Open Sea exhibit, a deep tank behind one of the world's largest single-paned windows. Schools of fish sweep across the blue while larger animals pass close to the glass.",
+    watchFor: [
+      "Bluefin and yellowfin tuna powering past",
+      "Schools of sardines turning together",
+      "Green sea turtles and pelagic rays at the window",
+    ],
+    history:
+      "The Open Sea galleries reopened in 2011 to highlight migrations across the Pacific. The tank holds about 1.2 million US gallons. An earlier renovation followed damage to structural glass tiles caused by turbulent swimming of large tuna.",
+    facts: [
+      "The exhibit holds roughly 1,200,000 US gallons.",
+      "The aquarium is one of very few to show both bluefin and yellowfin tuna.",
+    ],
+    sources: [
+      { label: "Monterey Bay Aquarium (Wikipedia)", url: "https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium" },
+      { label: "Wetpixel on the new exhibits", url: "https://wetpixel.com/articles/monterey-bay-aquarium-launches-new-exhibitions" },
+    ],
+  },
+  {
+    id: "calacademy-coral-reef",
+    name: "Philippine Coral Reef Tank",
+    place: "California Academy of Sciences, Golden Gate Park, San Francisco",
+    country: "United States",
+    lat: 37.7699,
+    lng: -122.4661,
+    tz: "America/Los_Angeles",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["je7nCiZhEJE"] },
+    expect: { title: ["Coral Reef"] },
+    credit: { name: "California Academy of Sciences", url: "https://calendar.calacademy.org/exhibits/philippine-coral-reef" },
+    headline: "A diver works through one of the deepest living coral reef displays in the world.",
+    looking:
+      "The Academy's Philippine Coral Reef tank, packed with colorful corals and reef fish. Divers sometimes appear while tending the exhibit.",
+    watchFor: [
+      "Divers feeding and maintaining the tank",
+      "Sharks and rays moving above the corals",
+      "Bright midday colors when the lights are fully up",
+    ],
+    history:
+      "The tank opened with the Academy's new building in Golden Gate Park in 2008. It holds about 212,000 gallons and stands roughly 25 feet tall. The Academy's exhibit page offers a livestreaming webcam of the reef.",
+    facts: [
+      "The tank holds about 212,000 gallons.",
+      "Visitors see it from above and through windows downstairs.",
+    ],
+    sources: [
+      { label: "Philippine Coral Reef exhibit page", url: "https://calendar.calacademy.org/exhibits/philippine-coral-reef" },
+      { label: "Academy press release", url: "https://calendar.calacademy.org/press/releases/world’s-deepest-living-coral-reef-display-to-debut-in-san-francisco" },
+    ],
+  },
+  {
+    id: "wolf-center-north",
+    name: "International Wolf Center North Camera",
+    place: "International Wolf Center, Ely, Minnesota",
+    country: "United States",
+    lat: 47.903,
+    lng: -91.867,
+    tz: "America/Chicago",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["5e4lsEe4Vew"] },
+    expect: { title: ["Wolf Center", "North"] },
+    credit: { name: "International Wolf Center with explore.org", url: "https://wolf.org/" },
+    headline: "Ambassador wolves roam a snowy enclosure in northern Minnesota.",
+    looking:
+      "One of two cameras on the International Wolf Center's wolf pack enclosure near Ely. It watches the ambassador wolves as they rest, play and patrol.",
+    watchFor: [
+      "Peak activity around 6 to 9 am and 5 to 8 pm Central",
+      "Winter, when snow makes the wolves easy to spot",
+      "Howling and pack greetings",
+    ],
+    history:
+      "The Center added two live cameras on explore.org in May 2020 through a partnership. The pack then included Axel, Grayson, Denali and Bolz. As of 2025 its exhibit pack was listed as Rieka, Blackstone, Caz, Cedar and Rowan.",
+    facts: [
+      "The Center's pack members are ambassador wolves in an enclosure.",
+      "Cameras may be switched off for health checks and maintenance.",
+    ],
+    sources: [
+      { label: "International Wolf Center partnership with explore.org", url: "https://northernwilds.com/international-wolf-center-announces-new-partnership-with-explore-org/" },
+      { label: "Wolf Center webcams", url: "https://wolf.org/wolves/webcams/webcam.asp" },
+    ],
+  },
+  {
+    id: "lucerne-chapel-bridge",
+    name: "Lucerne Chapel Bridge and Old Town",
+    place: "Lucerne (Luzern), on the River Reuss",
+    country: "Switzerland",
+    lat: 47.0517,
+    lng: 8.3075,
+    tz: "Europe/Zurich",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["QIt1FaDMnQc"] },
+    expect: { title: ["Luzern", "Lucerne"] },
+    credit: { name: "Tele1 (Zentralschweizer Fernsehen)", url: "https://www.youtube.com/watch?v=QIt1FaDMnQc" },
+    headline: "The covered wooden bridge and stone water tower in the middle of Lucerne.",
+    looking:
+      "A city view of the Chapel Bridge (Kapellbrücke) and the old town along the Reuss. The exact camera position was not confirmed.",
+    watchFor: [
+      "Swans and boats on the Reuss near the bridge",
+      "Soft evening light on the old town roofs",
+      "Clear mornings when the mountains show behind the town",
+    ],
+    history:
+      "The Chapel Bridge is a wooden footbridge with a roof, built in the 14th century (sources give dates from 1333 to 1365). The octagonal stone Water Tower beside it is older than the bridge and has served as a lookout, archive, treasury and prison. A fire on the night of 18 August 1993 destroyed most of the bridge and many of its painted roof panels. It was rebuilt and reopened in April 1994.",
+    facts: [
+      "The 1993 fire destroyed about two thirds of the bridge; the city council decided to rebuild it the same day.",
+      "Many of the triangular paintings under the roof today are facsimiles of the originals.",
+      "The Water Tower survived the fire, though its stone was damaged by the heat.",
+    ],
+    sources: [
+      { label: "Luzern Tourismus: Chapel Bridge webcam", url: "https://www.luzern.com/de/webcam/kapellbruecke" },
+      { label: "Kapellbruecke.com: A landmark is on fire", url: "https://www.kapellbruecke.com/en/stories/a-landmark-is-on-fire/" },
+      { label: "Luzern Tourismus: Chapel Bridge", url: "https://www.luzern.com/en/poi/chapel-bridge?type=1773135491" },
+    ],
+  },
+  {
+    id: "milan-skyline-porta-nuova",
+    name: "Milan Skyline",
+    place: "Milan, Lombardy",
+    country: "Italy",
+    lat: 45.4839,
+    lng: 9.1904,
+    tz: "Europe/Rome",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["dsoM6TYIkOI"] },
+    expect: { title: ["Milan", "Skyline"] },
+    credit: { name: "Espansione Tv", url: "https://www.youtube.com/watch?v=dsoM6TYIkOI" },
+    headline: "Milan's glass towers rising over the city in clear light.",
+    looking:
+      "A skyline view of Milan's modern towers, most likely the Porta Nuova district around Piazza Gae Aulenti. The camera's exact spot and direction were not confirmed.",
+    watchFor: [
+      "Clear, cold winter days when the Alps can show on the horizon",
+      "Towers lit up after sunset",
+      "Morning haze burning off over the business district",
+    ],
+    history:
+      "Porta Nuova is a large redevelopment on former railway land north of the city centre. Its UniCredit Tower, designed by Cesar Pelli, stands beside Porta Garibaldi station on Piazza Gae Aulenti. Wikipedia gives its spire height as 238 m, and it was long described as the tallest building in Italy.",
+    facts: [
+      "The UniCredit Tower is the headquarters of UniCredit and was designed by Cesar Pelli.",
+      "Height figures differ by source (231 m or 238 m with spire).",
+      "The district also holds the Bosco Verticale towers.",
+    ],
+    sources: [
+      { label: "Wikipedia: UniCredit Tower", url: "https://en.wikipedia.org/wiki/UniCredit_Tower" },
+      { label: "Wikipedia: Porta Nuova (Milan)", url: "https://en.wikipedia.org/wiki/Porta_Nuova_(Milan)" },
+    ],
+  },
+  {
+    id: "dawlish-sea-wall",
+    name: "Dawlish Sea Wall and Railway",
+    place: "Dawlish, Devon",
+    country: "United Kingdom",
+    lat: 50.5806,
+    lng: -3.464,
+    tz: "Europe/London",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["succ1fhHm7I"] },
+    expect: { title: ["Dawlish"] },
+    credit: { name: "Coast Cams (sponsored by Cofton Holidays)", url: "https://www.youtube.com/watch?v=succ1fhHm7I" },
+    headline: "Red cliffs, a sea wall and trains passing within reach of the waves.",
+    looking:
+      "A fixed view of the Dawlish sea wall and the railway line along the coast, with the red Devon cliffs behind. Sunrise lights up the sea wall, and trains run right along it.",
+    watchFor: [
+      "Trains passing along the sea wall",
+      "Storm waves breaking over the wall in winter",
+      "Sunrise over the sea, since the coast faces east",
+    ],
+    history:
+      "The South Devon Railway was built by Brunel and opened along this coast in the 1840s, with a sea wall to carry the line. It was planned with atmospheric propulsion, which was abandoned within about a year, and the line went over to steam. The wall has been battered by storms since the winter of 1872 to 1873, when it suffered major breaches.",
+    facts: [
+      "The atmospheric system failed partly because sea spray made the pipes hard to seal.",
+      "A surviving pumping house still stands near Dawlish station.",
+      "Cofton Holidays, the sponsor, is a holiday park near Dawlish Warren.",
+    ],
+    sources: [
+      { label: "Wikipedia: Dawlish", url: "https://en.wikipedia.org/wiki/Dawlish" },
+      { label: "Dawlish Trains: Sea Wall History", url: "https://www.dawlishtrains.com/history.html" },
+      { label: "Cofton Holidays", url: "https://coftonholidays.co.uk/accommodation/campsites-devon/campsite-on-devon-coast/" },
+    ],
+  },
+  {
+    id: "lyme-regis-harbour",
+    name: "Lyme Regis Harbour and The Cobb",
+    place: "Lyme Regis, Dorset",
+    country: "United Kingdom",
+    lat: 50.7222,
+    lng: -2.9338,
+    tz: "Europe/London",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["rulGLEdCHZU"] },
+    expect: { title: ["Lyme Regis"] },
+    credit: { name: "Dorset Council", url: "https://www.youtube.com/watch?v=rulGLEdCHZU" },
+    headline: "The curved stone arm of The Cobb wrapping a small Dorset harbour on the Jurassic Coast.",
+    looking:
+      "A high view over Lyme Regis harbour, taking in the boats inside the Cobb and the seafront beyond. The camera sits high up, looking across the harbour. The exact mounting point was not confirmed.",
+    watchFor: [
+      "Fishing boats and small craft moving in and out on the tide",
+      "Soft light over Lyme Bay near sunset",
+      "Waves breaking on the Cobb wall in a southwesterly blow",
+    ],
+    history:
+      "The Cobb is Lyme Regis's harbour wall, and the earliest known mention of it is from 1294, though it probably predates the town's 1284 royal charter. Storms damaged it repeatedly over the centuries. Much of what stands today dates from the late 18th and 19th centuries, using Portland stone, with the High Wall built in 1819-1820. It is Grade I listed.",
+    facts: [
+      "The steps known as Granny's Teeth appear in Jane Austen's Persuasion",
+      "The Cobb features in the 1981 film The French Lieutenant's Woman",
+      "The Cobb is Grade I listed",
+    ],
+    sources: [
+      { label: "Visit Dorset: The Cobb at Lyme Regis", url: "https://www.visit-dorset.com/lyme-regis/explore-discover/the-cobb/" },
+      { label: "Visit Dorset: Lyme Regis webcams", url: "https://www.visit-dorset.com/lyme-regis/webcams/" },
+      { label: "Dorset HER: The Cobb watching brief", url: "https://heritage.dorsetcouncil.gov.uk/Source/SDO21125" },
+    ],
+  },
+  {
+    id: "west-bay-harbour",
+    name: "Bridport Harbour at West Bay",
+    place: "West Bay, Bridport, Dorset",
+    country: "United Kingdom",
+    lat: 50.7107,
+    lng: -2.7598,
+    tz: "Europe/London",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["KoB32C-liwI"] },
+    expect: { title: ["Bridport", "West Bay"] },
+    credit: { name: "Dorset Council", url: "https://www.youtube.com/watch?v=KoB32C-liwI" },
+    headline: "A Georgian harbour tucked below golden Jurassic Coast cliffs.",
+    looking:
+      "An elevated view over Bridport Harbour at West Bay, taking in the harbour, piers and the beach beside it. Dorset Council describes a 360-degree West Bay camera covering the promenade, piers, harbour, beach and clifftop. The exact mounting point was not confirmed.",
+    watchFor: [
+      "Fishing boats and pleasure craft working the harbour mouth",
+      "Warm evening light on the East Cliff",
+      "Surf pushing shingle against the beach in winter storms",
+    ],
+    history:
+      "Bridport's harbour has moved twice, from about a mile inland to the coast, then roughly 270 metres west to its current site. It has been repeatedly silted, blocked by shingle and storm damaged. The present layout dates largely to work by Francis Giles in 1823-5, after earlier construction in 1740-4. It first served Bridport's rope and net trade, and the arrival of the railway in 1884 brought the resort.",
+    facts: [
+      "The West Wall was built in 2005 to shelter the harbour and reduce flood risk to the town",
+      "The harbour's original trade was exporting Bridport rope and nets",
+      "Railway arrival in 1884 helped turn West Bay into a resort",
+    ],
+    sources: [
+      { label: "Wikipedia: West Bay, Dorset", url: "https://en.wikipedia.org/wiki/West_Bay,_Dorset" },
+      { label: "Dorset HER: Bridport Harbour", url: "https://heritage.dorsetcouncil.gov.uk/Monument/MWX1552" },
+      { label: "West Dorset Leisure Holidays: West Bay", url: "https://wdlh.co.uk/dorset-webcams/west-bay/" },
+    ],
+  },
+  {
+    id: "eype-beach-highlands-end",
+    name: "Eype Beach from Highlands End",
+    place: "Eype, near Bridport, Dorset",
+    country: "United Kingdom",
+    lat: 50.721,
+    lng: -2.779,
+    tz: "Europe/London",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["6jYtsS43mRM"] },
+    expect: { title: ["Eype", "Highlands End"] },
+    credit: { name: "West Dorset Leisure Holidays (Highlands End Holiday Park)", url: "https://wdlh.co.uk/dorset-webcams/highlands-end-eype/" },
+    headline: "A clifftop holiday park view over Eype Beach and the Dorset headlands.",
+    looking:
+      "A clifftop camera at Highlands End Holiday Park looking over Eype House Holiday Park, Eype Beach and Thorncombe Beacon. The park describes it as facing west toward Lyme Regis, which makes it a good evening camera.",
+    watchFor: [
+      "Sunsets over Lyme Bay, as the park suggests",
+      "Walkers on the South West Coast Path",
+      "Occasional paragliders and paddleboarders",
+    ],
+    history:
+      "Highlands End Holiday Park sits on the Jurassic Coast near Eype and West Bay, on a clifftop overlooking Lyme Bay. The park runs two webcams, this one facing west and a second facing east toward West Bay and Bridport. The coast here is part of the Jurassic Coast and the South West Coast Path.",
+    facts: [
+      "The park runs a second camera facing east to West Bay and Bridport",
+      "The view includes Thorncombe Beacon",
+      "The park is on the Jurassic Coast",
+    ],
+    sources: [
+      { label: "Eype Webcam (WDLH)", url: "https://wdlh.co.uk/dorset-webcams/highlands-end-eype/" },
+      { label: "West Dorset Leisure Holidays: West Bay cam", url: "https://wdlh.co.uk/dorset-webcams/highlands-end-west-bay-2/" },
+    ],
+  },
+  {
+    id: "fort-william-loch-linnhe",
+    name: "Fort William and Loch Linnhe",
+    place: "Fort William, Highland",
+    country: "United Kingdom",
+    lat: 56.819,
+    lng: -5.113,
+    tz: "Europe/London",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["2occtpoOu_w"] },
+    expect: { title: ["Fort William"] },
+    credit: { name: "Alex Scotventure", url: "https://www.youtube.com/watch?v=2occtpoOu_w" },
+    headline: "Sunrise colours over Loch Linnhe from the edge of Fort William.",
+    looking:
+      "A camera at or near the West End Car Park looking across Loch Linnhe to the hills beyond. Sunrise throws warm light over the loch and hills. The exact mounting point was not confirmed.",
+    watchFor: [
+      "Sunrise and sunset colour on the loch",
+      "Boats near the pontoons beside the car park",
+      "Weather rolling down the Great Glen",
+    ],
+    history:
+      "Fort William lies near the head of Loch Linnhe at the southern end of the Great Glen, where the rivers Nevis and Lochy meet. It takes its name from a fort built by Cromwellian forces in 1654 and rebuilt in 1690 and named for William III. The fort was dismantled in the 19th century to make way for the railway. The town is a major base for hillwalking and climbing on Ben Nevis.",
+    facts: [
+      "Fort William was the first town in Britain to light its streets entirely by hydroelectricity",
+      "The town sits at the southern end of the Great Glen",
+      "Ben Nevis, the highest mountain in the British Isles, is close by",
+    ],
+    sources: [
+      { label: "Wikipedia: Fort William, Scotland", url: "https://en.wikipedia.org/wiki/Fort_William,_Scotland" },
+      { label: "About Fort William: webcams", url: "https://aboutfortwilliam.com/webcams" },
+    ],
+  },
+  {
+    id: "zaanse-schans-windmills",
+    name: "Zaanse Schans Windmills",
+    place: "Zaanse Schans, Zaandam, North Holland",
+    country: "Netherlands",
+    lat: 52.4757,
+    lng: 4.8171,
+    tz: "Europe/Amsterdam",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["o9MIV7sep5k"] },
+    expect: { title: ["Zaanse Schans"] },
+    credit: { name: "WebCam NL", url: "https://www.youtube.com/watch?v=o9MIV7sep5k" },
+    headline: "Working windmills and green wooden houses on the River Zaan.",
+    looking:
+      "A pan-tilt-zoom camera, per the stream title, looking over the windmills and wooden houses of Zaanse Schans. The operator may move the view between mills, so the framing can change.",
+    watchFor: [
+      "Mill sails turning on windy days",
+      "Soft golden light on the wooden houses at dusk",
+      "Boats and reflections on the Zaan in calm weather",
+    ],
+    history:
+      "Zaanse Schans began as a fortification (a schans, or sconce) during the Eighty Years' War against Spain. From 1961 to 1974, old buildings from across the Zaanstreek were moved to the site, and two of the windmills stand on their original spots. The region once had around 600 active windmills in the 17th and 18th centuries.",
+    facts: [
+      "Ten large windmills stand at Zaanse Schans, mostly from the 17th and 18th centuries",
+      "Today they grind oil, spices and colourings",
+      "Most buildings were relocated here between 1961 and 1974",
+    ],
+    sources: [
+      { label: "Wikipedia: Zaanse Schans", url: "https://en.wikipedia.org/wiki/Zaanse_Schans" },
+      { label: "Zaanse Schans windmills panorama webcam listing", url: "https://openwebcamdb-vwlaqcar.on-forge.com/webcams/zaanse-schans-windmills-panorama" },
+    ],
+  },
+  {
+    id: "satta-pass-fuji",
+    name: "Mt. Fuji from Satta Pass",
+    place: "Satta Pass, Shizuoka City",
+    country: "Japan",
+    lat: 35.09,
+    lng: 138.519,
+    tz: "Asia/Tokyo",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["GsD9QQEKSzQ"] },
+    expect: { title: ["Fuji", "Satta"] },
+    credit: { name: "Shizuoka City Satta Pass Live Camera", url: "https://www.youtube.com/watch?v=GsD9QQEKSzQ" },
+    headline: "Hiroshige's famous Fuji view, over blue Suruga Bay.",
+    looking:
+      "A fixed camera on Satta Pass looking across Suruga Bay toward Mt. Fuji. On a clear day Fuji rises over the blue bay. The pass also overlooks the Tomei Expressway, National Route 1 and JR lines below.",
+    watchFor: [
+      "Clear, cold mornings when Fuji is sharpest",
+      "Snow on the cone in winter and spring",
+      "Haze in summer that can hide the mountain",
+    ],
+    history:
+      "Satta Pass sits on the old Tokaido road between Okitsu and Yui. It is the spot tied to Hiroshige's Fifty-three Stations of the Tokaido print of Yui. The pass was treacherous, and a safer coastal route became possible after the 1854 earthquake raised the coastline.",
+    facts: [
+      "The view takes in Fuji, Suruga Bay and the Tomei Expressway",
+      "The British Museum holds Hiroshige prints of the Satta view",
+      "Fuji is a World Heritage Site",
+    ],
+    sources: [
+      { label: "Visit Shizuoka: Satta Pass", url: "https://www.visit-shizuoka.com/en/spot/detail_233.html" },
+      { label: "British Museum: Hiroshige print", url: "https://www.britishmuseum.org/collection/object/A_1906-1220-0-786" },
+      { label: "Japan Travel: Satta Pass", url: "https://en.japantravel.com/shizuoka/splendid-views-from-satta-toge-pass/26420" },
+    ],
+  },
+  {
+    id: "jukkoku-pass-suruga-bay",
+    name: "Jukkoku Pass and Suruga Bay",
+    place: "Jukkoku Pass (Jukkoku-toge), between Hakone and Atami, Shizuoka/Kanagawa border area",
+    country: "Japan",
+    lat: 35.095,
+    lng: 139.02,
+    tz: "Asia/Tokyo",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["jBPc3TGZin8"] },
+    expect: { title: ["十国峠", "Jukkoku"] },
+    credit: { name: "Fujiyama NAVI (フジヤマNAVI)", url: "https://www.youtube.com/watch?v=jBPc3TGZin8" },
+    headline: "A mountain pass above Atami where the first light spreads across Suruga Bay.",
+    looking:
+      "The camera looks out from the high ridge at Jukkoku Pass over the sea of Suruga Bay. It is best at dawn, when the sun rises along the horizon and the bay turns orange.",
+    watchFor: [
+      "Sunrise colour over the bay, usually the best half hour of the day",
+      "Clear, dry winter mornings, when distant coast and sometimes Mount Fuji show up",
+      "Low cloud or sea mist rolling up the slopes in humid weather",
+    ],
+    history:
+      "The name is usually read as 'ten provinces', from the belief that ten old provinces could be seen from the pass on a clear day. Travel sources list Izu, Suruga, Totomi, Kai, Shinano, Musashi, Sagami, Awa, Kazusa and Shimosa, though that list reads more like folklore than a survey. A funicular has served the summit since 1956. The pass sits inside Fuji-Hakone-Izu National Park, which was established in 1936.",
+    facts: [
+      "The funicular climbs about 101 m over roughly 300 m of track in about three minutes",
+      "On clear days the summit view takes in Mount Fuji, the Southern Alps, Suruga Bay and the Miura Peninsula",
+      "The pass is in Fuji-Hakone-Izu National Park, established in 1936",
+    ],
+    sources: [
+      { label: "Prince Hotels, Jukkoku Pass", url: "https://www.princehotels.com/the-prince-hakone/hotels/jukkokutoge/" },
+      { label: "Voyapon, stunning views of Mount Fuji from Jukkoku Pass", url: "https://voyapon.com/stunning-views-mount-fuji-jukkoku-pass/" },
+    ],
+  },
+  {
+    id: "kamikochi-kappa-bashi",
+    name: "Kappa-bashi Bridge, Kamikochi",
+    place: "Kappa-bashi, Kamikochi valley, Matsumoto, Nagano Prefecture",
+    country: "Japan",
+    lat: 36.2489,
+    lng: 137.637,
+    tz: "Asia/Tokyo",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["Iv2VUE_UhRQ"] },
+    expect: { title: ["上高地", "KAMIKOCHI"] },
+    credit: { name: "Gosenjaku Hotel Kamikochi", url: "https://www.gosenjaku.co.jp/english/" },
+    headline: "The suspension bridge at the heart of Kamikochi, with the Hotaka peaks above the Azusa River.",
+    looking:
+      "The camera is run by the hotel that stands right beside Kappa-bashi. It looks across the Azusa River and the bridge toward the Hotaka mountain range, the classic Kamikochi view.",
+    watchFor: [
+      "Autumn colour on the slopes, usually peaking in October",
+      "Morning mist on the river on cool, still days",
+      "Fresh snow on the high peaks in late autumn, before the valley closes for winter",
+    ],
+    history:
+      "Kappa-bashi is the best-known landmark of Kamikochi and the usual starting point for walks in the valley. The Gosenjaku Hotel beside it is described in a Japanese listing as founded in 1918. Its river-facing rooms are described as having the best views in Kamikochi. The valley is a mountain resort with a short season, and its hotels and transport close for winter.",
+    facts: [
+      "Gosenjaku Hotel is described as founded in 1918",
+      "From the bridge area you can see the Hotaka mountain range",
+      "Kamikochi's public transport and hotels reopen each spring after a winter closure",
+    ],
+    sources: [
+      { label: "Gosenjaku Hotel (English site)", url: "https://www.gosenjaku.co.jp/english/?p=13577" },
+      { label: "Accommodations in Kamikochi", url: "https://www.kamikochi.org/?p=3916" },
+    ],
+  },
+  {
+    id: "alishan-ogasawara-sunrise",
+    name: "Alishan Ogasawara Sunrise Platform",
+    place: "Ogasawara Mountain viewing platform, Alishan National Forest Recreation Area, Chiayi County",
+    country: "Taiwan",
+    lat: 23.511,
+    lng: 120.804,
+    tz: "Asia/Taipei",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["6Y97q9KrhwA"] },
+    expect: { title: ["小笠原", "阿里山"] },
+    credit: { name: "National Forest Recreation Areas live images (國家森林遊樂區即時影像)", url: "https://www.youtube.com/watch?v=6Y97q9KrhwA" },
+    headline: "A sunrise lookout high in Alishan, with autumn maples above a sea of clouds.",
+    looking:
+      "The camera watches from the Ogasawara Mountain platform in Alishan. It looks out over the ridges and the cloud layer that fills the valleys at dawn.",
+    watchFor: [
+      "Sunrise just before and after dawn, when the cloud sea turns gold",
+      "Red maple foliage in autumn",
+      "Cold, clear mornings, which give the best chance of a visible cloud sea",
+    ],
+    history:
+      "Ogasawara Mountain is one of the best-known sunrise spots in Alishan, along with Zhushan, which faces Yushan. Travel sources put the platform at about 2,488 m. It is reached by a steep climb of around 500 m from the forest railway station. The platform is also known as a good place to see autumn colour.",
+    facts: [
+      "The platform is at about 2,488 m, per travel sources",
+      "Ogasawara and Zhushan are the two best-known sunrise spots in Alishan",
+      "Zhushan's sunrise rises over Yushan, Taiwan's highest mountain",
+    ],
+    sources: [
+      { label: "Chasing Sunrises in Alishan, Agoda", url: "https://www.agoda.com/travel-guides/taiwan/chasing-sunrises-in-alishan-national-scenic-area-top-spots-festivals-2" },
+      { label: "Five wonders of Alishan, Traveller", url: "https://www.traveller.com.au/taiwan-ticking-off-the-five-wonders-of-alishan-h1f8h5" },
+    ],
+  },
+  {
+    id: "alishan-forest-railway",
+    name: "Alishan Forest Railway",
+    place: "Alishan Forest Railway, Alishan National Forest Recreation Area, Chiayi County",
+    country: "Taiwan",
+    lat: 23.5083,
+    lng: 120.8049,
+    tz: "Asia/Taipei",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["8cq-t5yKjvs"] },
+    expect: { title: ["林業鐵路", "阿里山"] },
+    credit: { name: "National Forest Recreation Areas live images (國家森林遊樂區即時影像)", url: "https://www.youtube.com/watch?v=8cq-t5yKjvs" },
+    headline: "A small red mountain train rolling through cherry trees on a narrow-gauge forest line.",
+    looking:
+      "The camera watches a stretch of the Alishan Forest Railway where trains pass between trees. In spring the cherry blossom frames the red train. The exact stretch of track was not confirmed.",
+    watchFor: [
+      "Trains passing, when one is scheduled",
+      "Cherry blossom in spring (March to April)",
+      "Mist drifting through the trees in the morning",
+    ],
+    history:
+      "The Alishan Forest Railway is an 86 km network of 762 mm (2 ft 6 in) narrow-gauge lines serving Alishan in Chiayi County. The Japanese colonial government built it to haul cypress and Taiwania timber, and sources give the opening as 1912. It is known for its Z-shaped switchbacks and more than 50 tunnels and 77 wooden bridges. It is listed as a potential World Heritage Site.",
+    facts: [
+      "86 km of 762 mm narrow-gauge track",
+      "Over 50 tunnels and 77 wooden bridges",
+      "Opened in 1912, built to carry timber",
+    ],
+    sources: [
+      { label: "Alishan Forest Railway, Wikipedia", url: "https://en.wikipedia.org/wiki/Alishan_Forest_Railway" },
+      { label: "Forestry agency, Alishan Forest Railway", url: "https://www.forest.gov.tw/en/0004703" },
+    ],
+  },
+  {
+    id: "techi-dam-lishan",
+    name: "Techi Reservoir and Lishan",
+    place: "Techi Reservoir, Lishan, Heping District, Taichung",
+    country: "Taiwan",
+    lat: 24.26,
+    lng: 121.247,
+    tz: "Asia/Taipei",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["ZayKvJKDPWc"] },
+    expect: { title: ["德基水庫", "Techi"] },
+    credit: { name: "Tourism Administration, Central Taiwan Mountain Scenic Area (交通部觀光署參山國家風景區管理處)", url: "https://www.youtube.com/watch?v=ZayKvJKDPWc" },
+    headline: "A blue mountain reservoir behind Taiwan's tallest dam, high in the central ranges.",
+    looking:
+      "The camera looks over Techi Reservoir and the forested valley around Lishan, with the Jiayang alluvial fan in view. The reservoir sits on the Dajia River.",
+    watchFor: [
+      "Morning mist lifting off the water",
+      "Changing water level through the dry and rainy seasons",
+      "Autumn and winter light on the surrounding ridges",
+    ],
+    history:
+      "Techi Dam is a concrete thin-arch dam on the Dajia River, completed in 1974 and run by Taiwan Power Company. Proposals to dam the river go back to the Japanese colonial era, and surveys started in 1936. The downstream dams came first, and their small storage meant uneven power output, which is why a high dam upstream was needed. It sits at the top of a cascade of six dams on the river.",
+    facts: [
+      "At 180 m, Techi is the highest dam in Taiwan",
+      "Completed in 1974",
+      "It and five other dams on the Dajia produce up to 1,100 MW",
+    ],
+    sources: [
+      { label: "Techi Dam, Wikipedia", url: "https://en.wikipedia.org/wiki/Techi_Dam" },
+      { label: "Dajia River, Wikipedia", url: "https://en.wikipedia.org/wiki/Dajia_River" },
+    ],
+  },
+  {
+    id: "annapurna-base-camp-machapuchare",
+    name: "Machapuchare from Annapurna Base Camp",
+    place: "Annapurna Base Camp, Annapurna Sanctuary, Kaski District",
+    country: "Nepal",
+    lat: 28.53,
+    lng: 83.878,
+    tz: "Asia/Kathmandu",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["NUN4Pgi0j9E"] },
+    expect: { title: ["ANNAPURNA", "MACHAPUCHARE"] },
+    credit: { name: "Webcam Nepal Annapurna", url: "https://www.youtube.com/watch?v=NUN4Pgi0j9E" },
+    headline: "Fishtail peak and the Annapurna wall above a trekkers' lodge at 4,130 m.",
+    looking:
+      "The camera sits at Annapurna Base Camp and looks toward Machapuchare and the surrounding Annapurna peaks, with the lodge buildings at the edge of the frame.",
+    watchFor: [
+      "First light turning the peaks pink, early in the morning",
+      "Clear, crisp spells after storms, especially in October and November",
+      "Afternoon cloud usually builds and hides the summits",
+    ],
+    history:
+      "Annapurna Base Camp sits in the Annapurna Sanctuary at about 4,130 m, though trekkers' sources vary between 4,130 and 4,140 m. It is a popular trekking destination. Machapuchare, at about 6,993 m, is regarded as sacred and is closed to climbers. The trek is run through lodges, which is how a camera can be powered and connected at that height.",
+    facts: [
+      "Annapurna Base Camp is at about 4,130 m",
+      "Machapuchare is about 6,993 m high",
+      "Machapuchare is declared sacred and closed to climbers",
+    ],
+    sources: [
+      { label: "Machhapuchchhre, Wikipedia mirror", url: "https://c.enwp.org/wiki/Machhapuchchhre" },
+      { label: "Himalayan Wonders, Machhapuchchhre", url: "https://www.himalayanwonders.com/content/peaks/machhapuchchhre.html" },
+    ],
+  },
+  {
+    id: "shirahama-ohama-beach",
+    name: "Shirahama Ohama Beach",
+    place: "Shirahama, Shimoda, Izu Peninsula, Shizuoka",
+    country: "Japan",
+    lat: 34.669,
+    lng: 138.95,
+    tz: "Asia/Tokyo",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["RP-wuud0NMU"] },
+    expect: { title: ["Shirahama", "白浜"] },
+    credit: { name: "mariner1173 (YouTube channel, surfcam)", url: "https://www.youtube.com/watch?v=RP-wuud0NMU" },
+    headline: "A pale crescent of Izu sand, clear turquoise water and a green headland, watched by a surf cam.",
+    looking:
+      "A fixed surf camera looking across Shirahama Ohama, the long southern beach of the Shirahama coast near Shimoda. The frame shows a turquoise cove with a green headland at its edge. It is a surf-check view, so waves and the surf line are the main subject.",
+    watchFor: [
+      "Swell lines breaking along the beach, best checked in the morning",
+      "Surfers and beachgoers in summer, a much emptier beach in winter",
+      "Water colour shifting from turquoise to deep blue as the light and tide change",
+    ],
+    history:
+      "Shirahama's coastline is split in two by Shirahama Shrine, and the southern part is Ohama Beach, about 700 meters long and described as the largest of Shimoda's beaches. The shrine is called the oldest in Izu, with a traditional age of over 2,400 years (a tradition, not a documented date). Its torii gate stands on a rock just off the beach. Shimoda is also a well known surfing area on the Izu Peninsula.",
+    facts: [
+      "Ohama Beach is about 700 meters long and is described as the largest of Shimoda's nine beaches.",
+      "Shirahama Shrine, at the dividing point of the coast, is called the oldest shrine in Izu.",
+      "On clear days the view from the beach includes distant Izu Oshima island.",
+    ],
+    sources: [
+      { label: "Shirahama Ohama Beach (GLTJP directory)", url: "https://cdn.gltjp.com/en/directory/item/17580" },
+      { label: "Shirahama Ohama Beach (Live the World)", url: "https://www.livetheworld.com/activities/japan/shirahama-ohama-beach" },
+      { label: "Shirahama Shrine, Shimoda (Live the World)", url: "https://www.livetheworld.com/activities/japan/shirahama-shrine-shimoda" },
+    ],
+  },
+  {
+    id: "castlepoint-lighthouse",
+    name: "Castlepoint Lighthouse",
+    place: "Castlepoint, Wairarapa coast, North Island",
+    country: "New Zealand",
+    lat: -40.913,
+    lng: 176.227,
+    tz: "Pacific/Auckland",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["t0nYqriNf-w"] },
+    night: true,
+    expect: { title: ["Castlepoint", "Lighthouse"] },
+    credit: { name: "Castlepoint Lighthouse (castlepointlighthouse.com)", url: "https://castlepointlighthouse.com/history" },
+    headline: "A white lighthouse on a cliff of limestone reef, with the Pacific breaking below it.",
+    looking:
+      "A camera set on a higher outcrop looks down on the lighthouse at the northern end of Castlepoint reef. The tower sits on the cliff edge with open sea beyond. After dark the lighthouse beam is the main thing to watch.",
+    watchFor: [
+      "The light sweeping at dusk and through the night",
+      "Big swells hitting the reef during southerly weather",
+      "Clear mornings when the cliff and tower are brightly lit",
+    ],
+    history:
+      "The lighthouse was first lit on 12 January 1913 and was the last of the staffed lights built in New Zealand. Its cast iron tower was made in Wellington, shipped to the beach, and hauled up to the reef by two horses, while the lens came from France and the lighting gear from Scotland. It was automated in 1988 and is now controlled from Wellington. In 1922 the principal keeper died after a fall from the tower.",
+    facts: [
+      "First lit 12 January 1913, one of the last staffed lighthouses built in New Zealand.",
+      "Automated in 1988 and monitored remotely from Wellington.",
+      "The tower was cast in Wellington and the lens was made in France.",
+    ],
+    sources: [
+      { label: "Castle Point Lighthouse (Wikipedia)", url: "https://en.wikipedia.org/wiki/Castle_Point_Lighthouse" },
+      { label: "Castle Point (Maritime New Zealand)", url: "https://www.maritimenz.govt.nz/public/lighthouses-of-new-zealand/castle-point/" },
+      { label: "Castlepoint Lighthouse history", url: "https://castlepointlighthouse.com/history" },
+    ],
+  },
+  {
+    id: "lyall-bay-wellington",
+    name: "Lyall Bay",
+    place: "Lyall Bay, Wellington",
+    country: "New Zealand",
+    lat: -41.3295,
+    lng: 174.7995,
+    tz: "Pacific/Auckland",
+    // Promoted from the vetting queue, Dec 21 2026: 14+ days at 95%+ uptime, live, HD and on target.
+    source: { videoIds: ["AajdfhglWd8"] },
+    expect: { title: ["Lyall Bay", "Wellington"] },
+    credit: { name: "John Young (YouTube channel)", url: "https://www.youtube.com/watch?v=AajdfhglWd8" },
+    headline: "Wellington's surf beach in one sweeping curve, with planes often passing overhead.",
+    looking:
+      "A view from a hillside over the curved sandy beach of Lyall Bay on Wellington's south coast. The bay opens toward Cook Strait, so you see swell, wind and weather arrive. Airport traffic is often visible on this side of the city.",
+    watchFor: [
+      "Southerly swells lining up on the beach, best with a northerly offshore wind",
+      "Surfers and windsurfers on breezy days",
+      "Aircraft taking off or landing nearby",
+    ],
+    history:
+      "Lyall Bay Surf Life Saving Club formed in 1910 and is described as the first surf lifesaving club in Aotearoa. Surfing was popularised here when Duke Kahanamoku of Hawaii visited in March 1915 and demonstrated to a large crowd. The beach is now about two thirds of its original size, because construction of Wellington Airport took the eastern third. The breakwater built with the airport in the 1950s also shapes the surf.",
+    facts: [
+      "Duke Kahanamoku demonstrated surfing at Lyall Bay in March 1915.",
+      "Lyall Bay Surf Life Saving Club, formed 1910, is described as the first in Aotearoa.",
+      "Airport construction removed roughly a third of the beach.",
+    ],
+    sources: [
+      { label: "Lyall Bay (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lyall_Bay" },
+      { label: "Lyall Bay Days (Museums Wellington)", url: "https://www.museumswellington.org.nz/lyall-bay-days/" },
+      { label: "Lyall Bay break guide (Surf-Forecast)", url: "https://it.surf-forecast.com/breaks/Lyall-Bay" },
+    ],
+  },
 ];
