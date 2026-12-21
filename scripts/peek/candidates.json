@@ -356,6 +356,960 @@
       "videoIds": [
         "L3iKvwoXZ38"
       ]
+    },
+    {
+      "id": "norway-fyr-til-fyr",
+      "place": "Norwegian coast lighthouses, Norway",
+      "operator": "Norway Live - Kanal 3",
+      "expect": {
+        "title": [
+          "Fyr til Fyr"
+        ]
+      },
+      "videoIds": [
+        "wwLLFholWn4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "lake-annecy",
+      "place": "Lake Annecy, France",
+      "operator": "Annecy Lake Live",
+      "expect": {
+        "title": [
+          "Annecy"
+        ]
+      },
+      "videoIds": [
+        "EYW40U05npU"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "pietra-di-bismantova",
+      "place": "Pietra di Bismantova, Emilia-Romagna, Italy",
+      "operator": "Paesaggi Digitali",
+      "expect": {
+        "title": [
+          "Bismantova"
+        ]
+      },
+      "videoIds": [
+        "8jhsMJ3Hm0w"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "rapallo-carlo-riva",
+      "place": "Rapallo, Golfo del Tigullio, Italy",
+      "operator": "Webcam Marina",
+      "expect": {
+        "title": [
+          "Carlo Riva",
+          "Rapallo"
+        ]
+      },
+      "videoIds": [
+        "_h5G_msOKcA"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "calheta-madeira",
+      "place": "Calheta Beach, Madeira, Portugal",
+      "operator": "Madeira-Web",
+      "expect": {
+        "title": [
+          "Calheta"
+        ]
+      },
+      "videoIds": [
+        "-fYPQ44qgXM"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "seixal-beach-madeira",
+      "place": "Seixal Beach, Madeira, Portugal",
+      "operator": "Mexico Live",
+      "expect": {
+        "title": [
+          "Seixal"
+        ]
+      },
+      "videoIds": [
+        "a9DiMHIpnWA"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "porto-moniz-madeira",
+      "place": "Porto Moniz, Madeira, Portugal",
+      "operator": "Madeira-Web",
+      "expect": {
+        "title": [
+          "Porto Moniz"
+        ]
+      },
+      "videoIds": [
+        "8M0xbcTO9a4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "frederiksted-st-croix",
+      "place": "Frederiksted, St Croix, US Virgin Islands",
+      "operator": "VisitStCroix.com",
+      "expect": {
+        "title": [
+          "Frederiksted",
+          "St Croix"
+        ]
+      },
+      "videoIds": [
+        "qbwmX0KPhMk"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "napili-kai-maui",
+      "place": "Napili Bay, West Maui, Hawaii",
+      "operator": "Ozolio Live",
+      "expect": {
+        "title": [
+          "Napili"
+        ]
+      },
+      "videoIds": [
+        "fwX04Gsb8W4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "napili-bay-afartv",
+      "place": "Napili Bay, West Maui, Hawaii",
+      "operator": "afarTV",
+      "expect": {
+        "title": [
+          "Napili"
+        ]
+      },
+      "videoIds": [
+        "EyBALr3Z2iw"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "africam-tau",
+      "place": "Tau Game Lodge, Madikwe, South Africa",
+      "operator": "Explore Africa",
+      "expect": {
+        "title": [
+          "Tau"
+        ]
+      },
+      "videoIds": [
+        "DsNtwGJXTTs"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "hout-bay-beach",
+      "place": "Hout Bay, Cape Town, South Africa",
+      "operator": "Hout Bay Beach Live Feed",
+      "expect": {
+        "title": [
+          "Hout Bay"
+        ]
+      },
+      "videoIds": [
+        "FeTpAXMp_pQ"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "muizenberg-surf",
+      "place": "Muizenberg, Cape Town, South Africa",
+      "operator": "Muizenberg Wave Watchers",
+      "expect": {
+        "title": [
+          "Muizenberg"
+        ]
+      },
+      "videoIds": [
+        "xQGZlljQlCM"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "table-mountain-milnerton",
+      "place": "Milnerton, Cape Town, South Africa",
+      "operator": "Key to Cape Town",
+      "expect": {
+        "title": [
+          "Table Mountain",
+          "Milnerton"
+        ]
+      },
+      "videoIds": [
+        "4pIX1LDow44"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "nahant-beach",
+      "place": "Nahant, Massachusetts, United States",
+      "operator": "Ocean House Surf & Skate",
+      "expect": {
+        "title": [
+          "Nahant"
+        ]
+      },
+      "videoIds": [
+        "KziwCV7db9s"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kailua-kona",
+      "place": "Kailua-Kona, Hawaii",
+      "operator": "Kona Vista Paradise",
+      "expect": {
+        "title": [
+          "Kailua-Kona",
+          "Kona"
+        ]
+      },
+      "videoIds": [
+        "zI3RHc2hTPs"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "monterey-coral-reef-cam",
+      "place": "Monterey Bay Aquarium, California",
+      "operator": "Monterey Bay Aquarium",
+      "expect": {
+        "title": [
+          "Coral Reef Cam"
+        ]
+      },
+      "videoIds": [
+        "1VBPxAkaNDU"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "airlie-beach-whitsundays",
+      "place": "Airlie Beach, Whitsundays, Australia",
+      "operator": "Whitsunday Reflections",
+      "expect": {
+        "title": [
+          "Airlie"
+        ]
+      },
+      "videoIds": [
+        "7EqdsR1KAq0"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kyoto-nene-no-michi",
+      "place": "Nene no michi, Higashiyama, Kyoto, Japan",
+      "operator": "京都市観光協会_Live配信",
+      "expect": {
+        "title": [
+          "ねねの道",
+          "Nene"
+        ]
+      },
+      "videoIds": [
+        "niQh-vFZBs4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kyoto-oharano-jinja",
+      "place": "Oharano-jinja, Kyoto, Japan",
+      "operator": "京都観光混雑状況Live",
+      "expect": {
+        "title": [
+          "大原野神社",
+          "Oharano"
+        ]
+      },
+      "videoIds": [
+        "mEqMdNLcpGY"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kyoto-ninnaji",
+      "place": "Ninnaji Temple, Kyoto, Japan",
+      "operator": "京都観光混雑状況Live2",
+      "expect": {
+        "title": [
+          "仁和寺",
+          "Ninnaji"
+        ]
+      },
+      "videoIds": [
+        "zOmsv_U32DA"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "fuji-kawaguchiko-station",
+      "place": "Kawaguchiko Station, Yamanashi, Japan",
+      "operator": "fuji-net",
+      "expect": {
+        "title": [
+          "河口湖",
+          "Fuji"
+        ]
+      },
+      "videoIds": [
+        "lh-UzVVcowc"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "fuji-view-hotel",
+      "place": "Fuji View Hotel, Lake Kawaguchiko, Japan",
+      "operator": "富士ビューホテルライブカメラ",
+      "expect": {
+        "title": [
+          "富士ビューホテル",
+          "Fuji View Hotel"
+        ]
+      },
+      "videoIds": [
+        "6sin2Z5WM3I"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kushiro-hokkaido",
+      "place": "Kushiro, Hokkaido, Japan",
+      "operator": "北海道新聞　どうしん動画ニュース",
+      "expect": {
+        "title": [
+          "釧路",
+          "Kushiro"
+        ]
+      },
+      "videoIds": [
+        "4bus7bosciE"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kujukuri-fuji",
+      "place": "Kujukuri Beach, Chiba, Japan",
+      "operator": "バクノビジョン",
+      "expect": {
+        "title": [
+          "九十九里",
+          "Kujukuri"
+        ]
+      },
+      "videoIds": [
+        "kuXzu7p5AUE"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "ryde-pier-solent",
+      "place": "Ryde Pier, Isle of Wight, United Kingdom",
+      "operator": "Railcam",
+      "expect": {
+        "title": [
+          "Ryde"
+        ]
+      },
+      "videoIds": [
+        "R1P9v9bEtuk"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "everest-afartv",
+      "place": "Khumbu, Nepal (Everest, Lhotse, Ama Dablam)",
+      "operator": "afarTV",
+      "expect": {
+        "title": [
+          "Everest"
+        ]
+      },
+      "videoIds": [
+        "qpI4A3nlfhQ"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "etna-afartv",
+      "place": "Mount Etna, Sicily, Italy",
+      "operator": "afarTV",
+      "expect": {
+        "title": [
+          "Etna"
+        ]
+      },
+      "videoIds": [
+        "l7dshNvAvpw"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "vollmer-peak",
+      "place": "Vollmer Peak, Berkeley Hills, California",
+      "operator": "ABC7 News Bay Area",
+      "expect": {
+        "title": [
+          "Vollmer"
+        ]
+      },
+      "videoIds": [
+        "FLoSUN_Vrz4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "winter-park-eagles",
+      "place": "Winter Park, Florida, United States",
+      "operator": "Winter Park Eagle Cam",
+      "expect": {
+        "title": [
+          "Winter Park Eagle"
+        ]
+      },
+      "videoIds": [
+        "ADIMaoywNuw"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "sedona-chapel",
+      "place": "Chapel of the Holy Cross, Sedona, Arizona",
+      "operator": "Sedona Live Cam",
+      "expect": {
+        "title": [
+          "Sedona"
+        ]
+      },
+      "videoIds": [
+        "ro9AMAW4DUc"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "yellowstone-america-wild",
+      "place": "Yellowstone National Park, Wyoming",
+      "operator": "America Wild Live\n\n",
+      "expect": {
+        "title": [
+          "Old Faithful",
+          "Yellowstone"
+        ]
+      },
+      "videoIds": [
+        "_2DJ94GGUcg"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kalapaki-beach-kauai",
+      "place": "Kalapaki Beach, Kauai, Hawaii",
+      "operator": "Ozolio Plus",
+      "expect": {
+        "title": [
+          "Kalapaki",
+          "Kauai"
+        ]
+      },
+      "videoIds": [
+        "YAJx8kQfpDo"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "maunakea-cfht",
+      "place": "Maunakea summit, Hawaii",
+      "operator": "Asahi Astro LIVE　朝日新聞宇宙部",
+      "expect": {
+        "title": [
+          "MaunaKea",
+          "Maunakea"
+        ]
+      },
+      "videoIds": [
+        "Q3UhCgsWDw8"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "west-maui-lanai-view",
+      "place": "West Maui, Hawaii",
+      "operator": "CupOfJoeMauiCam",
+      "expect": {
+        "title": [
+          "West Maui"
+        ]
+      },
+      "videoIds": [
+        "ja9a4cZWIC4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "anacapa-island",
+      "place": "Anacapa Island, Channel Islands National Park, California",
+      "operator": "Explore Big Surf, Beaches and Sunsets",
+      "expect": {
+        "title": [
+          "Anacapa"
+        ]
+      },
+      "videoIds": [
+        "0CTTs5K1teU"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "mast-sixgill-shark",
+      "place": "Highline MaST Center, Des Moines, Washington",
+      "operator": "Highline MaST Center Aquarium",
+      "expect": {
+        "title": [
+          "Sixgill"
+        ]
+      },
+      "videoIds": [
+        "Fmf7gdE-uAs"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "huatulco-santa-cruz",
+      "place": "Bahía Santa Cruz, Huatulco, Mexico",
+      "operator": "Webcams de México TV / Canal 8",
+      "expect": {
+        "title": [
+          "Huatulco"
+        ]
+      },
+      "videoIds": [
+        "OW_kgsqvZkI"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "nonsuch-bermuda",
+      "place": "Nonsuch Island, Bermuda",
+      "operator": "Nonsuch Expeditions - Bermuda",
+      "expect": {
+        "title": [
+          "Cahow",
+          "Nonsuch"
+        ]
+      },
+      "videoIds": [
+        "VR_kwFbDHZY"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "monterey-african-penguins",
+      "place": "Monterey Bay Aquarium, California",
+      "operator": "Monterey Bay Aquarium",
+      "expect": {
+        "title": [
+          "African Penguin"
+        ]
+      },
+      "videoIds": [
+        "QWGYS9IOqYc"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "norway-utsikt",
+      "place": "Lofoten, Norway",
+      "operator": "Norway Live - Kanal 2",
+      "expect": {
+        "title": [
+          "Utsikt"
+        ]
+      },
+      "videoIds": [
+        "SY-Z3O9oYkU"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "nuuk-inner-port",
+      "place": "Nuuk, Greenland",
+      "operator": "Sikuki",
+      "expect": {
+        "title": [
+          "Nuuk"
+        ]
+      },
+      "videoIds": [
+        "Tf4z_xtroi4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "ilulissat-icebergs",
+      "place": "Ilulissat, Greenland",
+      "operator": "afarTV",
+      "expect": {
+        "title": [
+          "Iceberg",
+          "Greenland"
+        ]
+      },
+      "videoIds": [
+        "VRsHARw5GfQ"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "salla-reindeer",
+      "place": "Salla Wilderness Park, Finnish Lapland",
+      "operator": "Nature by Studio Helsinki",
+      "expect": {
+        "title": [
+          "Reindeer",
+          "Salla"
+        ]
+      },
+      "videoIds": [
+        "fU2kD55yWPw"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "imperia-coast",
+      "place": "Imperia, Liguria, Italy",
+      "operator": "Amici Osservatorio Imperia",
+      "expect": {
+        "title": [
+          "Imperia"
+        ]
+      },
+      "videoIds": [
+        "DiKoTB5us8M"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "sorico-lake-como",
+      "place": "Sorico, Lake Como, Italy",
+      "operator": "Como Cam",
+      "expect": {
+        "title": [
+          "Sorico"
+        ]
+      },
+      "videoIds": [
+        "deKkEnuZyxw"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "istanbul-bosphorus",
+      "place": "Galata and the Maiden's Tower, Istanbul, Turkey",
+      "operator": "Istanbul: Golden Horn Live: Galata & Kız Kulesi ",
+      "expect": {
+        "title": [
+          "Galata",
+          "Kız Kulesi",
+          "Bosphorus"
+        ]
+      },
+      "videoIds": [
+        "mrSFjdir0cM"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "africam-rosies-pan",
+      "place": "Rosie's Pan, Greater Kruger, South Africa",
+      "operator": "Explore Africa",
+      "expect": {
+        "title": [
+          "Rosie"
+        ]
+      },
+      "videoIds": [
+        "ItdXaWUVF48"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "seixal-netmadeira",
+      "place": "Seixal, Madeira, Portugal",
+      "operator": "Portal Netmadeira",
+      "expect": {
+        "title": [
+          "Seixal"
+        ]
+      },
+      "videoIds": [
+        "JcHZCL9Up20"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "mount-diablo",
+      "place": "Mount Diablo, California",
+      "operator": "Explore Northern Lights & Nature Meditation Cams",
+      "expect": {
+        "title": [
+          "Mount Diablo"
+        ]
+      },
+      "videoIds": [
+        "RMvIYKbff-s"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "redwood-river",
+      "place": "Redwood river, California",
+      "operator": "Explore Manatee, River & Wetland Bird Cams",
+      "expect": {
+        "title": [
+          "Redwood"
+        ]
+      },
+      "videoIds": [
+        "cgPcnSJ24Hg"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "sacramento-wildlife-refuge",
+      "place": "Sacramento National Wildlife Refuge, California",
+      "operator": "Explore Hummingbird & Bird Migration Cams",
+      "expect": {
+        "title": [
+          "Pacific Flyway",
+          "Sacramento"
+        ]
+      },
+      "videoIds": [
+        "1aPhtRjjzb0"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "majete-malawi",
+      "place": "Majete Wildlife Reserve, Malawi",
+      "operator": "Pix African Cams",
+      "expect": {
+        "title": [
+          "Majete"
+        ]
+      },
+      "videoIds": [
+        "6qaePuLvLQU"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "auckland-viaduct",
+      "place": "Viaduct Harbour, Auckland, New Zealand",
+      "operator": "Auckland Viaduct View",
+      "expect": {
+        "title": [
+          "Auckland",
+          "Viaduct"
+        ]
+      },
+      "videoIds": [
+        "wVtzYZkjQS8"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "minobu-shichimen",
+      "place": "Mt. Shichimen, Minobu, Yamanashi, Japan",
+      "operator": "身延七面山ライブカメラ",
+      "expect": {
+        "title": [
+          "七面山"
+        ]
+      },
+      "videoIds": [
+        "rZckj5mmeXc"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "aso-kusasenri",
+      "place": "Aso Nakadake and Kusasenri, Kumamoto, Japan",
+      "operator": "自然公園財団 阿蘇支部",
+      "expect": {
+        "title": [
+          "草千里",
+          "Aso"
+        ]
+      },
+      "videoIds": [
+        "-DDn7lAxR-8"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "niseko-yotei",
+      "place": "Niseko, Hokkaido, Japan",
+      "operator": "本田珈琲店 | Niseko Mt Yotei Views & Ambience",
+      "expect": {
+        "title": [
+          "羊蹄山",
+          "ニセコ",
+          "Yotei"
+        ]
+      },
+      "videoIds": [
+        "IaIO5nZasMg"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "kamogawa-seaside",
+      "place": "Kamogawa, Minamiboso, Chiba, Japan",
+      "operator": "波のスケッチ",
+      "expect": {
+        "title": [
+          "鴨川"
+        ]
+      },
+      "videoIds": [
+        "h_lS4kJJ1A4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "nmmba-sea-nettles",
+      "place": "National Museum of Marine Biology and Aquarium, Pingtung, Taiwan",
+      "operator": "國立海洋生物博物館",
+      "expect": {
+        "title": [
+          "Sea Nettle",
+          "水母"
+        ]
+      },
+      "videoIds": [
+        "TBfREzARnJM"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "sapporo-mt-moiwa",
+      "place": "Mt. Moiwa, Sapporo, Hokkaido, Japan",
+      "operator": "札幌もいわ山ロープウェイ【公式-2】",
+      "expect": {
+        "title": [
+          "もいわ",
+          "Moiwa"
+        ]
+      },
+      "videoIds": [
+        "a1B-GL9F1vY"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "san-sebastian-la-concha",
+      "place": "La Concha, San Sebastián, Spain",
+      "operator": "WEBCAMS ONLINE",
+      "expect": {
+        "title": [
+          "La Concha",
+          "San Sebastián"
+        ]
+      },
+      "videoIds": [
+        "N1leboi8ePI"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "copacabana-posto-6",
+      "place": "Copacabana Posto 6, Rio de Janeiro, Brazil",
+      "operator": "Homes in Rio",
+      "expect": {
+        "title": [
+          "Copacabana"
+        ]
+      },
+      "videoIds": [
+        "A9Ztonz1Lgs"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "camboriu-trapiche",
+      "place": "Praia do Trapiche, Balneário Camboriú, Brazil",
+      "operator": "CLIMA BC Brazil",
+      "expect": {
+        "title": [
+          "Trapiche",
+          "Camboriú"
+        ]
+      },
+      "videoIds": [
+        "vk6baRdBaKw"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "bombinhas-embrulho",
+      "place": "Praia do Embrulho, Bombinhas, Brazil",
+      "operator": "CLIMA BC Brazil",
+      "expect": {
+        "title": [
+          "Bombinhas",
+          "Embrulho"
+        ]
+      },
+      "videoIds": [
+        "WkM6SODIRx4"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "scilla-calabria",
+      "place": "Scilla, Calabria, Italy",
+      "operator": "scillarc",
+      "expect": {
+        "title": [
+          "Scilla"
+        ]
+      },
+      "videoIds": [
+        "FwBOqis5Yh8"
+      ],
+      "found": "2026-12-21 search + audition round 2"
+    },
+    {
+      "id": "alishan-shizhao",
+      "place": "Shizhao, Alishan, Taiwan",
+      "operator": "CHEN POWER",
+      "expect": {
+        "title": [
+          "Shizhao",
+          "石桌"
+        ]
+      },
+      "videoIds": [
+        "9b3ME-Z-uiw"
+      ],
+      "found": "2026-12-21 search + audition round 2"
     }
   ]
 }
