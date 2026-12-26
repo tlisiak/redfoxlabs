@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T13:05:39.357Z",
+  "checkedAt": "2026-12-26T21:51:07.750Z",
   "mode": "api",
   "streams": {
     "namib": {
@@ -14,15 +14,15 @@
           "title": "Namibia: Live stream in the Namib Desert",
           "author": "NamibiaCam",
           "status": "live",
-          "detail": "live now, 234 watching",
+          "detail": "live now, 482 watching",
           "videoId": "ydYDqZQpim8"
         }
       ],
       "scouted": {
         "UC9X6gGKDv2yhMoofoeS7-Gg": [
           {
-            "videoId": "AeMUdOPFcXI",
-            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
+            "videoId": "QL0FuXqD1Fk",
+            "title": "Namibia: Kwando river live stream"
           },
           {
             "videoId": "ME0dPuBtzug",
@@ -33,8 +33,8 @@
             "title": "Namibia: Live stream in the Namib Desert"
           },
           {
-            "videoId": "QL0FuXqD1Fk",
-            "title": "Namibia: Kwando river live stream"
+            "videoId": "AeMUdOPFcXI",
+            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
           }
         ]
       },
@@ -59,14 +59,14 @@
           "title": "【4K】富士山ライブカメラ / 4K Live Camera Mt.FUJI　～河口湖～富士山パノラマロープウェイ",
           "author": "フジヤマNAVI",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 4 watching",
           "videoId": "Sv9hcJ3k5h4"
         },
         {
           "title": "【LIVE】河口湖大石公園からの「富士山ライブカメラ」 \"mount fuji live camera\" from Lake Kawaguchiko Oishi Park  (Japan)",
           "author": "【KTV】ケーブルテレビ河口湖",
           "status": "live",
-          "detail": "live now, 15 watching",
+          "detail": "live now, 29 watching",
           "videoId": "bdUbACCWmoY"
         }
       ],
@@ -96,7 +96,7 @@
           "title": "🔴 4k Venice Italy Live Cam - Rialto Bridge Live Streaming from Palazzo Bembo - Live Webcam - ライブカメラ",
           "author": "I Love You Venice",
           "status": "live",
-          "detail": "live now, 15 watching",
+          "detail": "live now, 8 watching",
           "videoId": "nviU2HYj-Jc"
         },
         {
@@ -215,8 +215,8 @@
           "uptime": 1
         },
         "tdE-Uu87XmE": {
-          "samples": 18,
-          "days": 23.2,
+          "samples": 19,
+          "days": 23.6,
           "uptime": 0
         }
       }
@@ -258,12 +258,28 @@
           "title": "Live Kelp Forest Cam | Monterey Bay Aquarium",
           "author": "Monterey Bay Aquarium",
           "status": "live",
-          "detail": "live now, 21 watching",
+          "detail": "live now, 173 watching",
           "videoId": "w3LjpFhySTg"
         }
       ],
       "scouted": {
         "UCnM5iMGiKsZg-iOlIO2ZkdQ": [
+          {
+            "videoId": "eQ_foBERmzA",
+            "title": "Live Jelly Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "w3LjpFhySTg",
+            "title": "Live Kelp Forest Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "abbR-Ttd-cA",
+            "title": "Live Sea Otter Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "tEtg5Kg3voQ",
+            "title": "Live Shark Cam | Monterey Bay Aquarium"
+          },
           {
             "videoId": "zL68biE6wAs",
             "title": "Live Moon Jelly Cam | Monterey Bay Aquarium"
@@ -273,36 +289,20 @@
             "title": "Live Monterey Bay Cam | Monterey Bay Aquarium"
           },
           {
-            "videoId": "tEtg5Kg3voQ",
-            "title": "Live Shark Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "eQ_foBERmzA",
-            "title": "Live Jelly Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "AWJi0LgyA28",
-            "title": "Live Aviary Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "abbR-Ttd-cA",
-            "title": "Live Sea Otter Cam | Monterey Bay Aquarium"
-          },
-          {
             "videoId": "QWGYS9IOqYc",
             "title": "Live African Penguin Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "n_GpVsz4nHU",
-            "title": "Live Open Sea Cam | Monterey Bay Aquarium"
           },
           {
             "videoId": "dzmJXWmA2EM",
             "title": "Live Spider Crab Cam | Monterey Bay Aquarium"
           },
           {
-            "videoId": "w3LjpFhySTg",
-            "title": "Live Kelp Forest Cam | Monterey Bay Aquarium"
+            "videoId": "AWJi0LgyA28",
+            "title": "Live Aviary Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "n_GpVsz4nHU",
+            "title": "Live Open Sea Cam | Monterey Bay Aquarium"
           }
         ]
       },
@@ -357,7 +357,7 @@
         "Lk0Z5ExUWL0": {
           "samples": 60,
           "days": 29.6,
-          "uptime": 0.35
+          "uptime": 0.3333333333333333
         }
       }
     },
@@ -373,7 +373,7 @@
           "title": "🔴 Mersea Restaurant LIVE Bay View · San Francisco Skyline, Golden Gate & Luxury Waterfront 🌉",
           "author": "Teleport.camera",
           "status": "live",
-          "detail": "live now, 39 watching",
+          "detail": "live now, 75 watching",
           "videoId": "BSWhGNXxT9A"
         }
       ],
@@ -407,7 +407,7 @@
           "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org",
           "author": "Explore Live Nature Cams",
           "status": "live",
-          "detail": "live now, 32 watching",
+          "detail": "live now, 22 watching",
           "videoId": "0P_LBKqVbfs"
         }
       ],
@@ -465,7 +465,7 @@
           "title": "LIVE Table Mountain & Bloubergstrand Beach Camera | 24/7 Cape Town South Africa Live Stream",
           "author": "Table Mountain Live Stream",
           "status": "live",
-          "detail": "live now, 3 watching",
+          "detail": "live now",
           "videoId": "vOLCjL4kv-w"
         },
         {
@@ -497,7 +497,7 @@
         "jOqASqt3vVI": {
           "samples": 60,
           "days": 29.6,
-          "uptime": 0.4
+          "uptime": 0.38333333333333336
         }
       }
     },
@@ -513,7 +513,7 @@
           "title": "WebcamSydney 1 Live Stream of Harbour 24/7 (~4K)",
           "author": "WebcamSydney",
           "status": "live",
-          "detail": "live now, 177 watching",
+          "detail": "live now, 175 watching",
           "videoId": "5uZa3-RMFos"
         }
       ],
@@ -547,104 +547,104 @@
       "scouted": {
         "UC6qrG3W8SMK0jior2olka3g": [
           {
-            "videoId": "5C9oM7C2Q9k",
-            "title": "EarthCam Live:  World Trade Center - New York City, NY"
-          },
-          {
-            "videoId": "ieIn2xxR6Ho",
-            "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)"
-          },
-          {
-            "videoId": "qsrevo5Vdkw",
-            "title": "EarthCam Live:  Council Bluffs, Iowa"
-          },
-          {
-            "videoId": "ZxCeWQ3Lcig",
-            "title": "EarthCam Live:  Times Square North 4K"
-          },
-          {
-            "videoId": "LAo1ww3zkkQ",
-            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
-          },
-          {
-            "videoId": "wiVzU1mcCTA",
-            "title": "EarthCam Live:  Tamariu, Spain"
-          },
-          {
             "videoId": "F1EQEDL4ddU",
             "title": "EarthCam Live:  Liberty Bell - Independence Hall (Philadelphia, PA)"
           },
           {
-            "videoId": "YeEMPcYCbgQ",
-            "title": "EarthCam Live:  Cayman Islands"
+            "videoId": "JOMP7iuVvRk",
+            "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC"
           },
           {
-            "videoId": "EiUyBIcG4fQ",
-            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
-          },
-          {
-            "videoId": "oDHhffUOgWM",
-            "title": "EarthCam Live:  Fort Myers, FL"
-          },
-          {
-            "videoId": "sF5hFDGN20Y",
-            "title": "EarthCam Live:  Sitka, Alaska"
-          },
-          {
-            "videoId": "AzQ_2Vi5wWA",
-            "title": "EarthCam Live:  Yule Globe Cam"
-          },
-          {
-            "videoId": "hWcg3CuCEYA",
-            "title": "EarthCam Live:  Herald Square (New York City)"
-          },
-          {
-            "videoId": "ZYQlLQHz2Mg",
-            "title": "9/11 Memorial &amp; Museum"
-          },
-          {
-            "videoId": "-Y7U1t8iTgk",
-            "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)"
-          },
-          {
-            "videoId": "9fzUjSTK5F8",
-            "title": "EarthCam Live:  Kansas City Cam (Kansas City, MO)"
-          },
-          {
-            "videoId": "o5Ie_LpZ9uk",
-            "title": "EarthCam Live:  Statue of Liberty"
-          },
-          {
-            "videoId": "2_PDaUJbfuI",
-            "title": "EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)"
-          },
-          {
-            "videoId": "3nyPER2kzqk",
-            "title": "EarthCam Live: Dublin, Ireland"
-          },
-          {
-            "videoId": "4LTSTw4jnZc",
-            "title": "EarthCam Live:  Sanibel Island"
-          },
-          {
-            "videoId": "EE0L-iPdoeU",
-            "title": "EarthCam Live: Philadelphia, PA"
+            "videoId": "QxFFjXu_zqs",
+            "title": "EarthCam Live: New Orleans Balcony View"
           },
           {
             "videoId": "KHy_n-EMWY8",
             "title": "EarthCam Live:  Times Square Crossroads (New York City, NY)"
           },
           {
+            "videoId": "mG2gAWY_Guw",
+            "title": "EarthCam Live:  Washington Monument (Washington, D.C.)"
+          },
+          {
             "videoId": "TPGY7UYzbKw",
             "title": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)"
+          },
+          {
+            "videoId": "qx7gry390YA",
+            "title": "EarthCam Live:  Niagara Falls"
+          },
+          {
+            "videoId": "ZxCeWQ3Lcig",
+            "title": "EarthCam Live:  Times Square North 4K"
+          },
+          {
+            "videoId": "3P3238M9rtA",
+            "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC"
           },
           {
             "videoId": "XoANQufSSXY",
             "title": "EarthCam Live:  Ruidoso, New Mexico"
           },
           {
+            "videoId": "zMCea32gpmg",
+            "title": "EarthCam Live:  Abbey Road Crossing (London, England)"
+          },
+          {
             "videoId": "H67j7H-7QD0",
             "title": "EarthCam Live:  Coney Island (New York City)"
+          },
+          {
+            "videoId": "ZYQlLQHz2Mg",
+            "title": "9/11 Memorial &amp; Museum"
+          },
+          {
+            "videoId": "YeEMPcYCbgQ",
+            "title": "EarthCam Live:  Cayman Islands"
+          },
+          {
+            "videoId": "4LTSTw4jnZc",
+            "title": "EarthCam Live:  Sanibel Island"
+          },
+          {
+            "videoId": "5C9oM7C2Q9k",
+            "title": "EarthCam Live:  World Trade Center - New York City, NY"
+          },
+          {
+            "videoId": "V71MwYtM6OY",
+            "title": "EarthCam Live:  Seaside Heights, NJ - North View"
+          },
+          {
+            "videoId": "LAo1ww3zkkQ",
+            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
+          },
+          {
+            "videoId": "EiUyBIcG4fQ",
+            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
+          },
+          {
+            "videoId": "qsrevo5Vdkw",
+            "title": "EarthCam Live:  Council Bluffs, Iowa"
+          },
+          {
+            "videoId": "xqdukYhcGEU",
+            "title": "EarthCam Live: New Orleans Street View"
+          },
+          {
+            "videoId": "hWcg3CuCEYA",
+            "title": "EarthCam Live:  Herald Square (New York City)"
+          },
+          {
+            "videoId": "9fzUjSTK5F8",
+            "title": "EarthCam Live:  Kansas City Cam (Kansas City, MO)"
+          },
+          {
+            "videoId": "-Y7U1t8iTgk",
+            "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)"
+          },
+          {
+            "videoId": "oDHhffUOgWM",
+            "title": "EarthCam Live:  Fort Myers, FL"
           }
         ]
       },
@@ -702,7 +702,7 @@
           "title": "Tropical Reef Camera powered by EXPLORE.org",
           "author": "Explore Live Nature Cams",
           "status": "live",
-          "detail": "live now, 84 watching",
+          "detail": "live now, 122 watching",
           "videoId": "DHUnz4dyb54"
         }
       ],
@@ -776,7 +776,7 @@
           "title": "[V1cam] Kīlauea volcano, Hawaii (west Halemaʻumaʻu crater)",
           "author": "USGS",
           "status": "live",
-          "detail": "live now, 429 watching",
+          "detail": "live now, 608 watching",
           "videoId": "HggWKlZv9yk"
         },
         {
@@ -790,7 +790,7 @@
           "title": "[V3cam] Kīlauea volcano, Hawaii (south Halemaʻumaʻu crater)",
           "author": "USGS",
           "status": "live",
-          "detail": "live now, 167 watching",
+          "detail": "live now, 191 watching",
           "videoId": "gXKuUyKt8mc"
         }
       ],
@@ -819,7 +819,7 @@
         "f9-oSpYpubg": {
           "samples": 60,
           "days": 29.6,
-          "uptime": 0.11666666666666667
+          "uptime": 0.1
         },
         "gXKuUyKt8mc": {
           "samples": 60,
@@ -943,12 +943,12 @@
             "title": "Jackson WY Town Square North Cache @ Roadhouse Pub - SeeJH.ai"
           },
           {
-            "videoId": "yfBHzpnghkw",
-            "title": "Hatchet Resort in Moran, WY near GTNP - SeeJH.ai"
-          },
-          {
             "videoId": "zdkrCWgIS7A",
             "title": "Grand Targhee Resort Plaza - SeeJH.ai"
+          },
+          {
+            "videoId": "yfBHzpnghkw",
+            "title": "Hatchet Resort in Moran, WY near GTNP - SeeJH.ai"
           },
           {
             "videoId": "h5l7GbpXV_U",
@@ -1002,111 +1002,111 @@
           "title": "EarthCam Live:  Niagara Falls",
           "author": "EarthCam",
           "status": "live",
-          "detail": "live now, 11 watching",
+          "detail": "live now, 14 watching",
           "videoId": "qx7gry390YA"
         }
       ],
       "scouted": {
         "UC6qrG3W8SMK0jior2olka3g": [
           {
-            "videoId": "5C9oM7C2Q9k",
-            "title": "EarthCam Live:  World Trade Center - New York City, NY"
-          },
-          {
-            "videoId": "ieIn2xxR6Ho",
-            "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)"
-          },
-          {
-            "videoId": "qsrevo5Vdkw",
-            "title": "EarthCam Live:  Council Bluffs, Iowa"
-          },
-          {
-            "videoId": "ZxCeWQ3Lcig",
-            "title": "EarthCam Live:  Times Square North 4K"
-          },
-          {
-            "videoId": "LAo1ww3zkkQ",
-            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
-          },
-          {
-            "videoId": "wiVzU1mcCTA",
-            "title": "EarthCam Live:  Tamariu, Spain"
-          },
-          {
             "videoId": "F1EQEDL4ddU",
             "title": "EarthCam Live:  Liberty Bell - Independence Hall (Philadelphia, PA)"
           },
           {
-            "videoId": "YeEMPcYCbgQ",
-            "title": "EarthCam Live:  Cayman Islands"
+            "videoId": "JOMP7iuVvRk",
+            "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC"
           },
           {
-            "videoId": "EiUyBIcG4fQ",
-            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
-          },
-          {
-            "videoId": "oDHhffUOgWM",
-            "title": "EarthCam Live:  Fort Myers, FL"
-          },
-          {
-            "videoId": "sF5hFDGN20Y",
-            "title": "EarthCam Live:  Sitka, Alaska"
-          },
-          {
-            "videoId": "AzQ_2Vi5wWA",
-            "title": "EarthCam Live:  Yule Globe Cam"
-          },
-          {
-            "videoId": "hWcg3CuCEYA",
-            "title": "EarthCam Live:  Herald Square (New York City)"
-          },
-          {
-            "videoId": "ZYQlLQHz2Mg",
-            "title": "9/11 Memorial &amp; Museum"
-          },
-          {
-            "videoId": "-Y7U1t8iTgk",
-            "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)"
-          },
-          {
-            "videoId": "9fzUjSTK5F8",
-            "title": "EarthCam Live:  Kansas City Cam (Kansas City, MO)"
-          },
-          {
-            "videoId": "o5Ie_LpZ9uk",
-            "title": "EarthCam Live:  Statue of Liberty"
-          },
-          {
-            "videoId": "2_PDaUJbfuI",
-            "title": "EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)"
-          },
-          {
-            "videoId": "3nyPER2kzqk",
-            "title": "EarthCam Live: Dublin, Ireland"
-          },
-          {
-            "videoId": "4LTSTw4jnZc",
-            "title": "EarthCam Live:  Sanibel Island"
-          },
-          {
-            "videoId": "EE0L-iPdoeU",
-            "title": "EarthCam Live: Philadelphia, PA"
+            "videoId": "QxFFjXu_zqs",
+            "title": "EarthCam Live: New Orleans Balcony View"
           },
           {
             "videoId": "KHy_n-EMWY8",
             "title": "EarthCam Live:  Times Square Crossroads (New York City, NY)"
           },
           {
+            "videoId": "mG2gAWY_Guw",
+            "title": "EarthCam Live:  Washington Monument (Washington, D.C.)"
+          },
+          {
             "videoId": "TPGY7UYzbKw",
             "title": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)"
+          },
+          {
+            "videoId": "qx7gry390YA",
+            "title": "EarthCam Live:  Niagara Falls"
+          },
+          {
+            "videoId": "ZxCeWQ3Lcig",
+            "title": "EarthCam Live:  Times Square North 4K"
+          },
+          {
+            "videoId": "3P3238M9rtA",
+            "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC"
           },
           {
             "videoId": "XoANQufSSXY",
             "title": "EarthCam Live:  Ruidoso, New Mexico"
           },
           {
+            "videoId": "zMCea32gpmg",
+            "title": "EarthCam Live:  Abbey Road Crossing (London, England)"
+          },
+          {
             "videoId": "H67j7H-7QD0",
             "title": "EarthCam Live:  Coney Island (New York City)"
+          },
+          {
+            "videoId": "ZYQlLQHz2Mg",
+            "title": "9/11 Memorial &amp; Museum"
+          },
+          {
+            "videoId": "YeEMPcYCbgQ",
+            "title": "EarthCam Live:  Cayman Islands"
+          },
+          {
+            "videoId": "4LTSTw4jnZc",
+            "title": "EarthCam Live:  Sanibel Island"
+          },
+          {
+            "videoId": "5C9oM7C2Q9k",
+            "title": "EarthCam Live:  World Trade Center - New York City, NY"
+          },
+          {
+            "videoId": "V71MwYtM6OY",
+            "title": "EarthCam Live:  Seaside Heights, NJ - North View"
+          },
+          {
+            "videoId": "LAo1ww3zkkQ",
+            "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
+          },
+          {
+            "videoId": "EiUyBIcG4fQ",
+            "title": "EarthCam Live:  Midway Airport (Chicago, IL)"
+          },
+          {
+            "videoId": "qsrevo5Vdkw",
+            "title": "EarthCam Live:  Council Bluffs, Iowa"
+          },
+          {
+            "videoId": "xqdukYhcGEU",
+            "title": "EarthCam Live: New Orleans Street View"
+          },
+          {
+            "videoId": "hWcg3CuCEYA",
+            "title": "EarthCam Live:  Herald Square (New York City)"
+          },
+          {
+            "videoId": "9fzUjSTK5F8",
+            "title": "EarthCam Live:  Kansas City Cam (Kansas City, MO)"
+          },
+          {
+            "videoId": "-Y7U1t8iTgk",
+            "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)"
+          },
+          {
+            "videoId": "oDHhffUOgWM",
+            "title": "EarthCam Live:  Fort Myers, FL"
           }
         ]
       },
@@ -1170,7 +1170,7 @@
         "J7ZrIDvqlic": {
           "samples": 59,
           "days": 29.6,
-          "uptime": 0.1694915254237288
+          "uptime": 0.15254237288135594
         }
       }
     },
@@ -1187,22 +1187,22 @@
           "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia",
           "author": "NamibiaCam",
           "status": "live",
-          "detail": "live now, 19 watching",
+          "detail": "live now, 16 watching",
           "videoId": "AeMUdOPFcXI"
         },
         {
           "title": "Okaukuejo Resort, Wildlife Waterhole: Live camera stream in the Etosha National Park in Namibia",
           "author": "Namibia Wildlife Resorts",
           "status": "live",
-          "detail": "live now, 5 watching",
+          "detail": "live now, 6 watching",
           "videoId": "JMMoRwYo5kE"
         }
       ],
       "scouted": {
         "UC9X6gGKDv2yhMoofoeS7-Gg": [
           {
-            "videoId": "AeMUdOPFcXI",
-            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
+            "videoId": "QL0FuXqD1Fk",
+            "title": "Namibia: Kwando river live stream"
           },
           {
             "videoId": "ME0dPuBtzug",
@@ -1213,8 +1213,8 @@
             "title": "Namibia: Live stream in the Namib Desert"
           },
           {
-            "videoId": "QL0FuXqD1Fk",
-            "title": "Namibia: Kwando river live stream"
+            "videoId": "AeMUdOPFcXI",
+            "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
           }
         ],
         "UCfn4vrrgKXCCg3rxxLRGOvg": [
@@ -1251,21 +1251,21 @@
           "title": "LIVE Main Crossing: Masai Mara Great Migration River Crossing - Africam | explore.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 2 watching",
+          "detail": "live now, 6 watching",
           "videoId": "-7GOA9KIWcs"
         },
         {
           "title": "LIVE: Mara River Main Crossing | Masai Mara Wildlife Cam 24/7",
           "author": "Africam",
           "status": "live",
-          "detail": "live now, 21 watching",
+          "detail": "live now, 8 watching",
           "videoId": "BaEFc79IMCA"
         },
         {
           "title": "LIVE Fig Tree Crossing: Masai Mara Great Migration River Crossing - Africam | explore.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 5 watching",
+          "detail": "live now, 6 watching",
           "videoId": "Io1Kle7QR-E"
         }
       ],
@@ -1332,7 +1332,7 @@
           "title": "LIVE Watering Hole in Kenya - MPALA | explore.org",
           "author": "Explore African Wildlife",
           "status": "live",
-          "detail": "live now, 8 watching",
+          "detail": "live now",
           "videoId": "oORXfTviuCs"
         },
         {
@@ -1402,7 +1402,7 @@
           "title": "Djuma Cam Live Stream",
           "author": "Djuma Cam",
           "status": "live",
-          "detail": "live now, 153 watching",
+          "detail": "live now, 148 watching",
           "videoId": "4xaPISwTpJ8"
         },
         {
@@ -1446,7 +1446,7 @@
           "title": "LIVE Langebaan Lagoon Camera | Pearly’s Restaurant | 24/7 South Africa Live Stream",
           "author": "Table Mountain Live Stream",
           "status": "live",
-          "detail": "live now, 3 watching",
+          "detail": "live now",
           "videoId": "mxEholKv57A"
         }
       ],
@@ -1482,7 +1482,7 @@
           "title": "Northern Royal Albatross Cam - NZ Dept. of Conservation #RoyalCam | Cornell Lab",
           "author": "Cornell Lab Bird Cams",
           "status": "live",
-          "detail": "live now, 31 watching",
+          "detail": "live now, 78 watching",
           "videoId": "Mm_zVDDUeNA"
         }
       ],
@@ -1595,12 +1595,12 @@
             "title": "Jackson WY Town Square North Cache @ Roadhouse Pub - SeeJH.ai"
           },
           {
-            "videoId": "yfBHzpnghkw",
-            "title": "Hatchet Resort in Moran, WY near GTNP - SeeJH.ai"
-          },
-          {
             "videoId": "zdkrCWgIS7A",
             "title": "Grand Targhee Resort Plaza - SeeJH.ai"
+          },
+          {
+            "videoId": "yfBHzpnghkw",
+            "title": "Hatchet Resort in Moran, WY near GTNP - SeeJH.ai"
           },
           {
             "videoId": "h5l7GbpXV_U",
@@ -1633,7 +1633,7 @@
         "kIZp6fUSpS0": {
           "samples": 60,
           "days": 29.6,
-          "uptime": 0.4666666666666667
+          "uptime": 0.45
         }
       }
     },
@@ -1649,12 +1649,28 @@
           "title": "Live Monterey Bay Cam | Monterey Bay Aquarium",
           "author": "Monterey Bay Aquarium",
           "status": "live",
-          "detail": "live now, 31 watching",
+          "detail": "live now, 98 watching",
           "videoId": "fVa6-zCBR7A"
         }
       ],
       "scouted": {
         "UCnM5iMGiKsZg-iOlIO2ZkdQ": [
+          {
+            "videoId": "eQ_foBERmzA",
+            "title": "Live Jelly Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "w3LjpFhySTg",
+            "title": "Live Kelp Forest Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "abbR-Ttd-cA",
+            "title": "Live Sea Otter Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "tEtg5Kg3voQ",
+            "title": "Live Shark Cam | Monterey Bay Aquarium"
+          },
           {
             "videoId": "zL68biE6wAs",
             "title": "Live Moon Jelly Cam | Monterey Bay Aquarium"
@@ -1664,36 +1680,20 @@
             "title": "Live Monterey Bay Cam | Monterey Bay Aquarium"
           },
           {
-            "videoId": "tEtg5Kg3voQ",
-            "title": "Live Shark Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "eQ_foBERmzA",
-            "title": "Live Jelly Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "AWJi0LgyA28",
-            "title": "Live Aviary Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "abbR-Ttd-cA",
-            "title": "Live Sea Otter Cam | Monterey Bay Aquarium"
-          },
-          {
             "videoId": "QWGYS9IOqYc",
             "title": "Live African Penguin Cam | Monterey Bay Aquarium"
-          },
-          {
-            "videoId": "n_GpVsz4nHU",
-            "title": "Live Open Sea Cam | Monterey Bay Aquarium"
           },
           {
             "videoId": "dzmJXWmA2EM",
             "title": "Live Spider Crab Cam | Monterey Bay Aquarium"
           },
           {
-            "videoId": "w3LjpFhySTg",
-            "title": "Live Kelp Forest Cam | Monterey Bay Aquarium"
+            "videoId": "AWJi0LgyA28",
+            "title": "Live Aviary Cam | Monterey Bay Aquarium"
+          },
+          {
+            "videoId": "n_GpVsz4nHU",
+            "title": "Live Open Sea Cam | Monterey Bay Aquarium"
           }
         ]
       },
@@ -1742,7 +1742,7 @@
           "title": "🟢 GOMV.COM Martha's Vineyard Edgartown Harbor & Lighthouse Webcam",
           "author": "Go Martha's Vineyard",
           "status": "live",
-          "detail": "live now, 8 watching",
+          "detail": "live now, 10 watching",
           "videoId": "FoAvYeGRjU4"
         }
       ],
@@ -1767,7 +1767,7 @@
           "title": "LIVE Banzai Pipeline Surf Cam: North Shore, Oahu - Hawaii | explore.org",
           "author": "Explore Big Surf, Beaches and Sunsets",
           "status": "live",
-          "detail": "live now, 10 watching",
+          "detail": "live now, 59 watching",
           "videoId": "Fp7l8XASb9Y"
         }
       ],
@@ -1792,7 +1792,7 @@
           "title": "LIVE Santa Monica Beach & Pier Cam: California | explore.org",
           "author": "Explore Big Surf, Beaches and Sunsets",
           "status": "live",
-          "detail": "live now, 13 watching",
+          "detail": "live now, 35 watching",
           "videoId": "v97JpT3ZA0w"
         }
       ],
@@ -1817,7 +1817,7 @@
           "title": "LIVE - Key West Harbor Webcam from PTZtv.",
           "author": "PTZtv",
           "status": "live",
-          "detail": "live now, 6 watching",
+          "detail": "live now, 10 watching",
           "videoId": "iHJbTrQSZys"
         }
       ],
@@ -1842,7 +1842,7 @@
           "title": "LIVE 🏝️ White Bay Beach Cam — Soggy Dollar and Sandcastle Hotel, Jost Van Dyke, BVI",
           "author": "Soggy Dollar",
           "status": "live",
-          "detail": "live now, 130 watching",
+          "detail": "live now, 197 watching",
           "videoId": "V_I168MM-ik"
         }
       ],
@@ -1892,7 +1892,7 @@
           "title": "EarthCam Live:  Sitka, Alaska",
           "author": "EarthCam",
           "status": "live",
-          "detail": "live now, 1 watching",
+          "detail": "live now",
           "videoId": "sF5hFDGN20Y"
         }
       ],
@@ -1917,7 +1917,7 @@
           "title": "Mendenhall Glacier and Mountain Goat Cam  powered by EXPLORE.org",
           "author": "Explore Northern Lights & Nature Meditation Cams",
           "status": "live",
-          "detail": "live now, 3 watching",
+          "detail": "live now, 11 watching",
           "videoId": "jJI5w_RVGtQ"
         }
       ],
@@ -1967,7 +1967,7 @@
           "title": "EarthCam Live:  Statue of Liberty",
           "author": "EarthCam",
           "status": "live",
-          "detail": "live now, 4 watching",
+          "detail": "live now, 2 watching",
           "videoId": "o5Ie_LpZ9uk"
         }
       ],
@@ -1992,7 +1992,7 @@
           "title": "SIESTA KEY BEACH - LIVE",
           "author": "SIESTA BEACH LIVE",
           "status": "live",
-          "detail": "live now, 36 watching",
+          "detail": "live now, 50 watching",
           "videoId": "NLhxcyzXQxM"
         }
       ],
@@ -2042,7 +2042,7 @@
           "title": "Wailea Beach Live Webcam | Maui, Hawaii – Wailea Beach Resort Marriott",
           "author": "Ozolio Live",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 7 watching",
           "videoId": "GL_2CrLwSDA"
         }
       ],
@@ -2067,7 +2067,7 @@
           "title": "Sheraton Kauai Resort | Kauai Hawaii LIVE Beach Cam | Stunning Poipu Beach",
           "author": "Ozolio Plus",
           "status": "live",
-          "detail": "live now, 1 watching",
+          "detail": "live now, 9 watching",
           "videoId": "tuj4OvU6UZI"
         }
       ],
@@ -2117,7 +2117,7 @@
           "title": "Cámaras Ushuaia",
           "author": "Tierra del Fuego Live",
           "status": "live",
-          "detail": "live now, 14 watching",
+          "detail": "live now, 15 watching",
           "videoId": "FKu3uOfk3qY"
         }
       ],
@@ -2142,7 +2142,7 @@
           "title": "Africam Boteti River Zebra Migration powered by EXPLORE.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 5 watching",
+          "detail": "live now, 4 watching",
           "videoId": "7hKbyXxWT2k"
         }
       ],
@@ -2167,7 +2167,7 @@
           "title": "Rosie's Pan | Wildlife Live Stream – Greater Kruger National Park",
           "author": "Africam",
           "status": "live",
-          "detail": "live now, 13 watching",
+          "detail": "live now, 5 watching",
           "videoId": "Cq2qCph6Lx8"
         }
       ],
@@ -2192,7 +2192,7 @@
           "title": "LIVE Safari Webcam | Maasai Mara, Kenya | African Wildlife at Mara Bushtops",
           "author": "Bushtops Safaris",
           "status": "live",
-          "detail": "live now, 76 watching",
+          "detail": "live now, 21 watching",
           "videoId": "xXZqU5vnEug"
         }
       ],
@@ -2217,7 +2217,7 @@
           "title": "Africam Nkorho Bush Lodge powered by EXPLORE.org",
           "author": "Explore Africa",
           "status": "live",
-          "detail": "live now, 9 watching",
+          "detail": "live now, 4 watching",
           "videoId": "dIChLG4_WNs"
         }
       ],
@@ -2267,7 +2267,7 @@
           "title": "LIVE Magellanic Penguin Colony - Isla Tova - Patagonia Azul Provincial Park, Chubut, Argentina.",
           "author": "Explore Penguin & Puffin Cams",
           "status": "live",
-          "detail": "live now, 7 watching",
+          "detail": "live now, 4 watching",
           "videoId": "mrJ4JF2MovU"
         }
       ],
@@ -2292,7 +2292,7 @@
           "title": "LIVE Whales & Seascape - Isla Tovita - Patagonia Azul Provincial Park, Chubut, Argentina.",
           "author": "Explore Whale Walrus & Seal Cams",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 2 watching",
           "videoId": "BlpneEUfK-0"
         }
       ],
@@ -2317,7 +2317,7 @@
           "title": "LIVE California Condor Sanctuary - Big Sur California | explore.org",
           "author": "Explore Owl Nests & California Condors",
           "status": "live",
-          "detail": "live now, 1 watching",
+          "detail": "live now, 3 watching",
           "videoId": "2sFs4U7F2-E"
         }
       ],
@@ -2392,7 +2392,7 @@
           "title": "Coral City Camera | Live Underwater Coral Reef Cam 24/7: Miami Ocean Wildlife Livestream",
           "author": "Coral Morphologic",
           "status": "live",
-          "detail": "live now, 65 watching",
+          "detail": "live now, 85 watching",
           "videoId": "7i8ARjIeM2k"
         }
       ],
@@ -2417,7 +2417,7 @@
           "title": "Live Jelly Cam | Monterey Bay Aquarium",
           "author": "Monterey Bay Aquarium",
           "status": "live",
-          "detail": "live now, 72 watching",
+          "detail": "live now, 320 watching",
           "videoId": "eQ_foBERmzA"
         }
       ],
@@ -2492,7 +2492,7 @@
           "title": "International Wolf Center North Camera powered by EXPLORE.org",
           "author": "Explore Live Nature Cams",
           "status": "live",
-          "detail": "live now, 25 watching",
+          "detail": "live now, 51 watching",
           "videoId": "5e4lsEe4Vew"
         }
       ],
@@ -2517,7 +2517,7 @@
           "title": "Luzern live - Lucerne live",
           "author": "Tele1 - Zentralschweizer Fernsehen",
           "status": "live",
-          "detail": "live now, 22 watching",
+          "detail": "live now, 15 watching",
           "videoId": "QIt1FaDMnQc"
         }
       ],
@@ -2542,7 +2542,7 @@
           "title": "Milan Skyline Live",
           "author": "Espansione Tv",
           "status": "live",
-          "detail": "live now, 4 watching",
+          "detail": "live now, 1 watching",
           "videoId": "dsoM6TYIkOI"
         }
       ],
@@ -2567,7 +2567,7 @@
           "title": "Sea Breeze Cam, sponsored by Cofton Holidays - Dawlish Webcam - 4k Webcam",
           "author": "Coast Cams",
           "status": "live",
-          "detail": "live now, 20 watching",
+          "detail": "live now, 22 watching",
           "videoId": "succ1fhHm7I"
         }
       ],
@@ -2592,7 +2592,7 @@
           "title": "Lyme Regis Harbour",
           "author": "Dorset Council UK",
           "status": "live",
-          "detail": "live now, 26 watching",
+          "detail": "live now, 5 watching",
           "videoId": "rulGLEdCHZU"
         }
       ],
@@ -2617,7 +2617,7 @@
           "title": "Bridport Harbour (West Bay)",
           "author": "Dorset Council UK",
           "status": "live",
-          "detail": "live now, 27 watching",
+          "detail": "live now, 2 watching",
           "videoId": "KoB32C-liwI"
         }
       ],
@@ -2642,7 +2642,7 @@
           "title": "Live webcam from the clifftop at Highlands End Holday Park, overlooking Eype Beach in Dorset",
           "author": "West Dorset Leisure Holidays",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 1 watching",
           "videoId": "6jYtsS43mRM"
         }
       ],
@@ -2667,7 +2667,7 @@
           "title": "🔴LIVE - Fort William Live Webcam - Scotland - Loch Linnhe & West End Car Park",
           "author": "Alex  Scotventure",
           "status": "live",
-          "detail": "live now, 38 watching",
+          "detail": "live now, 18 watching",
           "videoId": "2occtpoOu_w"
         }
       ],
@@ -2699,7 +2699,7 @@
         "o9MIV7sep5k": {
           "samples": 60,
           "days": 29.6,
-          "uptime": 0.8833333333333333
+          "uptime": 0.8666666666666667
         }
       }
     },
@@ -2715,7 +2715,7 @@
           "title": "【LIVE】静岡市さった峠　広重の富士山 / Mt. Fuji (World Heritage Site): Live Streaming in Shizuoka City",
           "author": "静岡市さった峠 ライブカメラ",
           "status": "live",
-          "detail": "live now, 46 watching",
+          "detail": "live now, 134 watching",
           "videoId": "GsD9QQEKSzQ"
         }
       ],
@@ -2765,7 +2765,7 @@
           "title": "[4K] 上高地河童橋ライブカメラ KAMIKOCHI KAPPA-BASHI LIVE CAMERA",
           "author": "五千尺ホテル上高地",
           "status": "live",
-          "detail": "live now, 68 watching",
+          "detail": "live now, 115 watching",
           "videoId": "Iv2VUE_UhRQ"
         }
       ],
@@ -2815,7 +2815,7 @@
           "title": "阿里山國家森林遊樂區林業鐵路即時影像",
           "author": "國家森林遊樂區即時影像",
           "status": "live",
-          "detail": "live now",
+          "detail": "live now, 2 watching",
           "videoId": "8cq-t5yKjvs"
         }
       ],
@@ -2840,7 +2840,7 @@
           "title": "【梨山美景4K Live cam】德基水庫即時影像｜梨山佳陽沖積扇｜Techi Dam Live Cam",
           "author": "交通部觀光署-參山風管處",
           "status": "live",
-          "detail": "live now, 2 watching",
+          "detail": "live now",
           "videoId": "ZayKvJKDPWc"
         }
       ],
@@ -2865,7 +2865,7 @@
           "title": "WEBCAM NEPAL LIVE: ANNAPURNA BASE CAMP – MACHAPUCHARE VIEW FROM ABC",
           "author": "WEBCAM NEPAL - ANNAPURNA",
           "status": "live",
-          "detail": "live now, 10 watching",
+          "detail": "live now",
           "videoId": "NUN4Pgi0j9E"
         }
       ],
@@ -2890,7 +2890,7 @@
           "title": "白浜カメラ 伊豆白浜海岸 shirahama surfcam",
           "author": "mariner1173",
           "status": "live",
-          "detail": "live now, 2 watching",
+          "detail": "live now, 1 watching",
           "videoId": "RP-wuud0NMU"
         }
       ],
@@ -2915,7 +2915,7 @@
           "title": "Castlepoint Lighthouse Live Stream",
           "author": "Castlepoint Lighthouse",
           "status": "live",
-          "detail": "live now, 3 watching",
+          "detail": "live now, 8 watching",
           "videoId": "t0nYqriNf-w"
         }
       ],
@@ -2956,13 +2956,13 @@
   },
   "discovered": [
     {
-      "videoId": "ME0dPuBtzug",
-      "title": "Namibia: Live stream in the Kalahari Desert",
+      "videoId": "QL0FuXqD1Fk",
+      "title": "Namibia: Kwando river live stream",
       "channel": "UC9X6gGKDv2yhMoofoeS7-Gg"
     },
     {
-      "videoId": "QL0FuXqD1Fk",
-      "title": "Namibia: Kwando river live stream",
+      "videoId": "ME0dPuBtzug",
+      "title": "Namibia: Live stream in the Kalahari Desert",
       "channel": "UC9X6gGKDv2yhMoofoeS7-Gg"
     },
     {
@@ -3081,8 +3081,8 @@
       "channel": "UCIQVWkOilfxoQSFcban_d-A"
     },
     {
-      "videoId": "zL68biE6wAs",
-      "title": "Live Moon Jelly Cam | Monterey Bay Aquarium",
+      "videoId": "abbR-Ttd-cA",
+      "title": "Live Sea Otter Cam | Monterey Bay Aquarium",
       "channel": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
     {
@@ -3091,13 +3091,8 @@
       "channel": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
     {
-      "videoId": "AWJi0LgyA28",
-      "title": "Live Aviary Cam | Monterey Bay Aquarium",
-      "channel": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
-    },
-    {
-      "videoId": "abbR-Ttd-cA",
-      "title": "Live Sea Otter Cam | Monterey Bay Aquarium",
+      "videoId": "zL68biE6wAs",
+      "title": "Live Moon Jelly Cam | Monterey Bay Aquarium",
       "channel": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
     {
@@ -3108,6 +3103,11 @@
     {
       "videoId": "dzmJXWmA2EM",
       "title": "Live Spider Crab Cam | Monterey Bay Aquarium",
+      "channel": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
+    },
+    {
+      "videoId": "AWJi0LgyA28",
+      "title": "Live Aviary Cam | Monterey Bay Aquarium",
       "channel": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
     {
@@ -3136,98 +3136,18 @@
       "channel": "@webcamsydney"
     },
     {
-      "videoId": "5C9oM7C2Q9k",
-      "title": "EarthCam Live:  World Trade Center - New York City, NY",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "ieIn2xxR6Ho",
-      "title": "EarthCam Live:  World&#39;s Largest Buffalo Monument (Jamestown, North Dakota)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "qsrevo5Vdkw",
-      "title": "EarthCam Live:  Council Bluffs, Iowa",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "ZxCeWQ3Lcig",
-      "title": "EarthCam Live:  Times Square North 4K",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "LAo1ww3zkkQ",
-      "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "wiVzU1mcCTA",
-      "title": "EarthCam Live:  Tamariu, Spain",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
       "videoId": "F1EQEDL4ddU",
       "title": "EarthCam Live:  Liberty Bell - Independence Hall (Philadelphia, PA)",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
-      "videoId": "YeEMPcYCbgQ",
-      "title": "EarthCam Live:  Cayman Islands",
+      "videoId": "JOMP7iuVvRk",
+      "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
-      "videoId": "EiUyBIcG4fQ",
-      "title": "EarthCam Live:  Midway Airport (Chicago, IL)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "oDHhffUOgWM",
-      "title": "EarthCam Live:  Fort Myers, FL",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "AzQ_2Vi5wWA",
-      "title": "EarthCam Live:  Yule Globe Cam",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "hWcg3CuCEYA",
-      "title": "EarthCam Live:  Herald Square (New York City)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "ZYQlLQHz2Mg",
-      "title": "9/11 Memorial &amp; Museum",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "-Y7U1t8iTgk",
-      "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "9fzUjSTK5F8",
-      "title": "EarthCam Live:  Kansas City Cam (Kansas City, MO)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "2_PDaUJbfuI",
-      "title": "EarthCam Live:  SUMMIT One Vanderbilt (New York City, NY)",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "3nyPER2kzqk",
-      "title": "EarthCam Live: Dublin, Ireland",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "4LTSTw4jnZc",
-      "title": "EarthCam Live:  Sanibel Island",
-      "channel": "UC6qrG3W8SMK0jior2olka3g"
-    },
-    {
-      "videoId": "EE0L-iPdoeU",
-      "title": "EarthCam Live: Philadelphia, PA",
+      "videoId": "QxFFjXu_zqs",
+      "title": "EarthCam Live: New Orleans Balcony View",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
@@ -3236,8 +3156,23 @@
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
+      "videoId": "mG2gAWY_Guw",
+      "title": "EarthCam Live:  Washington Monument (Washington, D.C.)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
       "videoId": "TPGY7UYzbKw",
       "title": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "ZxCeWQ3Lcig",
+      "title": "EarthCam Live:  Times Square North 4K",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "3P3238M9rtA",
+      "title": "EarthCam Live: Giraffe Cam Barn - Greenville, SC",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
@@ -3246,8 +3181,78 @@
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
+      "videoId": "zMCea32gpmg",
+      "title": "EarthCam Live:  Abbey Road Crossing (London, England)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
       "videoId": "H67j7H-7QD0",
       "title": "EarthCam Live:  Coney Island (New York City)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "ZYQlLQHz2Mg",
+      "title": "9/11 Memorial &amp; Museum",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "YeEMPcYCbgQ",
+      "title": "EarthCam Live:  Cayman Islands",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "4LTSTw4jnZc",
+      "title": "EarthCam Live:  Sanibel Island",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "5C9oM7C2Q9k",
+      "title": "EarthCam Live:  World Trade Center - New York City, NY",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "V71MwYtM6OY",
+      "title": "EarthCam Live:  Seaside Heights, NJ - North View",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "LAo1ww3zkkQ",
+      "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "EiUyBIcG4fQ",
+      "title": "EarthCam Live:  Midway Airport (Chicago, IL)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "qsrevo5Vdkw",
+      "title": "EarthCam Live:  Council Bluffs, Iowa",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "xqdukYhcGEU",
+      "title": "EarthCam Live: New Orleans Street View",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "hWcg3CuCEYA",
+      "title": "EarthCam Live:  Herald Square (New York City)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "9fzUjSTK5F8",
+      "title": "EarthCam Live:  Kansas City Cam (Kansas City, MO)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "-Y7U1t8iTgk",
+      "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
+      "channel": "UC6qrG3W8SMK0jior2olka3g"
+    },
+    {
+      "videoId": "oDHhffUOgWM",
+      "title": "EarthCam Live:  Fort Myers, FL",
       "channel": "UC6qrG3W8SMK0jior2olka3g"
     },
     {
@@ -3336,13 +3341,13 @@
       "channel": "@Seejh"
     },
     {
-      "videoId": "yfBHzpnghkw",
-      "title": "Hatchet Resort in Moran, WY near GTNP - SeeJH.ai",
+      "videoId": "zdkrCWgIS7A",
+      "title": "Grand Targhee Resort Plaza - SeeJH.ai",
       "channel": "@Seejh"
     },
     {
-      "videoId": "zdkrCWgIS7A",
-      "title": "Grand Targhee Resort Plaza - SeeJH.ai",
+      "videoId": "yfBHzpnghkw",
+      "title": "Hatchet Resort in Moran, WY near GTNP - SeeJH.ai",
       "channel": "@Seejh"
     },
     {
